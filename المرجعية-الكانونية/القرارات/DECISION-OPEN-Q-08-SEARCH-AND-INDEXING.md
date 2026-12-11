@@ -1,108 +1,110 @@
-# DECISION — OPEN-Q-08: Search and Indexing for YemReact
+# القرار — OPEN-Q-08: البحث والفهرسة في YemReact
 
-**Status:** ACCEPTED — resolved by delegated review authority on 2026-10-28  
-**Scope:** Search retrieval, indexing inputs, derived-data governance, normalization, ranking, no-result handling, and quality evaluation. Product/search policy only; not implementation evidence.  
-**Authority:** Founder explicitly delegated review authority and authorized recording the decision, updating canonical files, and merging the PR after review.  
-**Related item:** OPEN-Q-09 — automatic speech extraction from video — remains separate from OPEN-Q-08 and is CLOSED FOR DOCUMENTATION only in its own canonical decision; implementation remains unverified.
+**الحالة:** معتمد — حُسم بموجب صلاحية المراجعة المفوضة بتاريخ 2026-10-28  
+**النطاق:** استرجاع نتائج البحث، ومدخلات الفهرسة، وحوكمة البيانات المشتقة، والتطبيع، وترتيب النتائج، والتعامل مع عدم وجود نتائج، وتقييم الجودة. هذه سياسة للمنتج والبحث فقط، وليست دليلاً على التنفيذ.  
+**الصلاحية:** فوّض المؤسس صراحةً صلاحية المراجعة، وأذن بتسجيل القرار وتحديث الملفات الكانونية ودمج طلب السحب بعد المراجعة.  
+**العنصر المرتبط:** يظل OPEN-Q-09 — الاستخراج التلقائي للكلام من الفيديو — منفصلاً عن OPEN-Q-08، وقد أُغلق للتوثيق فقط في قراره الكانوني المستقل؛ أما التنفيذ فما زال غير متحقق منه.
 
-## Decision summary
+## ملخص القرار
 
-YemReact search must help users find the **specific reaction itself**, not search by situation. The search system should not depend on editors manually entering keywords. It should use available trusted source fields and controlled derived data, combining direct text retrieval, flexible matching, and semantic retrieval.
+يجب أن يساعد بحث YemReact المستخدمين على العثور على **الرياكشن نفسه تحديداً**، لا البحث حسب الموقف. ويجب ألا يعتمد نظام البحث على إدخال المحررين للكلمات المفتاحية يدوياً. بل ينبغي أن يستخدم حقول المصدر الموثوقة المتاحة والبيانات المشتقة الخاضعة للضبط، مع الجمع بين الاسترجاع النصي المباشر والمطابقة المرنة والاسترجاع الدلالي.
 
-## 1. Searchable source fields
+## 1. حقول المصدر القابلة للبحث
 
-Index available and sufficiently reliable fields, as applicable:
+تُفهرس الحقول المتاحة والموثوقة بدرجة كافية، بحسب انطباقها:
 
-1. Speech embedded in a video, when a transcript is available and sufficiently reliable.
-2. Reaction title.
-3. Reaction description.
-4. Confirmed character name, when applicable.
-5. Quality-controlled alternate search forms derived automatically, where useful.
-6. A semantic representation of the reaction to support retrieval when the query wording differs from indexed text.
+1. الكلام المضمّن في الفيديو، عندما يتوفر تفريغ نصي موثوق بدرجة كافية.
+2. عنوان الرياكشن.
+3. وصف الرياكشن.
+4. اسم الشخصية المؤكد، عند انطباق ذلك.
+5. صيغ بحث بديلة مشتقة تلقائياً وخاضعة لضبط الجودة، عند فائدتها.
+6. تمثيل دلالي للرياكشن لدعم الاسترجاع عندما تختلف صياغة الاستعلام عن النص المفهرس.
 
-Not every reaction must have every field. Failure to obtain one field must not prevent indexing other valid fields.
+ليس مطلوباً أن يتوفر كل حقل في كل رياكشن. وعدم التمكن من الحصول على أحد الحقول يجب ألا يمنع فهرسة الحقول الصحيحة الأخرى.
 
-## 2. Controlled automation and data provenance
+## 2. الأتمتة المنضبطة ومصدر البيانات
 
-- Automatically index trusted data; route doubtful data for appropriate review.
-- Keep original source data separate from derived data.
-- Record the source, processing type, and verification status for derived data.
-- Do not attribute AI-generated text to a speaker as verbatim speech without supporting evidence.
-- Evaluate confidence per data type rather than applying one universal confidence threshold.
-- Allow incorrect derived data to be disabled without destroying original data.
-- Design reprocessing to be retry-safe and idempotent, and refresh indexes when source data changes.
-- A failed extraction in one field must not block valid data from other fields.
+- فهرسة البيانات الموثوقة تلقائياً، وإحالة البيانات المشكوك فيها إلى المراجعة المناسبة.
+- إبقاء بيانات المصدر الأصلية منفصلة عن البيانات المشتقة.
+- تسجيل المصدر ونوع المعالجة وحالة التحقق لكل بيانات مشتقة.
+- عدم نسبة نص مولّد بالذكاء الاصطناعي إلى متحدث على أنه كلام حرفي دون أدلة داعمة.
+- تقييم مستوى الثقة لكل نوع من البيانات، بدلاً من تطبيق عتبة ثقة موحدة على الجميع.
+- إتاحة تعطيل البيانات المشتقة غير الصحيحة دون إتلاف البيانات الأصلية.
+- تصميم إعادة المعالجة بحيث تكون آمنة عند إعادة المحاولة وذات نتائج متسقة عند التكرار (Idempotent)، مع تحديث الفهارس عند تغير بيانات المصدر.
+- يجب ألا يؤدي فشل استخراج حقل واحد إلى منع استخدام البيانات الصحيحة من الحقول الأخرى.
 
-These are requirements, not proof that the corresponding automation exists or has been tested.
+هذه متطلبات، وليست دليلاً على وجود الأتمتة المقابلة أو اختبارها.
 
-## 3. Text normalization and matching tiers
+## 3. تطبيع النص ومستويات المطابقة
 
-Use three complementary tiers:
+استخدام ثلاثة مستويات متكاملة:
 
-1. **Safe normalization:** automatically normalize only spelling variations considered safe, while preserving the original text.
-2. **Flexible matching:** when direct matching is insufficient, tolerate suitable spelling errors and near variants while avoiding conflation of terms with different meanings.
-3. **Semantic retrieval:** help find the same reaction when the user’s wording differs from the indexed wording, while retaining a strong preference for trustworthy direct textual matches.
+1. **التطبيع الآمن:** تطبيع الاختلافات الإملائية التي تُعد آمنة فقط بصورة تلقائية، مع الحفاظ على النص الأصلي.
+2. **المطابقة المرنة:** عند عدم كفاية المطابقة المباشرة، التسامح مع الأخطاء الإملائية المناسبة والصيغ المتقاربة، مع تجنب الخلط بين المصطلحات المختلفة في المعنى.
+3. **الاسترجاع الدلالي:** المساعدة في العثور على الرياكشن نفسه عندما تختلف صياغة المستخدم عن النص المفهرس، مع الإبقاء على أولوية قوية للمطابقات النصية المباشرة الموثوقة.
 
-Do not introduce a broad Yemeni dialect transformation dictionary without grounding it in real library data and evaluating whether it improves retrieval without changing meaning.
+يُمنع إدخال قاموس واسع لتحويل اللهجات اليمنية قبل الاستناد إلى بيانات حقيقية من المكتبة وتقييم ما إذا كان يحسن الاسترجاع دون تغيير المعنى.
 
-## 4. Ranking
+## 4. ترتيب النتائج
 
-Use a composite relevance score based on match strength and data reliability rather than a fixed ordering that ignores the query type. Relevant signals include:
+استخدام درجة صلة مركبة تستند إلى قوة المطابقة وموثوقية البيانات، بدلاً من ترتيب ثابت يتجاهل نوع الاستعلام. وتشمل المؤشرات ذات الصلة:
 
-- Direct match to available embedded speech.
-- Title match.
-- Confirmed character-name match.
-- Description match.
-- Flexible textual match.
-- Quality-controlled derived alternate forms, weighted according to their reliability.
-- Semantic similarity.
+- المطابقة المباشرة للكلام المضمّن المتاح.
+- المطابقة مع العنوان.
+- المطابقة مع اسم شخصية مؤكد.
+- المطابقة مع الوصف.
+- المطابقة النصية المرنة.
+- صيغ البحث البديلة المشتقة والخاضعة لضبط الجودة، مع ترجيحها بحسب موثوقيتها.
+- التشابه الدلالي.
 
-Trustworthy direct textual matches receive a strong preference, especially distinctive phrases spoken in the reaction. A semantic result may outrank a text-matched result only when evaluation shows it is clearly closer to the intended reaction.
+تُمنح المطابقات النصية المباشرة الموثوقة أولوية قوية، خصوصاً العبارات المميزة المنطوقة في الرياكشن. ولا يجوز لنتيجة دلالية أن تتقدم على نتيجة مطابقة نصياً إلا إذا أظهر التقييم أنها أقرب بوضوح إلى الرياكشن المقصود.
 
-Do not lock numeric weights until testing on a representative evaluation set.
+لا تُثبّت أوزان رقمية قبل اختبارها على مجموعة تقييم ممثلة.
 
-## 5. Weak or missing results
+## 5. النتائج الضعيفة أو المفقودة
 
-- If there is no direct match, show the best available flexible and semantic results without presenting them as confirmed matches.
-- If relevance is weak, communicate that the results may not match exactly; do not imply unjustified confidence.
-- If there are no useful results, show a clear message and let the user revise the query.
-- Failed or unhelpful queries may be used to identify indexing gaps and improve search, subject to privacy controls.
-- A failed query must not trigger arbitrary automatic keyword additions. New derived data remains subject to provenance, reliability, and review controls.
+- إذا لم توجد مطابقة مباشرة، تُعرض أفضل النتائج المتاحة من المطابقة المرنة والاسترجاع الدلالي دون تقديمها على أنها مطابقات مؤكدة.
+- إذا كانت الصلة ضعيفة، يجب توضيح أن النتائج قد لا تطابق المطلوب تماماً؛ ولا يجوز الإيحاء بدرجة ثقة غير مبررة.
+- إذا لم توجد نتائج مفيدة، تُعرض رسالة واضحة وتُتاح للمستخدم إمكانية تعديل الاستعلام.
+- يمكن استخدام الاستعلامات الفاشلة أو غير المفيدة لتحديد فجوات الفهرسة وتحسين البحث، مع مراعاة ضوابط الخصوصية.
+- يجب ألا يؤدي الاستعلام الفاشل إلى إضافة كلمات مفتاحية تلقائياً وبشكل اعتباطي. وتظل أي بيانات مشتقة جديدة خاضعة لضوابط المصدر والموثوقية والمراجعة.
 
-## 6. Evaluation before numeric tuning or launch claims
+## 6. التقييم قبل ضبط القيم الرقمية أو الادعاء بجاهزية الإطلاق
 
-Create a fixed evaluation set representative of real use, covering:
+إنشاء مجموعة تقييم ثابتة تمثل الاستخدام الفعلي، وتشمل:
 
-- Exact phrases from embedded speech.
-- Spelling mistakes and variations in writing Yemeni dialect.
-- Title and confirmed character-name queries.
-- Queries whose wording differs from the indexed text but refer to the same reaction.
-- Queries with no suitable reaction in the library.
-- Cases where multiple reactions share the same or similar phrase.
+- العبارات المطابقة تماماً للكلام المضمّن.
+- الأخطاء الإملائية والاختلافات في كتابة اللهجة اليمنية.
+- الاستعلامات المتعلقة بالعنوان واسم الشخصية المؤكد.
+- الاستعلامات التي تختلف صياغتها عن النص المفهرس لكنها تشير إلى الرياكشن نفسه.
+- الاستعلامات التي لا يوجد لها رياكشن مناسب في المكتبة.
+- الحالات التي تتشارك فيها عدة رياكشنات العبارة نفسها أو عبارات متشابهة.
 
-Evaluate at least:
-1. Whether the intended reaction appears among the first results.
-2. Whether the intended reaction ranks ahead of less relevant results.
-3. Whether weakly related results are misleadingly presented as correct.
-4. Whether semantic retrieval improves discovery without undermining trustworthy direct textual matches.
+تقييم ما يلي على الأقل:
 
-Test each retrieval method separately and then test the hybrid system. This decision does not set numeric acceptance thresholds or final scoring weights; those require evidence from evaluation.
+1. هل يظهر الرياكشن المقصود ضمن النتائج الأولى؟
+2. هل يتقدم الرياكشن المقصود على النتائج الأقل صلة؟
+3. هل تُعرض النتائج ضعيفة الصلة بطريقة مضللة توحي بأنها صحيحة؟
+4. هل يحسن الاسترجاع الدلالي إمكانية العثور على المحتوى دون إضعاف أولوية المطابقات النصية المباشرة الموثوقة؟
 
-## 7. Speech extraction boundary — OPEN-Q-09 remains separate
+اختبار كل طريقة استرجاع على حدة، ثم اختبار النظام الهجين. لا يحدد هذا القرار عتبات قبول رقمية أو أوزاناً نهائية للتقييم؛ فهذه تتطلب أدلة ناتجة عن التقييم.
 
-OPEN-Q-08 defines that extracted speech may be used as a search source **when it is available and sufficiently reliable**. It does not choose, require, implement, or certify a video speech-extraction technology.
+## 7. حدود استخراج الكلام — يظل OPEN-Q-09 منفصلاً
 
-OPEN-Q-09 remains separate and CLOSED FOR DOCUMENTATION only in its own canonical document; its extraction method and accuracy challenges remain policy requirements, not verified implementation.
+يحدد OPEN-Q-08 أن الكلام المستخرج يمكن استخدامه مصدراً للبحث **عندما يكون متاحاً وموثوقاً بدرجة كافية**. لكنه لا يختار تقنية لاستخراج الكلام من الفيديو، ولا يفرضها أو ينفذها أو يشهد بصحتها.
 
-## 8. Closure and verification boundary
+يظل OPEN-Q-09 قراراً منفصلاً، ومغلقاً للتوثيق فقط في وثيقته الكانونية المستقلة؛ أما طريقة الاستخراج وتحديات الدقة فتبقى متطلبات للسياسة، وليست تنفيذاً متحققاً منه.
 
-This decision resolves the product/design question OPEN-Q-08 for documentation purposes. It does not mean search indexing, transcription, semantic retrieval, ranking, analytics, or evaluation tooling has been implemented, tested, or verified.
+## 8. حدود الإغلاق والتحقق
 
-Stage 5 remains OPEN. Do not create Stage 5.3 or start Stage 6. OPEN-Q-09 is closed for documentation only in its separate document; this does not verify extraction implementation. SEC-06, server-side upload enforcement, route behavior, tests, builds, and runtime remain unverified unless separately verified.
+يحسم هذا القرار المسألة المتعلقة بالمنتج OPEN-Q-08 لأغراض التوثيق. ولا يعني ذلك أن فهرسة البحث أو التفريغ النصي أو الاسترجاع الدلالي أو ترتيب النتائج أو التحليلات أو أدوات التقييم قد نُفذت أو اختُبرت أو جرى التحقق منها.
 
-## Review outcome
+تظل Stage 5 مفتوحة. لا تنشئ Stage 5.3 ولا تبدأ Stage 6. أُغلق OPEN-Q-09 للتوثيق فقط في وثيقته المستقلة؛ ولا يثبت ذلك تنفيذ الاستخراج. تظل SEC-06، وفرض ضوابط رفع الملفات على الخادم، وسلوك المسارات، والاختبارات، وعمليات البناء، وبيئة التشغيل غير متحقق منها ما لم يجرِ التحقق منها بصورة مستقلة.
 
-The delegated review found the proposed policy coherent and sufficiently bounded to record: it preserves the product requirement to search for the reaction itself, separates source data from derived data, gives trustworthy direct text strong priority, requires evaluation before numeric tuning, and keeps speech extraction outside this decision. The policy is accepted with the boundaries and verification limits above.
+## نتيجة المراجعة
 
-## Current status reconciliation — 2026-10-30
-The OPEN / Stage 5 OPEN wording above records the state when this decision was drafted and accepted on 2026-10-28; it is retained as historical context, not the current state. As of 2026-10-30, OPEN-Q-08 is **CLOSED FOR DOCUMENTATION ONLY** and Stage 5 is **CLOSED FOR DOCUMENTATION ONLY** under the explicit closure record in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`. OPEN-Q-09 remains a separate decision and is also closed for documentation only in its own document. Search/indexing and speech-extraction implementation, tests, quality, security, and runtime remain unverified/deferred. This addendum does not authorize implementation.
+خلصت المراجعة المفوضة إلى أن السياسة المقترحة متماسكة ومحددة النطاق بما يكفي لتسجيلها: فهي تحافظ على متطلب المنتج المتمثل في البحث عن الرياكشن نفسه، وتفصل بيانات المصدر عن البيانات المشتقة، وتمنح النص المباشر الموثوق أولوية قوية، وتشترط التقييم قبل ضبط القيم الرقمية، وتُبقي استخراج الكلام خارج نطاق هذا القرار. وقد اعتُمدت السياسة مع الحدود وقيود التحقق الموضحة أعلاه.
+
+## مواءمة الحالة الحالية — 2026-10-30
+
+تسجل الصياغة التي تفيد بأن OPEN / Stage 5 مفتوحة الحالة التي كانت قائمة عند إعداد هذا القرار واعتماده بتاريخ 2026-10-28؛ وقد أُبقيت بوصفها سياقاً تاريخياً، لا وصفاً للحالة الحالية. واعتباراً من 2026-10-30، فإن OPEN-Q-08 **مغلق للتوثيق فقط**، وStage 5 **مغلقة للتوثيق فقط**، بموجب سجل الإغلاق الصريح الوارد في `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`. ويظل OPEN-Q-09 قراراً منفصلاً، وقد أُغلق أيضاً للتوثيق فقط في وثيقته المستقلة. أما تنفيذ البحث والفهرسة واستخراج الكلام والاختبارات والجودة والأمن وبيئة التشغيل، فلا تزال غير متحقق منها أو مؤجلة. ولا تمنح هذه الإضافة إذناً بالتنفيذ.
