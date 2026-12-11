@@ -116,7 +116,7 @@
 
 **السابق → الجديد:**
 
-- **السابق:** لا يوجد نظام حفظ ثابت كقرار منتج — 6D بنى قائمة المحفوظات الموحدة في الكود (SavesProvider + localStorage yr:saved + union مع /api/me/saves) لكن لم يُحسم كقرار منتج — كان PROPOSED في S03/S08 مع توتر Saved vs Submit vs المجموعات في BottomNav
+- **السابق:** لم يكن هناك نظام حفظ ثابت معتمد كقرار للمنتج. كان 6D قد بنى قائمة محفوظات موحدة في الكود (SavesProvider + localStorage yr:saved + دمج مع /api/me/saves)، لكن ذلك لم يكن قد حُسم كقرار للمنتج؛ بل كان مقترحًا في S03/S08، مع تعارض بين المحفوظات والإرسال والمجموعات في شريط التنقل السفلي.
 
 - **الجديد:** قائمة المحفوظات الموحدة — قائمة موحدة لكل مستخدم، بدون Boards — كل رياكشن محفوظ يذهب لقائمة واحدة مرتبة زمنيًا
 
@@ -146,7 +146,7 @@
 
 - Pinterest كامل (D) — شبكة اجتماعية مع Boards شخصية + Follow + Feed خوارزمي — مخالف P-03 (لا موجز اجتماعي) — REJECTED
 - Boards الشخصية للمستخدم — over-engineering — REJECTED في المرحلة الحالية (قد يُعاد النظر بعد PMF)
-- Trending / Likes / Comments / Followers / Infinite Feed / Leaderboard / Notifications "فلان أعجب" — كما في P-03 — REJECTED
+- المواضيع الرائجة / الإعجابات / التعليقات / المتابعون / الموجز اللانهائي / لوحة المتصدرين / الإشعارات من نوع «فلان أعجب» — كما في P-03 — REJECTED
 - Video Intro/Outro Bumper — REJECTED كما في P-04
 
 ## CONFIRMED — مؤكدات في هذا الموضوع
@@ -171,7 +171,7 @@
 
 - **السابق:** الحلقة الأساسية متعارض:
   - S10 PROPOSED المنفعة أولًا (أداة عند الحاجة، الحضور الذهني)
-  - S08 tension: المنفعة أولًا "ادعاء كبير يستاهل اعتراضًا صريحًا" vs الاكتشاف أولًا vs Hybrid Utility "Find right reaction, discover next, share naturally" DISCUSSION
+  - S08 تعارض في التوجه: المنفعة أولًا («ادعاء كبير يستاهل اعتراضًا صريحًا») مقابل الاكتشاف أولًا، مقابل المنفعة الهجينة («اعثر على الرياكشن المناسب، واكتشف التالي، وشاركه بسهولة») — DISCUSSION
   - S02 البحث→Preview→Take
   - S11/S12 Hybrid library/search/share
 
@@ -312,7 +312,7 @@
 - المنفعة أولًا الخالص كحل وحيد — رُفض لأن DECISION-001 اعتمد Hybrid (المكتبة + البحث متكافئان) — المنفعة أولًا وحده لا يحقق نقطتي دخول متكافئتين — ليس لأنه "لا يبرر قائمة المحفوظات الموحدة" — قائمة المحفوظات الموحدة قرار مستقل DECISION-003
 - الاكتشاف أولًا الخالص كحل وحيد — رُفض لأنه يركز على التصفح فقط بدون مساواة البحث — DECISION-001 اعتمد البحث مكافئ — أما P-03 فيرفض ميزات محددة (Trending/Likes/Comments/Followers/Infinite Feed) وليس فكرة التصفح نفسها — لذا لا نسجل مخالفة عامة لـ P-03
 - Return كخطوة داخل الحلقة الأساسية — أصبح النتيجة خارج الحلقة — DECISION-005
-- اكتشاف رياكشنات مشابهة غير محدود (Infinite Feed) — رُفض لأن DECISION-001 اعتمد اكتشاف محدود + DECISION-006 حدد 10 initial + Load More max 50 — يتوافق مع P-03 REJECTED Infinite Feed كميزة محددة
+- اكتشاف رياكشنات مشابهة بلا حدود (الموجز اللانهائي) — رُفض لأن DECISION-001 اعتمد الاكتشاف المحدود، ولأن DECISION-006 حدد 10 رياكشنات أولية، ثم تحميل المزيد بحد أقصى 50 — ويتوافق ذلك مع رفض P-03 للموجز اللانهائي بوصفه ميزة محددة.
 - مسار مختلف للصور vs الفيديو داخل الحلقة الأساسية — REJECTED — مسار موحد CONFIRMED — جزء من DECISION-004
 
 ## CONFIRMED — مؤكدات الموضوع 2 — مصحح
@@ -352,8 +352,8 @@
 **السابق → الجديد:**
 
 - **السابق:** 
-  - S08 مفتوح Question: عرض القيمة vs تسجيل الشاشة — does البحث بحسب الموقف + curation + watermark beat screen recording? — no real usage evidence — OPEN
-  - S02 differentiation matrix: البحث بحسب الموقف + dialect authenticity + pre-processed جاهز للاستخدام + discovery without feed + LOCKED brand — PROPOSED
+  - S08 سؤال مفتوح: عرض القيمة مقابل تسجيل الشاشة — هل يتفوق البحث بحسب الموقف والانتقاء والعلامة المائية على تسجيل الشاشة؟ لا توجد أدلة استخدام فعلية — OPEN
+  - S02 مصفوفة التميّز: البحث بحسب الموقف + أصالة اللهجة + محتوى معالج مسبقًا وجاهز للاستخدام + اكتشاف دون موجز + علامة تجارية مقفلة — PROPOSED
   - S10 Reaction = المثل الشعبي الرقمي — "خذها. حطها. يمنية." — جاهز للاستخدام — PROPOSED
   - PD-03 كان مخلوطًا مع Keyword Tool architecture — CONFLATED
 
@@ -456,8 +456,8 @@
 **السابق → الجديد:**
 
 - **السابق:**
-  - S08 مفتوح Question 5: نجاح metrics: معدل نجاح البحث? معدل الحفظ? معدل المشاركة? Submission Conversion? Retention الحضور الذهني vs engagement loop? — no numeric success definition — OPEN — كان يطرح أرقام 70%/80% + Validation Framework 4 أسابيع — PROPOSED
-  - S02 Vision: Audience "صناع ميمز 16-30" + differentiation WhatsApp personal collections vs TikTok — PROPOSED
+  - S08 السؤال المفتوح 5: مقاييس النجاح: معدل نجاح البحث؟ معدل الحفظ؟ معدل المشاركة؟ معدل تحويل المساهمات؟ الاحتفاظ والحضور الذهني مقابل حلقة التفاعل؟ — لا يوجد تعريف رقمي للنجاح — OPEN — كان المقترح يتضمن أرقام 70%/80% وإطار تحقق لمدة 4 أسابيع — PROPOSED
+  - S02 الرؤية: الجمهور «صناع ميمز 16-30» + التميّز عبر المجموعات الشخصية في WhatsApp مقابل TikTok — PROPOSED
   - S09: Event tracking معطل BUG-1 UUID vs code → 404 — savesCount=0 — لا قياس — CONFIRMED BUG
   - S07: لا سجلات مركزية — Observability مفقودة
   - DECISION-005: العودة بوصفها نتيجة — العودة عند الحاجة خارج الحلقة الأساسية — Metric منفصل Retention الحضور الذهني
@@ -520,7 +520,7 @@
 **السبب:**
 
 1) يحل PD-20 — Metrics + Audience — كقرار المرحلة 2 — يغلق المرحلة 2 — الترتيب ملزم per قرار حمدان — المرحلة 2 أولًا ثم المرحلة 3
-2) يصحح Audience: ليس "مستخدم واتساب" فقط — الأساسي أي شخص في موقف يحتاج رياكشن — أول فكرة YemReact — العمر تركيز شباب غير محدد — المنصة ما نحدد — اللغة لهجة يمنية — الجهاز جوال متوسط — 30% قوي 10% ضعيف — الثانوي صناع ميمز/طلاب/أصحاب صفحات — يطابق المجموعات الحالية students/group-chat/no-context hint + S02 differentiation WhatsApp personal collections كبديل
+2) يصحح تعريف الجمهور: ليس «مستخدم واتساب» فقط؛ بل أي شخص يجد نفسه في موقف يحتاج فيه إلى رياكشن — أول ما يخطر بباله هو YemReact. لا يُحدد العمر، مع تركيز غير محصور على الشباب؛ ولا تُحدد منصة بعينها؛ اللغة لهجة يمنية؛ والجهاز هاتف متوسط الإمكانات، مع مراعاة أن 30% قوي و10% ضعيف. الجمهور الثانوي: صناع الميمز والطلاب وأصحاب الصفحات. ويتوافق ذلك مع المجموعات الحالية `students` و`group-chat` و`no-context` ومع مصفوفة التميّز في S02 التي طرحت المجموعات الشخصية في WhatsApp بوصفها بديلًا.
 3) يصحح Signals: "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — لا نراقبها كمؤشر — 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف — 7 مؤشرات السابقة استُبدلت بـ 3 فقط — بدون أرقام مستهدفة — مؤشرات اتجاه وليست أهداف — يطابق قاعدة حمدان: "ما الذي يجب أن نراقبه لنعرف إن كنا نسير في الاتجاه الصحيح؟ كيف نعرف أن المنتج ينجح أو يفشل؟ لكن بدون أرقام مخترعة وبدون تحويلها لالتزامات"
 4) يصحح Acquisition: ما نفترض قناة — نراقب فقط مباشر/مشاركة/بحث/موقع آخر — لا نفترض SEO أو Facebook هي القناة — نترك البيانات تقول
 5) يثبت المرحلة التجريبية: Arena-Agent يتولى إصلاح BUG-1 + رفع 300-500 + اختبار داخلي شامل + ثم الإطلاق الرسمي — لن تكون هناك "مرحلة إصلاح BUG-1" منفصلة — هي جزء من المرحلة التجريبية قبل الإطلاق
@@ -548,7 +548,7 @@
 
 **المرحلة:** المرحلة 2 — PD-20 — CLOSED — المرحلة 2 CLOSED — NEXT المرحلة 3 المحتوى
 
-**الأدلة:** DECISION-001 to 007, P-06 Save CTA, P-09 الحلقة الأساسية Hybrid, P-12 Value, P-13 المكتبة Size Target 300-500 CONFIRMED, T-06 البحث, T-07 المحفوظات, T-03 DB 12, SEC-01 BUG-1, المجموعات students/group-chat/no-context, S02 Audience, S08 Metrics, S08 Acquisition unknown
+**الأدلة:** DECISION-001 إلى DECISION-007، وP-06 (الحفظ هو الإجراء الرئيسي)، وP-09 (الحلقة الأساسية الهجينة)، وP-12 (القيمة)، وP-13 (العدد المستهدف للمكتبة 300-500 — CONFIRMED)، وT-06 (البحث)، وT-07 (المحفوظات)، وT-03 (قاعدة البيانات: 12)، وSEC-01 (BUG-1)، والمجموعات `students` و`group-chat` و`no-context`، ورؤية الجمهور في S02، ومقاييس S08، وعدم حسم قناة الاستحواذ في S08.
 
 ---
 
@@ -580,7 +580,7 @@
 
 - **السابق:**
   - S10 6 معايير بدون تفصيل — PROPOSED
-  - S08 مفتوح Question 2: Rubric operational 6 points vs intuition? Who decides? — OPEN — VERSION DRIFT
+  - S08 السؤال المفتوح 2: هل نحتاج إلى معايير تقييم تشغيلية من 6 نقاط أم نكتفي بالحدس؟ ومن صاحب القرار؟ — OPEN — VERSION DRIFT
   - S06 pipeline 8 steps + quality rubric + checklist بدون تفصيل
   - S1 المحور B: أداة كلمات مفتاحية مرنة تتطور إلى بنية خوارزمية — PROPOSED
   - PD-04 كان يخلط بين "قانوني" + Keyword Tool + استخراج كلام + 40/ساعة + 7 معايير
@@ -662,14 +662,14 @@
 
 **المرحلة:** المرحلة 3 — PD-04 — CLOSED — NEXT PD-05 مسار المعالجة
 
-**الأدلة:** DECISION-007 Value, P-04 first frame, P-05 قرار بشري, B-02 مثل شعبي, P-13 300-500 Target, P-15 Audience, OPEN-Q-07, S10 6 criteria, S08 Rubric vs intuition, S1 Axis B
+**الأدلة:** DECISION-007 (القيمة)، وP-04 (الإطار الأول)، وP-05 (القرار البشري)، وB-02 (المثل الشعبي)، وP-13 (العدد المستهدف 300-500)، وP-15 (الجمهور)، وOPEN-Q-07، ومعايير S10 الستة، ونقاش S08 حول معايير التقييم مقابل الحدس، والمحور B في S1.
 
 ---
 
 ## OPEN-Q-08 — Keyword Tool منفصل — DEFERRED
 
 - **الموضوع:** أداة كلمات مفتاحية مرنة تتطور لخوارزمية — S1 Axis B clarification
-- **التفاصيل:** أداة حتى نكون قادرين على تطويره فيما بعد حتى نكون هيكله خوارزميه للموقع كامل — requires flexible keyword tool that can evolve into algorithmic structure for whole site
+- **التفاصيل:** أداة تتيح لنا تطويرها لاحقًا لتصبح بنية خوارزمية للموقع بالكامل؛ ويتطلب ذلك أداة كلمات مفتاحية مرنة قابلة للتطور إلى بنية خوارزمية.
 - **السابق:** كان داخل Rubric — تم فصله per DECISION-009 تعديل 4 — منفصل تمامًا عن PD-04
 - **الحالة:** DEFERRED → المرحلة 3 (الموضوع لاحق) أو المرحلة 5 (IA/البحث)
 - **Depends on:** DECISION-009 Rubric + P-14 طبيعة البحث + OPEN-Q-07 + S1 Axis B
@@ -867,7 +867,7 @@
 
 **المرحلة:** المرحلة 3 — PD-05 — CLOSED — DECISION-011 ACCEPTED 2026-09-14 — NEXT PD-06 المكتبة Size التفاصيل
 
-**الأدلة:** DECISION-007 Value, DECISION-008 Audience/Signals/Trial Phase, DECISION-009 Rubric 6, DECISION-010 زر الإبلاغ, P-13 300-500 Target, P-18 Trial Phase old, P-24 حذف قانوني → المرحلة8, Recent Axis C زر (+) يظهر للجميع, CONFLICT-038 مسار المعالجة, اقتراح1 المحتوى Sourcing Plan
+**الأدلة:** DECISION-007 (القيمة)، وDECISION-008 (الجمهور والمؤشرات والمرحلة التجريبية)، وDECISION-009 (معايير التقييم الستة)، وDECISION-010 (زر الإبلاغ)، وP-13 (العدد المستهدف 300-500)، والدور التاريخي للمرحلة التجريبية في P-18، وP-24 (فصل الجانب القانوني إلى المرحلة 8)، وإشارة المحور C الحديثة إلى ظهور زر (+) للجميع، وCONFLICT-038 (مسار المعالجة)، والمقترح الأول لخطة توريد المحتوى.
 
 ---
 
@@ -997,13 +997,13 @@
 - P-04 Video Intro/Outro Bumper REJECTED: متوافق — أول إطار = بداية الرياكشن بغض النظر عن المدة — 60s لا تعني Bumper
 - P-25 مسار المعالجة DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
 - P-13 المكتبة Size 300-500: 60s × 300-500 أثقل لكن لا يمنع الإطلاق — يُراقب
-- التقني المرحلة 7: MediaService.validate — إضافة الحد 2s-60s + auto-reject — modal واضح ليس error تقني — معالجة ffmpeg لا تغيير (يدعم 60s) — Storage 60s × 300-500 قد يكون أثقل لكن لا يمنع الإطلاق — T-04 CURRENT local + T-05 blocked production
+- **الجانب التقني في المرحلة 7:** يضاف حد المدة 2s-60s إلى MediaService.validate مع رفض تلقائي لما يتجاوز الحد أو يقل عنه؛ ويظهر تنبيه واضح بدل رسالة خطأ تقنية. لا تغيير على معالجة ffmpeg لأنها تدعم 60s. قد يكون تخزين مقاطع 60s لعدد 300-500 أثقل، لكنه لا يمنع الإطلاق. حالة T-04 هي CURRENT محليًا، بينما الإنتاج محجوب وفق T-05.
 - YEMREACT-HISTORICAL-NOT-CURRENT.md: VD-07 مدة الفيديو 2-8s بحد صارم → HISTORICAL (الحالة التاريخية القديمة) — ملاحظة S01 حتى 60s → CONFIRMED (معتمدة بوصفها الحالة الأحدث) — DECISION-012
 - NEXT: PD-08 Video الأبعاد — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — PD-06 المكتبة Size thresholds 30-50 vs 150-300 SKIPPED — حُسم في DECISION-007 = 300-500 CONFIRMED
 
 **المرحلة:** المرحلة 3 — PD-07 — CLOSED — DECISION-012 ACCEPTED 2026-09-14 — NEXT PD-08 Video الأبعاد
 
-**الأدلة:** S10 العلامة v1.0 2-8s strict, S06 المحتوى pipeline 8 steps, S01 Taxonomy clip system, S09 T-04 no limit + T-03 durationMs NULL + T-05 blocked, S08 CONFLICT-020 VERSION DRIFT, DECISION-011 مسار المعالجة لقطات قصيرة عشوائية, DECISION-009 Rubric 6 نظافة فنية, P-04 Bumper REJECTED, P-13 300-500 Target, CORRECTION duration NOT 8s max up to 60s max, Note "أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني"
+**الأدلة:** علامة S10 v1.0 ذات حد صارم 2-8s، وخط أنابيب المحتوى ذي الخطوات الثماني في S06، ونظام تصنيف المقاطع في S01، وغياب حد المدة في T-04 وفق S09، وكون durationMs بقيمة NULL في بيانات Seed الاثنتي عشرة، وتعذر الإنتاج في T-05، وتعارض VERSION DRIFT في CONFLICT-020 لدى S08، وقرار مسار المعالجة DECISION-011 بشأن اللقطات القصيرة العشوائية، ومعيار النظافة الفنية ضمن Rubric 6 في DECISION-009، ورفض P-04 للمقدمات والخواتيم، والعدد المستهدف P-13 (300-500)، وتصحيح المدة: ليست 8s حدًا أقصى؛ بل تصل إلى 60s، وملاحظة «أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني».
 
 ---
 
@@ -1106,7 +1106,7 @@
 3) شبكة Masonry على نمط Pinterest = مرونة مقاسات — الشكل الأساسي — شبكة Masonry يعرض أي مقاس — 9:16, 1:1, 4:5, 3:4, 16:9 — كلها مقبولة في Pinterest — YemReact presentation = على نمط Pinterest بصري فقط — P-08
 4) رفض الحد الصارم = حرية إبداعية أكبر — لا رفض تلقائي على المقاس — توجيه فقط — Rubric 6 يقرر — إذا كان المقاس غريبًا أو غير مناسب — نظافة فنية — يختلف عن المدة 2-60s hard limits الذي يحمي Storage/Bandwidth/Processing — المقاس لا يحتاج حماية بنفس الدرجة
 5) "بدون فراغ أسود" = تجربة بصرية نظيفة — لا letterboxing + لا pillarboxing — الفيديو يملأ الإطار — توجيه — ليس رفض تقني — يضاف لـ P-20 نظافة فنية — يحل مشكلة 16:9 في بطاقة 9:16 — يجب أن يملأها (crop أو scale) — المرحلة 4/7 يقرر كيفية التطبيق تقنيًا
-6) العلامة المائية + Qussasa ديناميكيان = لا حاجة لـ Overlays جديدة لكل مقاس — w=iw*0.14 نسبة من عرض الفيديو — scale2ref يحافظ على النسبة — overlay (W-w-16:H-h-16) أسفل-يمين — يعمل على أي مقاس — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — B-04 + B-07 LOCKED concept — متوافق — Overlays الحالية 9:16+1:1 تبقى كمرجع بصري ليست حد
+6) العلامة المائية وعلامة Qussasa تعملان بصورة ديناميكية؛ لذلك لا حاجة إلى Overlays جديدة لكل مقاس. القيمة w=iw*0.14 تمثل نسبة من عرض الفيديو، ويحافظ scale2ref على النسبة. ويوضع overlay عند (W-w-16:H-h-16) أسفل اليمين، ويعمل مع أي مقاس. تبقى Qussasa في الزاوية دائمًا، مع قاعدة قلب الكتلة Default/Mirrored. المفهوم مقفل وفق B-04 وB-07 ومتوافق معهما. وتبقى Overlays الحالية بنسبة 9:16 و1:1 مراجع بصرية لا قيودًا.
 7) الصور أكثر مرونة = Pinterest يقبل أي مقاس للصور — DECISION-002 Video+Image equal — لكن الصور بطبيعتها لا تمتد — لا قيد فراغ أسود على الصور — Rubric 6 صورة نقية — أكثر مرونة
 8) يحل CONFLICT-021 — 9:16+1:1 vs not fixed size — VERSION DRIFT — الآن أي مقاس مسموح + لا فراغ أسود + توجيه فقط — CONFLICT-021 CLOSED
 9) يحل تعارض جديد بعد DECISION-011 — يوتيوب 16:9 vs العلامة 9:16 primary — الآن أي مقاس مقبول — لا نقص 16:9 لـ 9:16 — يفقد محتوى — REJECTED قص 16:9 لـ 9:16
@@ -1140,7 +1140,7 @@
 
 **المرحلة:** المرحلة 3 — PD-08 — CLOSED — DECISION-013 ACCEPTED 2026-09-14 — NEXT PD-09 Categories — CONFLICT-021 CLOSED
 
-**الأدلة:** S10 العلامة v1.0 LOCKED 9:16 Safe Area 6% top 20% bottom 14% right 6% left + Qussasa 6-15% + العلامة المائية 9-15% double shadow, S06 المحتوى مسار المعالجة Overlays 9:16+1:1 + Safe Area Guides x4 + Step2 vertical vs S01 note not fixed size, S01 Asset Inventory clip system 9:16+1:1 vs note not fixed, S09 T-04 no aspect validation + ffprobe width/height no reject + ffmpeg watermark w=iw*0.14 + thumbnail scale=480:-2 keeps ratio + DB no aspect column, S08 CONFLICT-021 VERSION DRIFT 9:16+1:1 vs not fixed size NEEDS PRODUCT DECISION, DECISION-011 مسار المعالجة يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 لقطات عشوائية قص مناسب, DECISION-012 المدة 2-60s + auto-reject + modal + Reaction Criterion هل هي رياكشن, P-04 Bumper REJECTED أول إطار=بداية, P-20 Rubric 6 نظافة فنية, P-02 Video+Image equal, B-04 Qussasa + B-07 العلامة المائية LOCKED concept, CONFLICT-019 العلامة المائية 11% vs 14% remains, CONFLICT-021 Video الأبعاد
+**الأدلة:** علامة S10 v1.0 المقفلة تتضمن Safe Area بنسبة 6% أعلى و20% أسفل و14% يمين و6% يسار، وQussasa بنسبة 6-15%، وعلامة مائية بنسبة 9-15% وظل مزدوج؛ ويتضمن مسار المحتوى في S06 طبقات Overlays بنسبة 9:16 و1:1 وأدلة Safe Area بأربعة أوضاع، مع توجيه Step2 العمودي مقابل ملاحظة S01 التي لا تفرض مقاسًا ثابتًا. كما يتضمن جرد الأصول S01 نظام مقاطع بنسبة 9:16 و1:1 مع ملاحظة عدم ثبات المقاس. ويُظهر T-04 في S09 عدم وجود تحقق من نسبة الأبعاد، وأن ffprobe يقرأ العرض والارتفاع دون رفض، وأن ffmpeg يطبق العلامة المائية بالقيمة w=iw*0.14، وأن thumbnail scale=480:-2 يحافظ على النسبة، وأن قاعدة البيانات لا تحتوي عمودًا لنسبة الأبعاد. ويعرض S08 تعارض VERSION DRIFT في CONFLICT-021 بين 9:16 و1:1 وبين عدم فرض مقاس ثابت، وكان يحتاج إلى قرار منتج. كما يعتمد DECISION-011 لقطات من YouTube بنسبة 16:9 وTikTok بنسبة 9:16 وInstagram بنسبة 1:1 و4:5 مع قص مناسب. ويعتمد DECISION-012 مدة 2-60s مع الرفض التلقائي والتنبيه ومعيار «هل هي رياكشن؟». ويرفض P-04 المقدمات والخواتيم ويجعل الإطار الأول بداية الرياكشن، ويحدد P-20 النظافة الفنية ضمن Rubric 6، ويعتمد P-02 تكافؤ الفيديو والصورة. ويظل مفهوم B-04 Qussasa وB-07 العلامة المائية مقفلًا ومتوافقًا. أما تعارض العلامة المائية 11% مقابل 14% في CONFLICT-019 فيظل قائمًا، ويُحسم تعارض أبعاد الفيديو في CONFLICT-021.
 
 ---
 
@@ -1152,7 +1152,7 @@
 - العلامة المائية + Qussasa: تطبيق ديناميكي على أي مقاس — العلامة المائية نسبة من عرض الفيديو 14% تقنيًا — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — يعملان على 9:16,1:1,16:9,4:5 — لا حاجة Overlays جديدة لكل مقاس — Overlays الحالية 9:16+1:1 تبقى مرجع بصري ليست حد
 - حد صارم أم توجيه: توجيه فقط — Rubric 6 يقرر — لا رفض تلقائي على المقاس بخلاف المدة 2-60s — القاعدة "هل هي رياكشن؟" وليس "ما مقاسها؟" — P-30
 - الصور: قواعد مختلفة أكثر مرونة — أي مقاس للصور — لا قيد فراغ أسود — Rubric 6 صورة نقية
-- التفاصيل المؤجلة المرحلة 4/7: كيفية تطبيق "بدون فراغ أسود" — Option A Crop مركز + Option B Scale+Pad + Option C Masonry يتكيف مع المقاس الأصلي — Qussasa مراجعة لـ 16:9 — Safe Area Guides لكل مقاس — Overlays جديدة إذا احتجنا — ffmpeg watermark مراجعة aspect fill vs fit
+- التفاصيل المؤجلة للمرحلتين 4 و7: كيفية تطبيق قاعدة «بدون فراغ أسود» — الخيار A قصّ مركزي، والخيار B تحجيم مع إضافة مساحة، والخيار C تكيّف شبكة Masonry مع المقاس الأصلي؛ ومراجعة Qussasa مع 16:9؛ وإعداد Safe Area لكل مقاس؛ وإنشاء Overlays جديدة عند الحاجة؛ ومراجعة aspect fill مقابل fit في العلامة المائية عبر ffmpeg.
 - التوافق: P-04 Bumper REJECTED متوافق أول إطار=بداية — P-20 Rubric 6 UPDATED نظافة فنية تشمل بدون فراغ أسود — P-27 المدة متوافق لا تعارض — P-25 مسار المعالجة متوافق — P-13 300-500 لا يمنع — B-04+B-07 LOCKED متوافق ديناميكي
 - CONFLICT-019 العلامة المائية 11% vs 14% لم يُحل بعد — يبقى المرحلة 4/7 — VD-09 OPEN
 - CONFLICT-021 Video الأبعاد يُغلق الآن — DECISION-013 يحسمه — 60→62 facts
@@ -1173,7 +1173,7 @@
 
 - **السابق:**
   - المجموعات كانت "أداة أدمن فقط" (S03 + Axis C) — تنظيم داخلي، ليست وجهة مستقلة
-  - الدور: تنظيم داخلي — 3 مجموعات موجودة (طلاب، قروبات، بلا سياق) — T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 — T-02 المسارات /collections + /collections/[slug] — 6K المشرف CRUD + CollectionItems يدوي
+  - الدور: تنظيم داخلي. توجد 3 مجموعات: طلاب، قروبات، وبلا سياق. ويعرض T-03 في قاعدة البيانات Collection=3 مع `students` و`group-chat` و`no-context`، وCollectionItem=8. ويعرض T-02 المسارين `/collections` و`/collections/[slug]`. وتتيح لوحة الإدارة CRUD للمجموعات في حدود 6K، مع إدارة CollectionItems يدويًا.
   - P-32 (DECISION-014): المجموعات صارت أساسي Taxonomy — 62→64 facts — PD-10 كان OPEN — HISTORY+EVIDENCE موسّع
   - CONFLICT: المجموعات role rail vs page vs album — VERSION DRIFT — المرحلة 5 pending
 
@@ -1213,25 +1213,25 @@
 
 - PD-10 CLOSED — المرحلة 3 CLOSED — المرحلة 3 نظام المحتوى والتحرير مكتمل الآن (PD-04 + PD-05 + PD-06 SKIPPED + PD-07 + PD-08 + PD-09 + PD-10) — 64 → 66 facts
 - P-33 NEW: المجموعات المشرف-فقط Curated — من يُنشئ الأدمن فقط — لا يستطيع المستخدم إنشاء مجموعات — منتقاة يدويًا — جودة أعلى — Curated منسّق — لا Boards — قائمة المحفوظات الموحدة تبقى DECISION-003 — يدوي Manual عند الرفع + عند المراجعة — لا تلقائي — لا اقتراحات — الأدمن يقرر — P-05 قرار بشري
-- P-34 NEW: المجموعات Multi-Membership + Follow + SEO — Multi-membership نعم — الرياكشن في أكثر من مجموعة — لا حد أقصى — Schema يدعم FK مركّب — Follow نعم — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — قائمة المحفوظات الموحدة تبقى — SEO نعم — قابلة للفهرسة — /collections Meta title + /collections/[slug] Title + Meta description + OpenGraph image غلاف + Canonical URL + Sitemap — 3 مجموعات عند الإطلاق طلاب قروبات بلا سياق تُبقى كما هي — Rail في الرئيسية صف أفقي 3-5 مجموعات عنوان+عدد+غلاف → /collections/[slug] + الصفحة /collections قائمة بطاقات + /collections/[slug] عنوان+وصف+Masonry + زر متابعة — Revisable مرن
+- **P-34 جديد:** عضوية متعددة للمجموعات + متابعة + SEO. يمكن للرياكشن أن ينتمي إلى أكثر من مجموعة، دون حد أقصى. يدعم Schema مفتاحًا أجنبيًا مركبًا. ويمكن للمستخدم المسجل متابعة المجموعة؛ وتظهر المجموعة المتابَعة في `/saved` ضمن قسم مستقل، دون أن تصبح Board. وتبقى قائمة المحفوظات الموحدة كما هي. المجموعات قابلة للفهرسة في SEO؛ مع Meta title للمسارين `/collections` و`/collections/[slug]`، وMeta description، وصورة غلاف OpenGraph، وCanonical URL، وإدراجها في Sitemap. تبقى المجموعات الثلاث الحالية عند الإطلاق: طلاب وقروبات وبلا سياق. يظهر Rail في الرئيسية كشريط أفقي من 3-5 مجموعات مع العنوان والعدد والغلاف، ويرتبط بـ`/collections/[slug]`؛ وتعرض صفحة `/collections` بطاقات المجموعات، بينما تعرض `/collections/[slug]` العنوان والوصف وشبكة Masonry وزر متابعة. القرار قابل للمراجعة والتعديل.
 - P-32 UPDATED: المجموعات بوصفها التصنيف الأساسي — يُعزَّز بتفاصيل DECISION-015 — الآن المشرف-فقط Curated + Manual + Rail+الصفحة + Multi-membership + Follow + SEO + 3 مجموعات — 64→66 — PD-10 موسّع CLOSED
 - الحقائق الكانونية: 64 → 66 (8 brand + 34 product + 6 IA + 10 technical + 8 security)
-- PD-09 (DECISION-014) — Categories Removed: لا تعارض — المجموعات الآن أساسي Taxonomy — P-31 + P-32 + P-33 + P-34 متكاملان — P-31 Categories Removed Staged A/B + P-32 المجموعات أساسي + P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — متوافق
+- PD-09 (DECISION-014) — إزالة الفئات: لا تعارض. أصبحت المجموعات التصنيف الأساسي. تتكامل P-31 وP-32 وP-33 وP-34: إزالة الفئات على مرحلتين، والمجموعات بوصفها التصنيف الأساسي، ومجموعات منسقة بواسطة المشرف فقط، والعضوية المتعددة والمتابعة وSEO.
 - P-06 (Save is core CTA): Follow منفصل عن Save — قائمة المحفوظات الموحدة تبقى DECISION-003 — Save = حفظ رياكشن فردي — Follow = متابعة مجموعة كاملة — ليس Board — هو زر "متابعة" — P-07 قائمة المحفوظات الموحدة يبقى — متوافق
 - P-20 (Rubric 6): "بياناته جاهزة" — هل تشمل "ينتمي لمجموعة"؟ — لا — Rubric يبقى كما هو (اسم لو معروف + اسم شخص + جملة/كلام مضمن + وصف مشهد + كلمات مفتاحية أساسية + استخراج تلقائي OPEN-Q-09) — لا يُضاف "ينتمي لمجموعة" — المجموعة تحريرية منفصلة — متوافق — لا تعديل Rubric
 - 6K (المشرف CRUD المجموعات): يبقى — لكن يُوسَّع في المرحلة 7 — إضافة Follow Schema إذا احتجنا جدول جديد — لكن Foreign Key موجود — CollectionItem يدعم Multi-membership — لا Migration الآن
-- Schema: لا Migration — يبقى كما هو — Collection=3 + CollectionItem=8 + Reaction=12 — Multi-membership مدعوم — Follow قد يحتاج جدول جديد FollowedCollection userId+collectionId — مؤجل المرحلة 7
+- **Schema:** لا توجد Migration؛ يبقى المخطط كما هو: Collection=3 وCollectionItem=8 وReaction=12. العضوية المتعددة مدعومة. وقد تتطلب المتابعة جدولًا جديدًا باسم FollowedCollection يحتوي على userId وcollectionId؛ وهذا مؤجل إلى المرحلة 7.
 - T-02: /collections + /collections/[slug] موجودان — يُحسَّنان — Rail + الصفحة + SEO Metadata
 - المرحلة 4 (Experience): ترتيب Rail في الرئيسية + تصميم البطاقات + دراسة 9 ألوان الفئات من DECISION-014 + Safe Area Guides + Overlays جديدة + Qussasa مراجعة لـ 16:9
 - المرحلة 5 (IA): المجموعات في Bottom Nav؟ — كان مقترحًا SUPERSEDED — يُحسم الآن — Follow في /saved — تبويب رياكشنات + مجموعات؟ — قسم منفصل؟
 - المرحلة 6 (Flows): تدفق Follow + Saved + إضافة لمجموعة عند قبول مساهمة — Submissions → المجموعات
-- المرحلة 7 (التقني): SEO Metadata + Sitemap + OpenGraph + Canonical + Follow Schema إذا احتجنا + تحسين /collections + /collections/[slug]
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: المجموعات role rail vs page vs album VERSION DRIFT → RESOLVED — Rail + الصفحة — DECISION-015 — PD-10 CLOSED — المرحلة 3 CLOSED
+- **المرحلة 7 (التقنية):** بيانات SEO الوصفية وSitemap وOpenGraph وCanonical، وإضافة Follow Schema إذا دعت الحاجة، وتحسين المسارين `/collections` و`/collections/[slug]`.
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: تعارض VERSION DRIFT حول دور المجموعات — شريط أم صفحة أم ألبوم — حُسم وأصبح شريطًا وصفحة وفق DECISION-015؛ أُغلق PD-10 وأُغلقت المرحلة 3.
 - NEXT: المرحلة 4 — التجربة والهوية — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان
 
 **المرحلة:** المرحلة 3 — PD-10 — CLOSED — DECISION-015 ACCEPTED 2026-09-14 — المرحلة 3 CLOSED — 64 → 66 facts — NEXT المرحلة 4 التجربة والهوية
 
-**الأدلة:** S10 العلامة v1.0, S03 المجموعات tool admin-only + Axis C Rail vs الصفحة, T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 + Reaction=12, T-02 المسارات /collections + /collections/[slug] existing, IA-01 Home=المكتبة + المجموعات كألبومات, P-31 Categories Removed Staged A/B + P-32 المجموعات بوصفها التصنيف الأساسي, P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة DECISION-003, P-05 قرار بشري + P-20 Rubric 6 بياناته جاهزة, P-13 المكتبة Size 300-500, DECISION-014 Categories كامل Removal, DECISION-008 Acquisition من بحث SEO, CONFLICT-009 CLOSED, المجموعات role VERSION DRIFT, 6K المشرف CRUD المجموعات existing
+**الأدلة:** علامة S10 v1.0؛ وأداة المجموعات المخصصة للمشرف فقط في S03، ونقاش المحور C حول الشريط مقابل الصفحة؛ وبيانات T-03: Collection=3 مع `students` و`group-chat` و`no-context`، وCollectionItem=8، وReaction=12؛ ومسارا T-02 `/collections` و`/collections/[slug]` الموجودان؛ وIA-01 الذي يجعل الصفحة الرئيسية هي المكتبة ويعامل المجموعات كألبومات؛ وP-31 إزالة الفئات على مرحلتين وP-32 المجموعات بوصفها التصنيف الأساسي؛ وP-06 الحفظ كإجراء رئيسي وP-07 قائمة المحفوظات الموحدة وفق DECISION-003؛ وP-05 القرار البشري وP-20 معايير التقييم الستة وبيانات الجاهزية؛ وP-13 العدد المستهدف 300-500؛ وDECISION-014 لإزالة الفئات بالكامل؛ وDECISION-008 لاكتساب المستخدمين من البحث وSEO؛ وإغلاق CONFLICT-009؛ وتعارض VERSION DRIFT المتعلق بدور المجموعات؛ وإدارة CRUD للمجموعات لدى المشرف ضمن 6K.
 
 ---
 
@@ -1244,10 +1244,10 @@
 - Multi-membership: نعم — الرياكشن في أكثر من مجموعة — مثال جامعة → طلاب+قروبات+بلا سياق — Schema يدعم FK مركّب — لا حد أقصى
 - حفظ المجموعة: نعم — Follow — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — قائمة المحفوظات الموحدة تبقى — Save فردي + Follow مجموعة — P-06 + P-07 متوافق
 - كم عند الإطلاق: 3 الموجودة فقط طلاب قروبات بلا سياق تُبقى كما هي — لا إضافة جديدة — التوسع لاحقًا حسب النمو — بساطة
-- SEO: نعم — قابلة للفهرسة — /collections Meta title "المجموعات | يمن رياكت" + /collections/[slug] Title "[اسم] | يمن رياكت" + Meta description + OpenGraph image غلاف + Canonical URL + Sitemap يتضمنها — اكتشاف من بحث
+- **SEO:** نعم، المجموعات قابلة للفهرسة. يُحدد Meta title للمسار `/collections` بالنص «المجموعات | يمن رياكت»، وللمسار `/collections/[slug]` بالنص «[اسم] | يمن رياكت»، مع Meta description وصورة غلاف OpenGraph وCanonical URL وSitemap. الهدف دعم الاكتشاف عبر البحث.
 - السبب: DECISION-014 المجموعات تصبح أساسية P-32 + السياق أقوى من العاطفة طلاب أوضح من سخرية + Curated جودة الأدمن وحده + Multi-membership مرونة + Follow تفاعل بدون Boards + SEO اكتشاف صفحات موضوعية + 3 مجموعات بسيط + Rail+الصفحة حضر متوازن
 - REJECTED: من ينشئ ب المستخدمون فقط جودة منخفضة + ج الاثنان تعقيد Boards مؤجلة + د تلقائي لا يحترم السياق + كيف يدخل ب تلقائي الأدمن يقرر + ج تلقائي+موافقة تعقيد + أين تظهر أ Rail فقط تحتاج صفحة + ب الصفحة فقط Rail حيوي + Multi ب لا يقيد المرونة + حفظ أ لا Follow قيمة + ج Group+Flat مختلط Flat تبقى + كم ب 3+5-10 لا حاجة + SEO ب لا نريد الاكتشاف
-- الأثر: P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — 64→66 — P-32 UPDATED يُعزَّز — PD-09 Categories Removed لا تعارض متكامل P-31+P-32+P-33+P-34 — P-06 Save core CTA Follow منفصل قائمة المحفوظات الموحدة تبقى ليس Board — P-20 Rubric لا يشمل ينتمي لمجموعة يبقى كما هو — 6K يبقى يُوسَّع المرحلة7 — Schema لا Migration Multi يدعم Follow قد يحتاج جدول جديد — T-02 /collections + /collections/[slug] يُحسَّنان — المرحلة4 ترتيب Rail+تصميم بطاقة+دراسة 9 ألوان+Safe Area+Overlays+Qussasa — المرحلة5 المجموعات في Bottom Nav؟ Follow في /saved — المرحلة6 تدفق Follow+Saved+إضافة عند قبول مساهمة — المرحلة7 SEO Metadata+Sitemap+OpenGraph+Canonical+Follow Schema
+- **الأثر:** اعتماد P-33 للمجموعات المنسقة بواسطة المشرف فقط، وP-34 للعضوية المتعددة والمتابعة وSEO؛ ويرتفع عدد الحقائق من 64 إلى 66، ويُعزّز P-32. لا تعارض في إزالة الفئات وفق PD-09؛ فـP-31 وP-32 وP-33 وP-34 متكاملة. تظل المتابعة منفصلة عن الحفظ الفردي وفق P-06؛ وتبقى قائمة المحفوظات الموحدة، ولا توجد Boards. لا تضيف معايير التقييم في P-20 شرط الانتماء إلى مجموعة. تبقى وظائف الإدارة ضمن 6K مع توسعتها في المرحلة 7. لا يتطلب Schema ترحيلًا الآن؛ والعضوية المتعددة مدعومة، وقد تحتاج المتابعة إلى جدول جديد. يُحسَّن المساران `/collections` و`/collections/[slug]` في T-02. التفاصيل المؤجلة: المرحلة 4 لترتيب Rail وتصميم البطاقة ودراسة الألوان التسعة وSafe Area وOverlays وQussasa؛ والمرحلة 5 لتحديد المجموعات في Bottom Nav والمتابعة في `/saved`؛ والمرحلة 6 لتدفق المتابعة وربطها بالمحفوظات والإضافة عند قبول المساهمة؛ والمرحلة 7 لبيانات SEO الوصفية وSitemap وOpenGraph وCanonical وFollow Schema.
 - تفاصيل مؤجلة: ترتيب Rail قبل/بعد جديد المكتبة؟ كم 3/5/10؟ → المرحلة4 + تصميم بطاقة عنوان+عدد+غلاف صورة أول رياكشن؟ → المرحلة4 + Follow في /saved قسم منفصل؟ تبويب؟ → المرحلة5+6 + المجموعات في Bottom Nav؟ → المرحلة5 + علاقة المجموعات بـSubmissions → المرحلة6
 - Revisable مرن: يمكن تعديل أي بند لاحقًا — Multi قد يُقيَّد — Follow قد يُوسَّع/يُقيَّد — SEO قد يُخفَّف
 - المرحلة 3 CLOSED — نظام المحتوى والتحرير مكتمل الآن PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10 — NEXT المرحلة 4 التجربة والهوية — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — لا Migration — لا تنفيذ — لا تعديل العلامة
@@ -1271,8 +1271,8 @@
 **السابق → الجديد:**
 
 - **السابق:**
-  - العلامة v1.0 LOCKED (YemReact-العلامة-v1.0-LOCKED.html) — Qussasa Mark + Peel + العلامة المائية 9-15% أعلى + ظل مزدوج + Safe Area 6% top 20% bottom 14% right 6% left + قلب الكتلة — كان LOCKED لكنه تاريخي بعد رحلة العلامة Direction الجديدة
-  - B-01 to B-08 — العلامة Truth — LOCKED — Ink, Qishr Amber, Paper, Coral — Qussasa + العلامة المائية concept — CONFIRMED but CONFLICTED spec 11% vs 14% — CONFLICT-019 OPEN
+  - العلامة v1.0 المقفلة (`YemReact-العلامة-v1.0-LOCKED.html`) — تتضمن Qussasa Mark وPeel والعلامة المائية بنسبة 9-15% في الأعلى مع ظل مزدوج، وSafe Area بنسبة 6% أعلى و20% أسفل و14% يمين و6% يسار، وقاعدة قلب الكتلة. كانت مقفلة، لكنها أصبحت تاريخية بعد مسار اختيار اتجاه العلامة الجديد.
+  - B-01 إلى B-08 — حقائق العلامة — LOCKED — الألوان Ink وQishr Amber وPaper وCoral، ومفهوم Qussasa والعلامة المائية — CONFIRMED مع وجود تعارض بين المواصفة 11% و14% — CONFLICT-019 ما يزال OPEN.
   - PD-14 العلامة المائية Spec — OPEN — HISTORY+EVIDENCE done — 9-15% أعلى بظل مزدوج vs 14% أسفل-يمين بلا ظل — يحتاج قرار PD-I05
   - S10 العلامة v1.0 LOCKED — Persona مثل شعبي رقمي — "خذها. حطها. يمنية." — B-02 + B-03
   - المرحلة 3 CLOSED — 66 facts — NEXT المرحلة 4 التجربة والهوية — ترتيب Rail + تصميم بطاقة + دراسة 9 ألوان + Safe Area + Overlays + Qussasa + العلامة المائية 11% vs 14% — كان NEXT
@@ -1285,7 +1285,7 @@
 
 **السبب:**
 
-1) يحل PD-I01 العلامة Direction — المرحلة 4 إعادة تأسيس الهوية — رحلة اختيار منهجية: Claude 4.5 4 اتجاهات أولى متحف مرفوضة → DeepSeek فلسفة Modern المنتج First, Yemeni Character Second → ChatGPT مراجعة + المحتوى Art Direction → Claude 4.5 4 اتجاهات ثانية حديثة + بصمة خفيفة → 4 Artifacts بصرية HTML mockups → حمدان اختار Direction C الختم — قرار مؤسس
+1) يحسم PD-I01 توجه العلامة — إعادة تأسيس الهوية في المرحلة 4 — عبر رحلة اختيار منهجية: أربعة اتجاهات أولى من Claude 4.5 بطابع متحفي رُفضت؛ ثم طرح DeepSeek فلسفة «المنتج الحديث أولًا، والشخصية اليمنية ثانيًا»؛ ثم مراجعة ChatGPT مع التوجه الفني للمحتوى؛ ثم أربعة اتجاهات ثانية حديثة ببصمة خفيفة من Claude 4.5؛ ثم أربعة نماذج HTML بصرية. اختار حمدان الاتجاه C «الختم» — بقرار من المؤسس.
 2) يتوافق مع DECISION-001 تعريف المنتج Hybrid مكتبة مصنفة مسبقًا قابلة للبحث جاهزة للاستخدام الفوري — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing واسع Linear-style — حديث 100% — لا متحف
 3) يستغل حقيقة بنيوية لا يملكها المنافسون: المحتوى فيه شخصيات يمنية بالاسم (مصطفى المومري، هديل مانع) — ميزة Giphy/Pinterest لا يملكانها — chips اسم الشخصية تصنيف موازٍ للـالمجموعات — P-32 المجموعات بوصفها التصنيف الأساسي + P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — الآن chips طبقة اكتشاف ثانية — P-14 طبيعة البحث اسم الشخص + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07
 4) يحل CONFLICT-019 جزئيًا: العلامة المائية القديم 11% vs 14% — الآن العلامة المائية الجديد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — مكان محدد يُحدد في PD-I05 — ليس 11% أعلى-يمين بظل مزدوج ولا 14% أسفل-يمين بلا ظل — تفاصيل PD-I05 — B-07 القديم يصبح HISTORICAL — الجديد هندسي مجرد
@@ -1309,7 +1309,7 @@
 - PD-I01 CLOSED — المرحلة 4 إعادة تأسيس الهوية OPEN — PD-I01 العلامة Direction — Direction C الختم — ACCEPTED 2026-09-21 — 66 → 68 facts
 - P-35 NEW: العلامة Direction — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood منتج له نظام هوية صغير يتكرر بثقة بصمة استوديو لا زخرفة — فلسفة Modern المنتج First, Yemeni Character Second — البصمة حول نظام العلامة+الحركة — الشخصية اليمنية بنية تصنيف chips بدل زخرفة — يستغل حقيقة بنيوية شخصيات يمنية بالاسم ميزة لا يملكها Giphy/Pinterest — 3 Signature Anchors العلامة المائية موحد شكل هندسي مجرد صغير جدًا زاوية ثابتة كل رياكشن + الحركة Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة + chips اسم الشخصية تحت بعض البطاقات اختياري تصنيف موازٍ للـالمجموعات — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing واسع Linear-style + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — المحتوى Art Direction thumbnails تُقص لإطار موحد + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — اختبارات اجتازها إخفاء/إظهار + متحف + حداثة — Revisable مرن — تفاصيل PD-I02+I03+I04+I05+I06+I09
 - الحقائق الكانونية: 66 → 67 (9 brand + 34 product? actually 9 brand + 35 product + 6 IA + 10 technical + 8 security = 68? but 66→67 per count — P-35)
-- B-01 to B-08 — العلامة v1.0 LOCKED — الآن HISTORICAL / SUPERSEDED partially — B-07 العلامة المائية تقشّر ورقي + Qussasa يصبح HISTORICAL — الجديد العلامة المائية هندسي مجرد — B-04 Qussasa Mark يصبح HISTORICAL — الجديد chips اسم الشخصية — B-06 9 category colors محفوظة للدراسة المرحلة4 → الآن قد تُدرس في PD-I03 Colors لكن Direction C لا رموز ثقافية مباشرة — لا تكثيف — B-01 العلامة v1.0 LOCKED exists يبقى كمرجع تاريخي لكن Direction الجديد يتفوق — يحتاج مراجعة المرحلة 4
+- B-01 إلى B-08 — كانت هوية v1.0 مقفلة، وأصبحت الآن تاريخية ومتجاوزة جزئيًا. أصبحت صياغة B-07 القديمة للعلامة المائية ذات التقشّر الورقي وعلامة Qussasa تاريخية، وحل محلها مفهوم هندسي مجرد للعلامة المائية. وأصبحت صياغة B-04 السابقة لعلامة Qussasa تاريخية في سياق التصور الأول، بينما أصبح التركيز الجديد على شرائح أسماء الشخصيات. وتظل ألوان الفئات التسعة في B-06 محفوظة للدراسة في المرحلة 4 ضمن PD-I03، لكن الاتجاه C لا يعتمد رموزًا ثقافية مباشرة. لا يعني ذلك تكثيف الهوية أو حذف سجلها. ويظل وجود ملف هوية v1.0 حقيقة تاريخية مرجعية، لكن الاتجاه الأحدث له الأولوية ويحتاج إلى مراجعة ضمن المرحلة 4.
 - CONFLICT-019 العلامة المائية Spec 11% vs 14% — يحل جزئيًا — العلامة المائية الجديد شكل هندسي مجرد صغير — ليس 11% ولا 14% — تفاصيل PD-I05 — CONFLICT-019 يبقى OPEN حتى PD-I05 يحدد مكان/حجم/شكل نهائي — لكن المبدأ تغير من تقشّر+Qussasa إلى هندسي مجرد
 - P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة + P-09 الحلقة الأساسية + P-34 Follow — متوافق — الحركة Signature يعزز Save
 - P-14 طبيعة البحث + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07 — متوافق — chips اسم الشخصية تصنيف موازٍ يعزز البحث by person
@@ -1317,26 +1317,26 @@
 - P-29 نسبة أبعاد العرض أي مقاس مسموح + لا فراغ أسود — متوافق — العلامة المائية موحد + thumbnails تُقص لإطار موحد — بدون فراغ أسود
 - المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 العلامة Direction — العلامة Direction يبني فوق نظام المحتوى والتحرير — لا يلغيه — P-12 Value + P-13 300-500 + P-20 Rubric + P-25 مسار المعالجة + P-27 المدة + P-29 الأبعاد كلها تبقى
 - المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED — يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 بطاقة الرياكشن + PD-I09 الحركة — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-07 العلامة المائية تقشّر+Qussasa → HISTORICAL SUPERSEDED by DECISION-I01 العلامة المائية هندسي مجرد — B-04 Qussasa Mark → HISTORICAL — العلامة v1.0 LOCKED → HISTORICAL reference — CONFLICT-019 partially resolved — PD-14 العلامة المائية Spec OLD → SUPERSEDED by PD-I05 NEW
-- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — العلامة Direction الختم — المرحلة 4 OPEN
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: انتقلت صياغة العلامة المائية القديمة في B-07 ذات التقشّر وQussasa إلى الحالة التاريخية وتجاوزها DECISION-I01 بمفهوم العلامة المائية الهندسي المجرد. كما أصبحت صياغة Qussasa Mark في B-04 مرجعًا تاريخيًا جزئيًا، وأصبحت هوية v1.0 المقفلة مرجعًا تاريخيًا. حُسم CONFLICT-019 جزئيًا، وأصبحت مواصفة العلامة المائية القديمة PD-14 متجاوزة بالمواصفة الجديدة PD-I05.
+- YEMREACT-REFORMATION-MASTER-PLAN.md وPROJECT_CONTEXT_AND_DECISIONS.md وخارطة الطريق تحتاج إلى تحديث: توجه العلامة «الختم» والمرحلة 4 OPEN.
 - NEXT: المرحلة 4 — PD-I02 Logo/Mark — HISTORY+EVIDENCE فقط — ما هي العلامة الجديدة؟ هل Qussasa تبقى أم شكل هندسي مجرد؟ — بانتظار أمر حمدان
 
 **المرحلة:** المرحلة 4 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED 2026-09-21 — العلامة Direction الختم — NEXT PD-I02 + PD-I05 + PD-I09 + PD-I06
 
-**الأدلة:** Claude 4.5 4 directions first (Transistor, Qamaria, Souq, Mathal) → Rejected Museum — DeepSeek philosophy Modern المنتج First, Yemeni Character Second — ChatGPT review + المحتوى Art Direction — Claude 4.5 4 directions second (Angle, Letter, Khatm, Rhythm) — 4 Artifacts HTML mockups visual — Hamdan chose Direction C Al-Khatm — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو — 3 Signature Anchors العلامة المائية+الحركة+chips — Modern UI شبكة Masonry على نمط Pinterest + البحث instant + Spacing Linear + No heritage in UI — المحتوى Art Direction thumbnails cropped unified + Captions Yemeni dialect + Character taxonomy — Tests Hide/Show + Museum + Modernity passed — S10 العلامة v1.0 LOCKED historical — B-02 B-03 — P-01 to P-34 — DECISION-013 الأبعاد + CONFLICT-019 — المرحلة 3 CLOSED 66 facts
+**الأدلة:** أربعة اتجاهات أولى من Claude 4.5 (Transistor وQamaria وSouq وMathal) رُفضت بسبب الطابع المتحفي؛ وطرح DeepSeek فلسفة «المنتج الحديث أولًا، والشخصية اليمنية ثانيًا»؛ وراجع ChatGPT التوجه الفني للمحتوى؛ ثم قدّم Claude 4.5 أربعة اتجاهات ثانية (Angle وLetter وKhatm وRhythm)، مع أربعة نماذج HTML بصرية. اختار حمدان Direction C «Al-Khatm». الشخصية: منهجية وواثقة، والشخصيات هي البطل. الطابع: بصمة استوديو. مرتكزات الهوية الثلاثة: العلامة المائية والحركة وشرائح الشخصيات. الأساس البصري حديث: شبكة Masonry على نمط Pinterest، وبحث فوري، وتباعد على نمط Linear، ولا استخدام للتراث في الواجهة. توجه المحتوى: صور مصغرة مقصوصة بإطار موحد، ونصوص مصاحبة باللهجة اليمنية، وتصنيف للشخصيات. اجتازت الاختبارات المتعلقة بالإخفاء والإظهار والطابع المتحفي والحداثة. وتبقى هوية S10 v1.0 مرجعًا تاريخيًا. تشمل الأدلة B-02 وB-03 وP-01 إلى P-34 وDECISION-013 المتعلق بالأبعاد وCONFLICT-019. أُغلقت المرحلة 3 عند 66 حقيقة.
 
 ---
 
 ## الموضوع 11 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED — المرحلة 4 — العلامة Direction الختم
 
-- العلامة Direction: Direction C — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو لا زخرفة — Modern المنتج First, Yemeni Character Second — DeepSeek + ChatGPT
+- **توجه العلامة:** الاتجاه C — الختم (Al-Khatm). الشخصية منهجية وواثقة، والشخصيات هي البطل؛ والطابع بصمة استوديو لا زخرفة. الفلسفة: المنتج الحديث أولًا، والشخصية اليمنية ثانيًا — وفق مسار DeepSeek وChatGPT.
 - رحلة: Claude 4.5 4 أولى متحف مرفوضة (ترانزستور، قمرية، السوق، المثل) → DeepSeek فلسفة حديث أولًا يمني ثانيًا → ChatGPT مراجعة + المحتوى Art Direction → Claude 4.5 4 ثانية (الزاوية، الحرف، الختم، الإيقاع) حديثة بصمة خفيفة → 4 Artifacts HTML mockups → حمدان اختار C الختم
 - 3 Signature Anchors: 1) العلامة المائية موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي زاوية ثابتة كل رياكشن مكان يُحدد PD-I05 — 2) الحركة Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة لـCollection توقيع فريد — 3) chips اسم الشخصية تحت بعض البطاقات اختياري مثال مصطفى المومري هديل مانع تصنيف موازٍ للـالمجموعات لا يظهر في كل بطاقة فقط المعروفة
 - Modern UI Foundation: شبكة Masonry على نمط Pinterest + البحث فوري بلا احتكاك + Spacing واسع Linear-style + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — P-08 + IA-01 + IA-04 + P-03 متوافق
 - المحتوى Art Direction: thumbnails تُقص لإطار موحد بدون فراغ أسود + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — P-12 + P-20 + P-15 متوافق
 - اختبارات: إخفاء/إظهار Pinterest عادي → YemReact واضح + متحف لا رموز مباشرة + حداثة Pinterest+Linear+Superhuman حديث 100%
 - REJECTED: Direction A الزاوية آمنة جدًا بصمة 2-3px + Direction B الحرف خط عربي فقط + Direction D الإيقاع بصمة ضعيفة + 4 الأولى متحف + كل الرموز اليمنية المباشرة + المتحف كفلسفة
-- الأثر: P-35 العلامة Direction الختم — 66→68 facts — B-01 to B-08 العلامة v1.0 LOCKED الآن HISTORICAL partially B-07 تقشّر+Qussasa → هندسي مجرد B-04 Qussasa → chips CONFLICT-019 partially resolved العلامة المائية جديد هندسي مجرد ليس 11% ولا 14% تفاصيل PD-I05 — P-06 Save+الحركة متوافق — P-14 البحث+chips متوافق — P-32 المجموعات+chips طبقة ثانية موازية — P-29 الأبعاد+العلامة المائية موحد+thumbnails مقصوصة — المرحلة3 CLOSED لا تعارض — المرحلة4 OPEN PD-I01 CLOSED يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 بطاقة الرياكشن + PD-I09 الحركة — لا كود/Git/DB توثيق فقط
+- **الأثر:** إضافة توجه العلامة «الختم» في P-35، وارتفاع الحقائق من 66 إلى 68. أصبحت صياغات B-01 إلى B-08 من هوية v1.0 تاريخية جزئيًا؛ وتغير مفهوم B-07 من التقشّر وQussasa إلى شكل هندسي مجرد، وأصبحت إشارة B-04 إلى Qussasa مرجعًا تاريخيًا في ذلك السياق. حُسم CONFLICT-019 جزئيًا: العلامة المائية الجديدة هندسية مجردة، ولا تعتمد نسبة 11% أو 14%؛ وتحدد تفاصيلها في PD-I05. يتوافق الحفظ في P-06 وP-07 مع الحركة، ويتوافق البحث في P-14 مع شرائح الشخصيات، وتعمل شرائح الشخصيات كطبقة اكتشاف ثانية موازية للمجموعات في P-32. ويتوافق P-29 مع الأبعاد المسموحة والعلامة المائية الموحدة والصور المصغرة المقصوصة. أُغلقت المرحلة 3 دون تعارض، وبدأت المرحلة 4 مع إغلاق PD-I01 وفتح PD-I02 للشعار/العلامة وPD-I03 للألوان وPD-I04 للطباعة وPD-I05 للعلامة المائية وPD-I06 لبطاقة الرياكشن وPD-I09 للحركة. لا كود أو Git أو DB؛ توثيق فقط.
 - NEXT: المرحلة 4 — PD-I02 Logo/Mark + PD-I05 العلامة المائية + PD-I09 الحركة + PD-I06 بطاقة الرياكشن — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — تفاصيل PD-I02+I03+I04+I05+I06+I09 تحدد التفاصيل — هذا القرار شخصية عامة لا تفاصيل
 
 
@@ -1358,8 +1358,8 @@
 **السابق → الجديد:**
 
 - **السابق:**
-  - B-04 Qussasa Mark: مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — CONFIRMED in العلامة v1.0 LOCKED — ثم في DECISION-I01 تم وضع B-04 كـ HISTORICAL جزئيًا مع B-07 العلامة المائية peel+Qussasa → هندسي مجرد — الآن يُعاد اعتماده
-  - B-01 العلامة v1.0 LOCKED exists as YemReact-العلامة-v1.0-LOCKED.html — CONFIRMED — S10 says built after test on 8 real scenarios — Qussasa اجتاز 8 سيناريوهات
+  - B-04 Qussasa Mark: مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين، مع ثقب تشغيل مثلث كفراغ سالب وفق fill-rule evenodd — CONFIRMED في هوية v1.0 المقفلة. ثم وُسم B-04 في DECISION-I01 بأنه تاريخي جزئيًا ضمن التصور السابق الذي ربط B-07 بالعلامة المائية المقشرة وQussasa ثم بمفهوم هندسي مجرد؛ ويُعاد اعتماده الآن.
+  - B-01: ملف الهوية v1.0 المقفل موجود باسم `YemReact-العلامة-v1.0-LOCKED.html` — CONFIRMED. يذكر S10 أنه بُني بعد اختباره في 8 سيناريوهات فعلية، وقد اجتازت Qussasa السيناريوهات الثمانية.
   - B-07 العلامة المائية: تقشّر ورقي بزاوية + شعار بداخله + نسخة مقواة بظل مزدوج — HISTORICAL SUPERSEDED by DECISION-I01 — الآن العلامة المائية سيُبنى على Qussasa Mark per DECISION-I02 — يفتح PD-I05
   - DECISION-I01 العلامة Direction الختم — Direction C — 3 Anchors — العلامة المائية موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — الآن Qussasa Mark v1.0 هو الـMark نفسه — التقشير = بصمة بصرية — متوافق مع Direction C — الختم
   - PD-I02 Logo/Mark كان OPEN — HISTORY+EVIDENCE done — يحتاج قرار
@@ -1398,7 +1398,7 @@
   - B-04 UPDATED: Qussasa Mark — من HISTORICAL → ACCEPTED — DECISION-I02 — Qussasa Mark v1.0 adopted as-is — مربع بزاوية مشطوفة + مثلث سالب — 16-512px — اجتاز 8 سيناريوهات
   - PD-I02 CLOSED — المرحلة 4 — 2026-09-23
   - يفتح: PD-I03 اللون النظام + PD-I05 العلامة المائية — العلامة المائية سيُبنى على Qussasa Mark — PD-I05 سيحدد كيف يُبنى العلامة المائية على Qussasa
-  - B-07 العلامة المائية: الآن — العلامة المائية سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05
+  - B-07 العلامة المائية: سيُبنى التصور الحالي على علامة Qussasa، وليس على شكل هندسي مجرد منفصل تمامًا؛ أي إنه قائم على Qussasa. تحدد PD-I05 التفاصيل. ويظل CONFLICT-019 محسومًا جزئيًا إلى أن تنهي PD-I05 التفاصيل.
   - Revisable: إذا احتجنا تحسين Qussasa لاحقًا → PD جديد — لا يمنع التطوير المستقبلي — مرن
   - No conflict المرحلة 3 — P-12 to P-34 + P-35 العلامة Direction الختم كلها تبقى — Qussasa Mark v1.0 يبني فوقها
   ```
@@ -1417,29 +1417,29 @@
 - Direction C — الختم الجديد (نسخة جديدة من الختم) — Claude — REJECTED per DECISION-I02 — Qussasa الحالي هو الختم نفسه — التقشير = بصمة — لا حاجة لختم جديد
 - Direction D — الإيقاع (بصمة ضعيفة جدًا) — Claude — REJECTED per DECISION-I02 — بصمة ضعيفة — Qussasa أوضح
 - كل النسخ المحسّنة المقترحة من Claude في H1-R2 — REJECTED per DECISION-I02 — كلها محاولات تحسين لمطلوب اجتاز اختبار — لا حاجة
-- Qussasa Mark Improvement (H1-R3) — لم يُنفذ — REJECTED per DECISION-I02 — اقتراح تحسين Qussasa — لم يُنفذ — Qussasa v1.0 adopted as-is — Improvement مؤجل لـ PD جديد إذا احتجنا
+- تحسين Qussasa Mark المقترح في H1-R3 لم يُنفذ — REJECTED وفق DECISION-I02. رُفض اقتراح تحسين Qussasa؛ فالعلامة v1.0 معتمدة كما هي. ويمكن تأجيل أي تحسين إلى قرار PD جديد إذا ظهرت حاجة.
 
 **الأثر:**
 
 - PD-I02 CLOSED — المرحلة 4 إعادة تأسيس الهوية — PD-I02 Logo/Mark — ACCEPTED 2026-09-23 — 68 → 69 facts
 - P-36 NEW: Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة — يوفر وقت المرحلة 4 — يفتح PD-I03+PD-I05
-- B-04 UPDATED: Qussasa Mark — من HISTORICAL SUPERSEDED by DECISION-I01 → ACCEPTED — DECISION-I02 — Qussasa Mark v1.0 adopted as-is — مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — 16-512px — اجتاز 8 سيناريوهات — B-01 العلامة v1.0 LOCKED reference — B-07 العلامة المائية سيُبنى على Qussasa Mark
-- B-07 العلامة المائية: UPDATE — العلامة المائية سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 partially resolved remains حتى PD-I05 — Old 11% vs 14% → الجديد Qussasa-based
-- الحقائق الكانونية: 68 → 69 (10 brand? Actually 9 brand + 35 product + 6 IA +10 tech +8 sec =68 → 9 brand? Let's recalc: B-04 UPDATED not new count + P-36 NEW = 69) — B-04 UPDATED — P-36 NEW
+- **B-04 محدث:** انتقلت حالة Qussasa Mark من HISTORICAL بعد DECISION-I01 إلى ACCEPTED وفق DECISION-I02. علامة Qussasa v1.0 معتمدة كما هي: مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين، وثقب تشغيل مثلث كفراغ سالب وفق fill-rule evenodd؛ تعمل بين 16 و512px واجتازت 8 سيناريوهات. يظل ملف B-01 v1.0 مرجعًا، وتُبنى العلامة المائية في B-07 على Qussasa Mark.
+- **B-07 العلامة المائية — تحديث:** سيُبنى التصور على Qussasa Mark، وليس على شكل هندسي مجرد منفصل تمامًا؛ بل هو قائم على Qussasa. تحدد PD-I05 التفاصيل. ويظل CONFLICT-019 محسومًا جزئيًا حتى تحدد PD-I05 التفاصيل؛ والتحول من 11% مقابل 14% أصبح إلى مفهوم قائم على Qussasa.
+- **الحقائق الكانونية:** 68 → 69. كان مجموع العلامة والمنتج وبنية المعلومات والتقنية والأمان 68؛ لم تُضف حقيقة علامة جديدة، بل أُضيفت P-36، مع تحديث B-04. لذلك أصبح العدد 69. B-04 محدث وP-36 جديد.
 - B-01 to B-09 — العلامة v1.0 LOCKED — الآن B-04 ACCEPTED — B-07 العلامة المائية Qussasa-based — B-09 العلامة Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark v1.0
-- CONFLICT-019 العلامة المائية Spec 11% vs 14% — partially resolved by DECISION-I01 abstract geometric — الآن update: العلامة المائية سيُبنى على Qussasa Mark — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05 يحدد مكان/حجم/شكل نهائي Qussasa-based
+- CONFLICT-019 — مواصفة العلامة المائية 11% مقابل 14% — حُسم جزئيًا بمفهوم الشكل الهندسي المجرد في DECISION-I01. ثم عُدّل التوجه لتُبنى العلامة المائية على Qussasa Mark وفق التحديث الحالي. وتحدد PD-I05 التفاصيل النهائية والمكان والحجم والشكل؛ ويظل التعارض محسومًا جزئيًا حتى ذلك الحين.
 - P-35 العلامة Direction الختم + P-36 Qussasa Mark v1.0 — متوافق — العلامة Direction + Mark — Direction C الختم + Qussasa تقشير=بصمة
 - P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة + P-34 Follow — متوافق — Qussasa Mark لا يؤثر على Save — الحركة PD-I09 سيُبنى لاحقًا
 - P-29 نسبة أبعاد العرض أي مقاس + لا فراغ أسود — متوافق — Qussasa Mark يعمل على أي مقاس — العلامة المائية Qussasa-based ديناميكي
 - المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 PD-I02 — Qussasa Mark v1.0 يبني فوق نظام المحتوى والتحرير — لا يلغيه
 - المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED العلامة Direction الختم + PD-I02 CLOSED Qussasa Mark v1.0 adopted — يفتح PD-I03 اللون النظام + PD-I05 العلامة المائية (Qussasa-based) + PD-I04 الطباعة + PD-I06 بطاقة الرياكشن + PD-I09 الحركة
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-04 Qussasa Mark → من HISTORICAL → ACCEPTED — DECISION-I02 — B-07 العلامة المائية → UPDATE Qussasa-based — CONFLICT-019 partially resolved → Qussasa-based — PD-I02 CLOSED
-- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — PD-I02 مغلق — Qussasa Mark v1.0 adopted — يفتح PD-I03+PD-I05
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: انتقلت B-04 Qussasa Mark من HISTORICAL إلى ACCEPTED وفق DECISION-I02؛ وتحدث B-07 العلامة المائية إلى مفهوم قائم على Qussasa. وتحوّل CONFLICT-019 جزئيًا إلى المفهوم نفسه، وأُغلق PD-I02.
+- YEMREACT-REFORMATION-MASTER-PLAN.md وPROJECT_CONTEXT_AND_DECISIONS.md وخارطة الطريق تحتاج إلى تحديث: أُغلق PD-I02، واعتمدت علامة Qussasa v1.0 كما هي، ويُفتح PD-I03 وPD-I05.
 - NEXT: المرحلة 4 — PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
 
 **المرحلة:** المرحلة 4 — PD-I02 — CLOSED — DECISION-I02 ACCEPTED 2026-09-23 — اعتماد علامة Qussasa v1.0 كما هي — NEXT PD-I03 + PD-I05
 
-**الأدلة:** العلامة v1.0 LOCKED YemReact-العلامة-v1.0-LOCKED.html S10 says built after test on 8 real scenarios, B-04 Qussasa Mark مربع بزاوية مشطوفة + مثلث سالب fill-rule evenodd, S01 Asset Inventory overlay PNGs watermark/qs.png 200, DECISION-I01 العلامة Direction الختم Direction C Persona منهجي واثق 3 Anchors العلامة المائية+الحركة+chips Modern UI على نمط Pinterest+البحث فوري, Claude H1-R2 4 directions A B C D + H1-R3 Qussasa Improvement proposed, Hamdan chose Qussasa v1.0 as-is — اجتاز 8 سيناريوهات — متوافق Direction C تقشير=بصمة — يعمل 16-512px — يوفر وقت المرحلة 4, المرحلة 4 OPEN PD-I01 CLOSED 68 facts
+**الأدلة:** ملف الهوية v1.0 المقفل `YemReact-العلامة-v1.0-LOCKED.html`، وإفادة S10 بأنه بُني بعد اختبار 8 سيناريوهات فعلية، وتفاصيل B-04 لشكل Qussasa والمثلث السالب وقيمة fill-rule evenodd، وجرد الأصول S01 الذي يعرض ملفات overlay PNG ونجاح `watermark/qs.png` برمز 200، وقرار DECISION-I01 بشأن توجه العلامة «الختم» والشخصية والمرتكزات الثلاثة والتصميم الحديث، واتجاهات Claude H1-R2 الأربعة ومقترح H1-R3 لتحسين Qussasa، واختيار حمدان اعتماد Qussasa v1.0 كما هي بعد اجتياز 8 سيناريوهات وتوافقها مع التقشير بوصفه بصمة بصرية، وعملها ضمن 16-512px، وتوفيرها وقت المرحلة 4. كانت المرحلة 4 مفتوحة وPD-I01 مغلقًا عند 68 حقيقة.
 
 ---
 
@@ -1448,7 +1448,7 @@
 - Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات فعلية — العلامة v1.0 LOCKED — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة بصرية
 - السبب: 1) اجتاز 8 سيناريوهات 2) متوافق Direction C الختم 3) يعمل 16-512px 4) يوفر وقت المرحلة 4 للمواضيع الأكثر تأثيرًا PD-I03+PD-I05
 - Rejected: Direction A الزاوية + Direction B الحرف + Direction C الختم الجديد + Direction D الإيقاع + كل النسخ المحسّنة H1-R2 + Qussasa Improvement H1-R3 لم يُنفذ
-- الأثر: P-36 Qussasa Mark v1.0 adopted — B-04 UPDATED HISTORICAL→ACCEPTED — B-07 العلامة المائية سيُبنى على Qussasa Mark — PD-I02 CLOSED — يفتح PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — 68→69 facts — Revisable إذا احتجنا تحسين Qussasa → PD جديد — لا يمنع التطوير المستقبلي
+- **الأثر:** اعتماد P-36 لعلامة Qussasa v1.0 كما هي؛ وتحديث B-04 من HISTORICAL إلى ACCEPTED؛ وتثبيت أن العلامة المائية في B-07 ستُبنى على Qussasa Mark؛ وإغلاق PD-I02؛ وفتح PD-I03 لنظام الألوان وPD-I05 للعلامة المائية القائمة على Qussasa. ارتفع العدد من 68 إلى 69 حقيقة. يظل التحسين المستقبلي قابلًا للنقاش عبر قرار PD جديد إذا ظهرت حاجة.
 - NEXT: PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 
@@ -1461,17 +1461,17 @@
 
 **Context — رحلة الاختيار:**
 
-1. DECISION-I01 العلامة Direction الختم Direction C ACCEPTED 2026-09-21 — Modern المنتج First — 3 Anchors — Modern UI على نمط Pinterest
+1. DECISION-I01 توجه العلامة «الختم» — Direction C — ACCEPTED بتاريخ 2026-09-21 — فلسفة المنتج الحديث أولًا — ثلاثة مرتكزات — واجهة حديثة على نمط Pinterest.
 2. DECISION-I02 اعتماد علامة Qussasa v1.0 كما هي ACCEPTED 2026-09-23 — مربع بزاوية مشطوفة + مثلث سالب — 16-512px — اجتاز 8 سيناريوهات
 3. Claude أنتج 4 أنظمة ألوان في H1-R2/H1-R3: النظام 1 كهرماني فقط + النظام 2 نيلي + النظام 3 متعدد Accents + النظام 4 رمادي فقط — مع 3 Accents ثابتة مقترحة
-4. Prototype موقع تجريبي يُظهر: Home شبكة Masonry على نمط Pinterest + نافذة الإعدادات (3 accents + theme + motion) + Qussasa Mark في الترويسة + Captions بلهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — المرجع البصري
+4. عرض النموذج الأولي التجريبي: الصفحة الرئيسية بشبكة Masonry على نمط Pinterest، ونافذة إعدادات بثلاثة ألوان إبراز مع خيارات المظهر والحركة، وعلامة Qussasa في الترويسة، ونصوص مصاحبة باللهجة اليمنية، وقائمة محفوظات موحدة بإشارة Bookmark، وشارة للمدة — بوصفه مرجعًا بصريًا.
 5. حمدان اختار: نظام ألوان متعدد + إعدادات المستخدم — نظام الألوان متعدد اللمسات
 
 **السابق → الجديد:**
 
 - **السابق:**
-  - B-05 العلامة colors foundation: Ink, Qishr Amber, Paper, Coral, Warm Grey etc. — Qishr from Yemeni coffee, not flag — CONFIRMED as foundation intent — S10 explicit list + rationale avoiding cliché — S09 tokens.css matches LOCKED — مرتفع for intent, متوسط for exact hex (conflict S05 #006633 vs S10 #121214)
-  - B-06 9 category colors: ضحك #F4C430, صدمة #7C5CFF, غضب #C81E3A, استغراب #2CB6C4, إحراج/صمت #F17FB2, موافقة #4CAF6D, رفض #6E8296, سخرية #D98E04, حماس #E8712E — انبهار merged into استغراب — CONFIRMED — S10 explicit list — محفوظة للدراسة المرحلة4 per DECISION-014 — الآن لا تُستخدم كفلتر — Categories Removed — تبقى للدراسة مرئي Accents/Mood Tags
+  - B-05 أساس ألوان العلامة: Ink وQishr Amber وPaper وCoral وWarm Grey وغيرها. مصدر Qishr هو القهوة اليمنية لا العلم. CONFIRMED بوصفه توجهًا تأسيسيًا؛ وتعرض S10 القائمة الصريحة ومبررات تجنب الابتذال، وتتطابق tokens.css في S09 مع الهوية المقفلة. مستوى الثقة مرتفع في التوجه ومتوسط في قيم hex الدقيقة بسبب التعارض بين S05 (#006633) وS10 (#121214).
+  - B-06 ألوان الفئات التسعة: ضحك #F4C430، صدمة #7C5CFF، غضب #C81E3A، استغراب #2CB6C4، إحراج/صمت #F17FB2، موافقة #4CAF6D، رفض #6E8296، سخرية #D98E04، وحماس #E8712E. دُمج انبهار ضمن استغراب — CONFIRMED وفق قائمة S10. بقيت الألوان محفوظة للدراسة في المرحلة 4 وفق DECISION-014؛ ولا تُستخدم الآن كمرشح للفئات بعد إزالتها، ويمكن دراستها لاحقًا كألوان إبراز أو وسوم مزاجية.
   - B-01 العلامة v1.0 LOCKED — Ink #121214 + Qishr Amber + Paper — S10 — 8 scenarios test
   - P-08 طريقة العرض شبكة Masonry على نمط Pinterest بصري فقط — P-35 العلامة Direction الختم Modern UI Foundation — P-36 Qussasa Mark v1.0 الترويسة
   - PD-I03 اللون النظام كان OPEN — HISTORY+EVIDENCE done — يحتاج قرار
@@ -1558,10 +1558,10 @@
 **السبب:**
 
 1) يحل PD-I03 اللون النظام — المرحلة 4 إعادة تأسيس الهوية — رحلة: Claude 4 أنظمة ألوان — Prototype تجريبي يُظهر Home+Masonry+نافذة الإعدادات+Qussasa Mark+Captions+قائمة المحفوظات الموحدة+المدة badge — حمدان اختار Multi-Accent — قرار مؤسس
-2) يتوافق مع DECISION-I01 العلامة Direction الختم — Modern المنتج First, Yemeni Character Second — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing Linear + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — Multi-Accent يعطي شخصية بدون تراث — حديث 100%
-3) يتوافق مع DECISION-I02 اعتماد علامة Qussasa v1.0 كما هي — Qussasa Mark في الترويسة — Accent الافتراضي قهري/كهرماني Qussasa-derived — مستمد من Qussasa — Qishr Amber — العلامة v1.0 LOCKED — B-05 + B-04 — Ink/Paper/Grey Monochrome + Qussasa Amber
+2) يتوافق مع DECISION-I01، توجه العلامة «الختم»: المنتج الحديث أولًا، والشخصية اليمنية ثانيًا. وتقوم الواجهة الحديثة على شبكة Masonry على نمط Pinterest، وبحث فوري، وتباعد على نمط Linear، ونظام بصري واحد صارم، وتدفقات حساب قياسية، دون استخدام التراث في الواجهة. يمنح نظام الألوان متعدد اللمسات شخصية دون الاستناد إلى التراث.
+3) يتوافق مع DECISION-I02، اعتماد علامة Qussasa v1.0 كما هي؛ تظهر علامة Qussasa في الترويسة، ويكون لون الإبراز الافتراضي كهرمانيًا مشتقًا من Qussasa وQishr Amber في هوية v1.0. ويرتبط ذلك بـB-05 وB-04، مع أساس أحادي اللون من Ink/Paper/Grey ولمسة Qussasa Amber.
 4) يعطي تحكم للمستخدم — نافذة الإعدادات "على ذوقك" — 3 Accents اختيارية + Theme نهاري/ليلي/تلقائي + Reduce الحركة On/Off + زر استعادة الإعدادات — يحترم تفضيلات — P-15 Audience أي شخص في موقف — Device جوال متوسط 30% قوي 10% ضعيف — Theme ليلي/تلقائي يحسن تجربة — Reduce الحركة يحترم Accessibility
-5) يرفض الأنظمة المحدودة — النظام 1 كهرماني فقط محدود — النظام 2 نيلي يفقد الدفء اليمني — النظام 4 رمادي فقط بلا شخصية — 3 Accents ثابتة نستخدم متعدد — Multi-Accent مرن — Base Monochrome + Accent افتراضي Qussasa + Accents اختيارية Amber/Purple/Teal — يعطي دفء + شخصية + مرونة
+5) يرفض الأنظمة محدودة الخيارات: النظام 1 كهرماني فقط، والنظام 2 نيلي يفقد الدفء اليمني، والنظام 4 رمادي فقط بلا شخصية. كما رُفض تثبيت ثلاثة ألوان إبراز دون اختيار للمستخدم. البديل المرن: أساس أحادي اللون، ولون Qussasa افتراضي، وألوان اختيارية Amber/Purple/Teal؛ بما يوفر الدفء والشخصية والمرونة.
 6) يفتح المرحلة 4 — PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد — تفاصيل لاحقة — هذا القرار يحدد Palette العامة لا التفاصيل الدقيقة hex
 7) يتوافق مع المرحلة 3 CLOSED — P-12 Value منتقاة + قابلة للبحث + جاهزة + P-13 300-500 + P-20 Rubric 6 + P-25 مسار المعالجة + P-27 المدة 2-60s badge + P-29 الأبعاد أي مقاس + P-31 Categories Removed + P-32 المجموعات أساسي — لا تعارض — اللون النظام يبني فوق نظام المحتوى والتحرير
 
@@ -1570,37 +1570,37 @@
 - النظام 1 (الكهرماني فقط) — محدود — REJECTED per DECISION-I03 — كهرماني فقط محدود — لا يعطي خيارات للمستخدم — يفقد مرونة
 - النظام 2 (النيلي) — يفقد الدفء — REJECTED per DECISION-I03 — نيلي يفقد الدفء اليمني — Qishr Amber دافئ يمني — نيلي بارد لا يمثل
 - النظام 4 (رمادي فقط) — بلا شخصية — REJECTED per DECISION-I03 — رمادي فقط بلا شخصية — Monochrome Base موجود لكن يحتاج Accent — رمادي فقط ممل
-- 3 Accents ثابتة — نستخدم متعدد — REJECTED per DECISION-I03 — 3 Accents ثابتة = لا اختيار للمستخدم — Multi-Accent = Base + Default Qussasa + اختياري Amber/Purple/Teal + Theme + الحركة + نافذة الإعدادات "على ذوقك" — مرن
+- ثلاثة ألوان إبراز ثابتة — رُفضت وفق DECISION-I03 لأن المستخدم لن يملك خيارًا. النظام المعتمد متعدد اللمسات: أساس + Qussasa افتراضي + ألوان اختيارية Amber/Purple/Teal + المظهر + الحركة + نافذة الإعدادات «على ذوقك» — نظام مرن.
 
 **الأثر:**
 
 - PD-I03 CLOSED — المرحلة 4 إعادة تأسيس الهوية — PD-I03 اللون النظام — ACCEPTED 2026-09-23 — 69 → 70 facts
-- P-37 NEW: نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + نجاح/Warning/خطأ قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce الحركة On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف — Prototype مرجع بصري Home Masonry + وصف واجهة الإعدادات السابقة مؤرشف + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — ملاحظة موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
-- B-05 UPDATED: العلامة colors foundation — من CONFIRMED as foundation intent → ACCEPTED — DECISION-I03 — Base Ink/Paper/Grey Monochrome + Accent Qussasa-derived Qishr Amber + نجاح/Warning/خطأ قياسية + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة — نافذة الإعدادات "على ذوقك" — B-04 Qussasa Mark الترويسة — B-09 العلامة Direction الختم
-- B-06 9 category colors: يبقى محفوظ للدراسة — لا يُستخدم كفلتر — Categories Removed per DECISION-014 — يبقى للدراسة مرئي Accents/Mood Tags — لا علاقة مباشرة بـ Multi-Accent — لكن Purple/Teal/Amber قد تُستلهم منه مستقبلًا — للدراسة المرحلة4
+- **P-37 جديد:** نظام الألوان متعدد اللمسات — أساس Ink/Paper/Grey أحادي اللون، مع لون إبراز افتراضي كهرماني مشتق من Qussasa، وألوان نجاح وتحذير وخطأ قياسية، وألوان إبراز اختيارية Amber وPurple وTeal، وخيارات المظهر Day/Night/Auto مع Auto افتراضي وفق DECISION-5B.20، وخيار Reduce Motion On/Off، وصفحة إعدادات مستقلة؛ وقد أُرشف وصف واجهة الإعدادات السابق. النموذج الأولي مرجع بصري لشبكة Masonry في الصفحة الرئيسية، وعلامة Qussasa في الترويسة، والنصوص المصاحبة باللهجة اليمنية، وقائمة المحفوظات الموحدة، وشارة المدة. الموقع التجريبي ليس نهائيًا؛ و«الاستوديو» اسم إداري مؤقت؛ والبحث والتفاصيل النهائية مؤجلة حتى البناء الفعلي.
+- **B-05 محدث:** انتقل أساس ألوان العلامة من CONFIRMED بوصفه توجهًا تأسيسيًا إلى ACCEPTED وفق DECISION-I03: أساس Ink/Paper/Grey أحادي اللون، ولون Qishr Amber مشتق من Qussasa، وألوان نجاح وتحذير وخطأ قياسية، وألوان اختيارية Amber/Purple/Teal، وخيارات المظهر Day/Night/Auto وتقليل الحركة. نافذة الإعدادات «على ذوقك» ضمن النموذج السابق مؤرشفة. يتوافق ذلك مع علامة Qussasa في الترويسة وتوجه العلامة «الختم» في B-09.
+- **B-06 ألوان الفئات التسعة:** تظل محفوظة للدراسة ولا تستخدم مرشحًا بعد إزالة الفئات وفق DECISION-014. يمكن دراستها مستقبلًا كألوان إبراز مرئية أو وسوم مزاجية؛ ولا ترتبط مباشرة بنظام Multi-Accent، وإن كان من الممكن الاستلهام منها عند دراسة Purple/Teal/Amber. الدراسة ضمن المرحلة 4.
 - الحقائق الكانونية: 69 → 70 (9 brand + 37 product? Actually 9 brand + 37 product? Let's recalc: 9 brand + 36 product =45+24=69 → 9+37=46+24=70) — B-05 UPDATED — P-37 NEW
-- B-01 to B-09 — العلامة v1.0 LOCKED — الآن B-04 Qussasa Mark v1.0 ACCEPTED — B-05 Multi-Accent ACCEPTED — B-07 العلامة المائية Qussasa-based — B-09 العلامة Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark + Multi-Accent Qussasa-derived
-- P-35 العلامة Direction الختم + P-36 Qussasa Mark v1.0 + P-37 نظام الألوان متعدد اللمسات — متوافق — العلامة Direction + Mark + Colors — Direction C + Qussasa + Qussasa-derived Amber
+- B-01 إلى B-09 — هوية v1.0 مقفلة. أصبح B-04 لعلامة Qussasa v1.0 معتمدًا، وأصبح B-05 لنظام الألوان متعدد اللمسات معتمدًا، ويظل B-07 للعلامة المائية قائمًا على Qussasa، ويظل B-09 لتوجه العلامة «الختم». جميعها متوافقة: الاتجاه C «الختم» وعلامة Qussasa ونظام الألوان المشتق منها.
+- P-35 توجه العلامة «الختم» + P-36 علامة Qussasa v1.0 + P-37 نظام الألوان متعدد اللمسات — متوافقة. تتكامل هوية العلامة وعلامتها وألوانها: الاتجاه C وQussasa واللون الكهرماني المشتق من Qussasa.
 - P-07 قائمة المحفوظات الموحدة Bookmark + P-27 المدة badge — متوافق — Prototype يُظهر قائمة المحفوظات الموحدة + المدة badge — P-07 + P-27
 - P-08 شبكة Masonry على نمط Pinterest — متوافق — Prototype Home Masonry — P-08
 - P-15 Audience أي شخص في موقف — متوافق — نافذة الإعدادات "على ذوقك" + Theme Day/Night/Auto + Reduce الحركة — يحترم تفضيلات
 - المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 PD-I03 — نظام الألوان متعدد اللمسات يبني فوق نظام المحتوى والتحرير — لا يلغيه
-- المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED العلامة Direction + PD-I02 CLOSED Qussasa Mark + PD-I03 CLOSED Multi-Accent — يفتح PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-05 العلامة colors foundation → UPDATED ACCEPTED — DECISION-I03 Multi-Accent — B-06 9 category colors → يبقى محفوظ للدراسة — لا يُستخدم كفلتر — PD-I03 CLOSED
+- المرحلة 4 — التجربة والهوية — OPEN. أُغلق PD-I01 لتوجه العلامة، وPD-I02 لعلامة Qussasa، وPD-I03 لنظام الألوان متعدد اللمسات. ويفتح ذلك PD-I04 للطباعة، وPD-I05 للعلامة المائية القائمة على Qussasa، وPD-I06 لبطاقة الرياكشن، وPD-I08 للنظام النهاري/الليلي، وPD-I09 للحركة، مع موضوع جديد لواجهة الإعدادات.
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: حُدّث أساس ألوان العلامة B-05 إلى ACCEPTED وفق DECISION-I03 ونظام الألوان متعدد اللمسات. وتظل ألوان الفئات التسعة في B-06 محفوظة للدراسة ولا تُستخدم مرشحًا. أُغلق PD-I03.
 - YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — PD-I03 مغلق — نظام الألوان متعدد اللمسات — يفتح PD-I04+PD-I05+PD-I06+PD-I08+PD-I09+نافذة الإعدادات
 - NEXT: المرحلة 4 — PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
 
 **المرحلة:** المرحلة 4 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED 2026-09-23 — نظام الألوان متعدد اللمسات — NEXT PD-I04 + PD-I05 + PD-I06 + PD-I08 + PD-I09 + نافذة الإعدادات
 
-**الأدلة:** B-05 العلامة colors foundation Ink/Qishr Amber/Paper/Coral/Warm Grey Qishr from Yemeni coffee not flag, B-06 9 category colors #F4C430 #7C5CFF #C81E3A #2CB6C4 #F17FB2 #4CAF6D #6E8296 #D98E04 #E8712E, B-01 العلامة v1.0 LOCKED, B-04 اعتماد علامة Qussasa v1.0 كما هي, B-09 العلامة Direction الختم Direction C, P-08 شبكة Masonry على نمط Pinterest, P-07 قائمة المحفوظات الموحدة Bookmark, P-27 المدة 2-60s badge, P-35 العلامة Direction + P-36 Qussasa Mark, Claude 4 color systems 1 Amber only + 2 Indigo + 3 Multi-Accent + 4 Grey only + 3 Accents fixed, Prototype موقع تجريبي Home Masonry + نافذة الإعدادات 3 accents + theme + motion + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة + المدة badge, Hamdan chose نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey + Accent Qussasa-derived Amber + نجاح/Warning/خطأ + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + نافذة الإعدادات "على ذوقك" + إعادة الضبط, المرحلة 4 OPEN PD-I01 CLOSED PD-I02 CLOSED 69 facts
+**الأدلة:** أساس ألوان العلامة B-05: Ink وQishr Amber وPaper وCoral وWarm Grey، مع كون Qishr مستمدًا من القهوة اليمنية لا العلم؛ وألوان الفئات التسعة B-06 بالقيم #F4C430 و#7C5CFF و#C81E3A و#2CB6C4 و#F17FB2 و#4CAF6D و#6E8296 و#D98E04 و#E8712E؛ وهوية B-01 v1.0 المقفلة؛ واعتماد علامة Qussasa v1.0 كما هي في B-04؛ وتوجه العلامة «الختم» في B-09؛ وشبكة Masonry على نمط Pinterest في P-08؛ وقائمة المحفوظات الموحدة في P-07؛ وشارة المدة 2-60s في P-27؛ وP-35 وP-36. كما تشمل الأدلة أنظمة الألوان الأربعة التي راجعها Claude: كهرماني فقط، ونيلي، ومتعدد اللمسات، ورمادي فقط، إضافة إلى خيار ثلاثة ألوان ثابتة. ويعرض النموذج الأولي الصفحة الرئيسية ونافذة إعدادات بثلاثة ألوان وخيارات المظهر والحركة وعلامة Qussasa والتعليقات باللهجة اليمنية والحفظ الموحد وشارة المدة. اختار حمدان نظام الألوان متعدد اللمسات: أساس Ink/Paper/Grey، ولون Qussasa Amber، وألوان النجاح والتحذير والخطأ، وألوان اختيارية Amber/Purple/Teal، وخيارات Day/Night/Auto وتقليل الحركة وإعادة الضبط. المرحلة 4 مفتوحة، وأُغلق PD-I01 وPD-I02 عند 69 حقيقة.
 
 ---
 
 ## الموضوع 13 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED — المرحلة 4 — نظام الألوان متعدد اللمسات
 
-- نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + نجاح/Warning/خطأ قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce الحركة On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف
-- Palette: Base Ink/Paper/Grey + Accent Qussasa-derived + نجاح/Warning/خطأ — Accents اختيارية Amber/Purple/Teal — Theme Day/Night/Auto — Reduce الحركة On/Off — نافذة الإعدادات "على ذوقك"
-- Prototype مرجع بصري: Home شبكة Masonry على نمط Pinterest + نافذة الإعدادات 3 accents + theme + motion + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
+- نظام الألوان متعدد اللمسات: أساس أحادي اللون من Ink/Paper/Grey، ولون إبراز افتراضي كهرماني مشتق من Qussasa، وألوان نجاح وتحذير وخطأ قياسية، وألوان إبراز اختيارية Amber افتراضيًا مع Purple وTeal، وخيارات Day/Night/Auto للمظهر، مع Auto بوصفه الافتراضي الحالي وفق DECISION-5B.20، وخيار Reduce Motion On/Off. اعتمدت صفحة إعدادات مستقلة، وأُرشف وصف الواجهة السابقة.
+- **لوحة الألوان:** أساس Ink/Paper/Grey، ولون إبراز مشتق من Qussasa، وألوان النجاح والتحذير والخطأ، وألوان إبراز اختيارية Amber/Purple/Teal، وخيارات Day/Night/Auto للمظهر، وتقليل الحركة On/Off، ونافذة الإعدادات السابقة «على ذوقك».
+- **النموذج الأولي مرجع بصري:** الصفحة الرئيسية بشبكة Masonry على نمط Pinterest، ونافذة إعدادات بثلاثة ألوان وخيارات المظهر والحركة، وعلامة Qussasa في الترويسة، ونصوص مصاحبة باللهجة اليمنية، وقائمة المحفوظات الموحدة بإشارة Bookmark، وشارة المدة. الموقع التجريبي ليس نهائيًا؛ و«الاستوديو» اسم إداري مؤقت؛ والبحث والتفاصيل النهائية مؤجلة حتى البناء الفعلي.
 - السبب: 1) يحل PD-I03 2) متوافق Direction C الختم Modern المنتج First 3) متوافق Qussasa Mark v1.0 Qussasa-derived 4) تحكم للمستخدم نافذة الإعدادات 5) يرفض أنظمة محدودة 1/2/4 + 3 Accents ثابتة 6) يفتح PD-I04+I05+I06+I08+I09+نافذة الإعدادات 7) لا تعارض المرحلة3
 - Rejected: النظام 1 كهرماني فقط محدود + النظام 2 نيلي يفقد الدفء + النظام 4 رمادي فقط بلا شخصية + 3 Accents ثابتة نستخدم متعدد
 - الأثر: P-37 Multi-Accent — B-05 UPDATED — B-06 محفوظ للدراسة — 69→70 facts — PD-I03 CLOSED يفتح PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد — Prototype مرجع بصري
@@ -1648,7 +1648,7 @@
 ── الأثر ──
 
 - P-38 NEW — العلامة المائية مؤجلة — مُجمّد — لا العلامة المائية في النسخة الأولى — يُفتح PD-I05-R2 بعد الإطلاق ببيانات حقيقية
-- B-07 UPDATED: من ACCEPTED Qussasa-based → FROZEN/DEFERRED per DECISION-I05 — لا العلامة المائية الآن — Qussasa Mark يبقى Logo في الهيدر فقط — B-04 Qussasa Mark v1.0 يبقى ACCEPTED unaffected
+- **B-07 محدث:** انتقلت الحالة من ACCEPTED القائم على Qussasa إلى FROZEN/DEFERRED وفق DECISION-I05. لا توجد علامة مائية الآن؛ وتبقى علامة Qussasa شعارًا في الترويسة فقط. ولا يتأثر اعتماد B-04 لعلامة Qussasa v1.0.
 - B-09 UPDATED: Direction C الختم — العلامة المائية Anchor مُجمّد — يبقى 2 Signature Anchors فعّالين فقط الحركة Signature + chips الشخصية
 - P-35 UPDATED: العلامة Direction الختم — العلامة المائية Anchor مُجمّد — 2 Anchors فعّالين
 - 70→71 facts — PD-I05 DEFERRED وليس CLOSED — لا تعارض مع المرحلة 3
@@ -1839,7 +1839,7 @@
 
 ## الموضوع 16 — PD-I04 — CLOSED — DECISION-I04 ACCEPTED — المرحلة 4 — نظام الطباعة
 
-- الخطوط 4: Display Lalezar Logo فقط + عناوين التسويق — أساسي Arabic IBM Plex Sans Arabic 400/500/600/700 — Latin Inter 400/500/600/700 — Mono IBM Plex Mono 400/500
+- **الخطوط الأربعة:** Display: Lalezar للشعار فقط وعناوين التسويق؛ الخط العربي الأساسي: IBM Plex Sans Arabic بأوزان 400/500/600/700؛ الخط اللاتيني: Inter بأوزان 400/500/600/700؛ والخط أحادي المسافة: IBM Plex Mono بأوزان 400/500.
 - النوع Scale 8 مستويات: H1 32/700/1.2 — H2 24/600/1.3 — H3 20/600/1.3 — Body L 16/400/1.5 — Body 14/400/1.5 — Body S 13/400/1.5 — Caption 12/400/1.4 — Micro 11/500/1.4 Mono
 - RTL كامل + أرقام Western — Letter Spacing عربي 0 + لاتيني H1/H2 -0.01em + Mono 0
 - مؤجل: Micro 11px يُختبر المرحلة 7 قد يُرفع 12px — نافذة الإعدادات الموضوع مستقبلي ليس قرار الآن
@@ -2061,7 +2061,7 @@
 - Scroll: الترويسة سطح المكتب ثابت + الهاتف يختفي down/يظهر up 250ms + Bottom Nav ثابت دائمًا + لا Infinite Scroll P-03
 - Loading: Skeleton shimmer للبطاقات + Spinner 16px للأزرار + Fade In 150ms للصور/الفيديو + لا Progress Bar
 - Reduced الحركة: يُلغي Rotation/translateY/الصفحة transitions/shimmer — يُبقي التحول اللوني — prefers-reduced-motion + خيار الإعدادات
-- Rejected: حركة >320ms + Spring elsewhere + الصفحة transitions + Progress bar + Parallax + Bounce/Shake/Wobble
+- المرفوض: حركة تتجاوز 320ms باستثناء الحركة المميزة؛ واستخدام Spring في مواضع أخرى؛ وانتقالات الصفحات؛ وشريط التقدم؛ وParallax؛ وحركات Bounce/Shake/Wobble.
 - الأثر: P-43 NEW — 75→76 facts — PD-I09 CLOSED — يفتح PD-I10 UI Language آخر الموضوع
 - NEXT: PD-I10 UI Language — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
@@ -2085,7 +2085,7 @@
 
 **1. Foundation:** Spacing `4/8/12/16/24/32/48/64` · Breakpoints `640 / 1024 / 1440` · Container `1120px` · Masonry `2 / 3 / 4 / 5` أعمدة
 
-**2. Buttons:** 5 أنواع — أساسي · ثانوي · Ghost · Icon · Destructive · 3 أحجام `S=40 · M=44 · L=48` · Radius `10px` · 5 حالات — Default · Hover · Active · Disabled · Loading
+**2. الأزرار:** خمسة أنواع — أساسي، وثانوي، وGhost، وIcon، وDestructive؛ وثلاثة أحجام `S=40 · M=44 · L=48`؛ ونصف قطر `10px`؛ وخمس حالات — Default وHover وActive وDisabled وLoading.
 
 **3. Inputs:** Text · البحث · Select · Textarea · Height `44px` · Radius `10px` · Border `1px` + `shadow-sm` · Focus ring `2px Accent`
 
@@ -2205,29 +2205,29 @@
 ## NEXT — المرحلة 3 CLOSED — المرحلة 4 CLOSED — المرحلة 5 OPEN — 79 facts
 
 - المرحلة 3 — نظام المحتوى والتحرير — **CLOSED** — 2026-09-14 — 66 facts
-- المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية — **CLOSED 100%** — 2026-09-30 — 79 facts — PD-I01 CLOSED + PD-I02 CLOSED + PD-I03 CLOSED + PD-I04 CLOSED + **PD-I05 DEFERRED (PD-I05-R2 بعد الإطلاق)** + PD-I06 CLOSED + PD-I07 CLOSED + PD-I08 CLOSED + PD-I09 CLOSED + PD-I10 CLOSED per DECISION-I10 — Direction C الختم · Qussasa Mark v1.0 Logo هيدر · Multi-Accent · الطباعة · بطاقة الرياكشن وصفحة التفاصيل · Chips · النظام النهاري/الليلي مع عمق ناعم · الحركة Hybrid + Seal Anchor · **UI Language Studio Seal**
+- المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية — **CLOSED 100%** — 2026-09-30 — 79 حقيقة — أُغلقت PD-I01 وPD-I02 وPD-I03 وPD-I04 وPD-I06 وPD-I07 وPD-I08 وPD-I09 وPD-I10 وفق DECISION-I10، وظلت PD-I05 مؤجلة (PD-I05-R2 بعد الإطلاق). التوجه: الاتجاه C «الختم»، وعلامة Qussasa v1.0 شعار في الترويسة، ونظام الألوان متعدد اللمسات، والطباعة، وبطاقة الرياكشن وصفحة التفاصيل، وشرائح الشخصيات، والنظام النهاري/الليلي مع عمق ناعم، والحركة الهجينة مع مرتكز Seal، واللغة البصرية Studio Seal.
 - المرحلة 4 — المؤجل: PD-I05-R2 بعد الإطلاق · مسار البحث → المرحلة 5 · Scroll Restoration → مستقبلي · 7 تصحيحات المرحلة 7 من DECISION-I10 + 3 تصحيحات المرحلة 7 من DECISION-I08
 - **المرحلة 5 — IA & التنقل — OPEN** — NEXT: مسار البحث (صفحة منفصلة vs ?q=) · Bottom Nav · الحساب UI · IA-01 إلى IA-06
 - Rules: HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED — PD-I08 CLOSED — PD-I09 CLOSED
 
 - المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 PD-I01 CLOSED + 2026-09-23 PD-I02 CLOSED + 2026-09-23 PD-I03 CLOSED + 2026-09-24 PD-I05 DEFERRED + 2026-09-24 PD-I06 CLOSED + 2026-09-25 PD-I04 CLOSED + 2026-09-25 PD-I07 CLOSED + 2026-09-25 PD-I08 CLOSED + 2026-09-26 PD-I09 CLOSED per DECISION-I09 — 75→76 facts — Direction C الختم + Qussasa Mark Logo هيدر فقط + Multi-Accent + الطباعة + بطاقة الرياكشن وصفحة التفاصيل + chips + النظام النهاري/الليلي مع عمق ناعم + لغة الحركة Hybrid Subtle UI + Seal الحركة Anchor 6 مراحل ~1.7s + Durations 120/180/240/320 + Easings Standard/Decelerate/Accelerate/Spring Seal فقط + لا الصفحة Transitions + Scroll الترويسة الهاتف 250ms + Skeleton/Spinner/Fade + Reduced الحركة
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية. أُغلقت PD-I01 في 2026-09-21، وPD-I02 وPD-I03 في 2026-09-23، وPD-I05 ظلت DEFERRED في 2026-09-24، وأُغلقت PD-I06 في 2026-09-24، وPD-I04 وPD-I07 وPD-I08 في 2026-09-25، وPD-I09 في 2026-09-26 وفق DECISION-I09. ارتفع العد من 75 إلى 76 حقيقة. التوجه C «الختم»، وعلامة Qussasa شعار في الترويسة فقط، ونظام متعدد اللمسات، والطباعة، وبطاقة الرياكشن وصفحة التفاصيل، وشرائح الشخصيات، والنظام النهاري/الليلي مع عمق ناعم، ولغة حركة هجينة هادئة في الواجهة مع مرتكز Seal من 6 مراحل تقارب 1.7s، ومدد 120/180/240/320، ومنحنيات Standard/Decelerate/Accelerate/Spring للحركة المميزة فقط، دون انتقالات صفحات، مع إخفاء ترويسة الهاتف عند التمرير للأسفل لمدة 250ms وإعادتها عند التمرير للأعلى، وحالات Skeleton/Spinner/Fade وتقليل الحركة.
 - المرحلة 4 NEXT: PD-I10 UI Language — آخر الموضوع — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED — PD-I08 CLOSED
 
 - المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 + 2026-09-25 النظام النهاري/الليلي مع عمق ناعم PD-I08 CLOSED per DECISION-I08 — 74→75 facts — Light #FAFAF8/#FFFFFF/#121214 + Dark دافئ #18140F/#221C16/#F3ECE2 + Soft Depth sm/md/lg/float + Dark .30-.50 + Auto افتراضي prefers-color-scheme + 200ms transitions + P-11 CONFIRMED 10 أولية + Load More حتى 50 + 3 تصحيحات مؤجلة المرحلة 7
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية. أُغلقت القرارات PD-I01 لتوجه العلامة، وPD-I02 لعلامة Qussasa v1.0، وPD-I03 لنظام الألوان متعدد اللمسات؛ وظلت العلامة المائية DEFERRED وفق DECISION-I05؛ وأُغلقت PD-I06 لبطاقة الرياكشن وصفحة التفاصيل، وPD-I04 للطباعة، وPD-I07 لشرائح الشخصيات، وPD-I08 للنظام النهاري/الليلي والعمق الناعم. ارتفع العدد من 74 إلى 75 حقيقة. يشمل النظام: ألوان Light بالقيم #FAFAF8/#FFFFFF/#121214، وDark الدافئ بالقيم #18140F/#221C16/#F3ECE2، وSoft Depth بالقيم sm/md/lg/float، وDark .30-.50، وAuto افتراضيًا عبر prefers-color-scheme، وانتقالات 200ms. كما تأكد P-11: عشرة عناصر أولية، ثم تحميل المزيد حتى 50، مع ثلاثة تصحيحات مؤجلة إلى المرحلة 7.
 - المرحلة 4 NEXT: PD-I09 الحركة + نافذة الإعدادات الموضوع جديد + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED
 
 - المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 — 74 facts ثابتة — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + العلامة المائية مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+المدة+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل المشرف + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + المدة ✅ البطاقة فقط ❌ لا في التفاصيل + ذو صلة+More نفس بطاقة بطاقة الرياكشن + الطباعة Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية. أُغلقت PD-I01 لتوجه العلامة، وPD-I02 لعلامة Qussasa v1.0، وPD-I03 لنظام الألوان متعدد اللمسات؛ وظلت العلامة المائية DEFERRED وفق DECISION-I05؛ وأُغلقت PD-I06 وPD-I04 وPD-I07. العدد 74 حقيقة ثابتة. يتضمن التوجه C «الختم»، وعلامة Qussasa v1.0 شعارًا في الترويسة فقط، وأساس Ink/Paper/Grey، ولون Qussasa Amber، وألوانًا اختيارية Amber/Purple/Teal، وخيارات Day/Night/Auto، وتقليل الحركة. أُرشف وصف واجهة الإعدادات السابقة، مع بقاء القيم المعتمدة. العلامة المائية مجمدة مع فتح PD-I05-R2 بعد الإطلاق. تتضمن بطاقة الرياكشن الوسائط والمدة والعنوان وقائمة الخيارات، وصفحة التفاصيل ثماني كتل، والأزرار الرئيسية للحفظ والتنزيل والمشاركة، وقائمة الخيارات لنسخ الرابط والإبلاغ فقط دون تعديل المشرف، وقسم رياكشنات عشوائية محدودًا من 10 إلى 20. وتظهر أزرار التفاصيل على سطر العنوان نفسه جهة اليسار في RTL. أُرشفت قاعدة حالات الفراغ السابقة، والمرجع الحالي هو DECISION-5B.25 وDECISION-5B.29. تُعرض المدة في البطاقة فقط ولا تظهر في التفاصيل. تستخدم أقسام الرياكشنات ذات الصلة والمزيد البطاقة نفسها. الخط Lalezar للشعار فقط، مع IBM Plex Sans Arabic وInter وIBM Plex Mono، واتجاه RTL كامل مع أرقام Western.
 - المرحلة 4 NEXT: PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED
 
 - المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 — 73→74 facts — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + العلامة المائية مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+المدة+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل المشرف + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + المدة ✅ البطاقة فقط ❌ لا في التفاصيل + الطباعة Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية. أُغلقت PD-I01 لتوجه العلامة، وPD-I02 لعلامة Qussasa v1.0، وPD-I03 لنظام الألوان متعدد اللمسات؛ وظلت العلامة المائية DEFERRED وفق DECISION-I05؛ وأُغلقت PD-I06 وPD-I04. ارتفع العدد من 73 إلى 74 حقيقة. يشمل التوجه C «الختم»، وعلامة Qussasa v1.0 شعارًا في الترويسة فقط، وأساس Ink/Paper/Grey، ولون Qussasa Amber، وألوانًا اختيارية Amber/Purple/Teal، وخيارات Day/Night/Auto، وتقليل الحركة. أُرشف وصف واجهة الإعدادات السابقة، مع بقاء القيم المعتمدة. العلامة المائية مجمدة مع فتح PD-I05-R2 بعد الإطلاق. تتضمن بطاقة الرياكشن الوسائط والمدة والعنوان وقائمة الخيارات، وصفحة التفاصيل ثماني كتل، والأزرار الرئيسية للحفظ والتنزيل والمشاركة، وقائمة الخيارات لنسخ الرابط والإبلاغ فقط دون تعديل المشرف، وقسم رياكشنات عشوائية محدودًا من 10 إلى 20. وتظهر أزرار التفاصيل على سطر العنوان نفسه جهة اليسار في RTL. أُرشفت قاعدة حالات الفراغ السابقة، والمرجع الحالي هو DECISION-5B.25 وDECISION-5B.29. تُعرض المدة في البطاقة فقط ولا تظهر في التفاصيل. الخط Lalezar للشعار فقط، مع IBM Plex Sans Arabic وInter وIBM Plex Mono، واتجاه RTL كامل مع أرقام Western.
 - المرحلة 4 NEXT: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
 
 
@@ -2819,41 +2819,41 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ## DECISION-5B-CANONICAL — المرحلة 5-B الحساب, الترويسة & التنقل — ACCEPTED — 2026-10-18
 
-**الصلاحية:** Hamdan, المؤسس وصاحب القرار النهائي. The explicit choices 5-B.07–5-B.18 and the additional decisions from the 2026-10-15 المرحلة 5-B handoff note were captured in merged PR #3 and, بعد موافقة المؤسس, canonicalized in merged PR #4.  
+**الصلاحية:** حمدان، المؤسس وصاحب القرار النهائي. سُجلت الاختيارات الصريحة 5-B.07–5-B.18 والقرارات الإضافية الواردة في مذكرة تسليم Stage 5-B بتاريخ 2026-10-15 ضمن PR #3 بعد دمجه، ثم وُثقت بصيغتها الكانونية ضمن PR #4 بعد موافقة المؤسس.
 **النطاق:** المنتج and قرار توثيقيs only. لا يعني ذلك التحقق من الكود أو البناء أو قاعدة البيانات أو التشغيل أو الأمان.
 
 ### Accepted decisions
 
-1. **التنقل على الهاتف:** Three primary destinations: المكتبة, المجموعات, الحساب. Saved and مساهماتي are sections within الحساب, not bottom-navigation destinations.
-2. **التنقل على سطح المكتب:** المكتبة and المجموعات remain top-level. Saved is removed as a separate ترويسة سطح المكتب destination. البحث and a distinct إرسال رياكشن action remain in the desktop header.
-3. **إرسال رياكشن:** Available from المكتبة and الحساب; not in the general mobile header or mobile التنقل السفلي. Preserve the existing `/submit` flow and تسجيل الدخول بواسطة Google requirement at submission from DECISION-5.2.76.
-4. **سطح المكتب account controls:** الحساب image opens the الحساب page; adjacent arrow opens the dropdown. Provide keyboard access and clear focus behavior.
-5. **Signed-in الحساب:** خاص identity area, saved count, published-contribution count, and المحفوظات / مساهماتي switcher. مساهماتي is not an account-dropdown item.
-6. **حساب الزائر:** Show a concise دعوة تسجيل الدخول and access to local saves. Do not show account statistics or a misleading empty contributions panel.
-7. **الهوية:** No الملفات الشخصية العامة or ميزات الشبكة الاجتماعية. اختياري اسم العرض/الصورة الشخصية are possible private identity fields. Defer identity editing until contribution-attribution fields are defined.
-8. **مسار المحفوظات:** `/saved` should redirect to الحساب with Saved selected, preserving guest access to saved content. This is a product requirement, not an ادعاء بالتنفيذ.
-9. **الإعدادات:** Dedicated صفحة الإعدادات, with المظهر, الحساب, and الخصوصية sections. Display only approved, functional options; no empty sections. يتجاوز اعتماد الصفحة اتجاه العرض السابق المعتمد على النافذة فقط، وفي حدود نمط العرض لا غير؛ ولا يغيّر تلقائيًا قيم الإعدادات المعتمدة.
-10. **اختياري first-visit المكتبة invitation:** May appear on `/` and `/?q=`, must not block browsing, and offers “الاستمرار كزائر”. Direct reaction/collection links remain direct.
-11. **Contextual sign-up invitation:** Non-blocking and context-specific on reaction and collection pages. Once closed or continued, it must not reappear in the same browser, including after logout; another browser/device may show it. Exact copy and close affordance تظل مفتوحة.
-12. **الزائر account-menu تسجيل الدخول:** Label “تسجيل الدخول”; open a full تسجيل الدخول page. “الاستمرار كزائر” belongs only to the first-visit المكتبة invitation, not this account-menu flow.
-13. **Sign-in providers:** Google is the active product option. Apple and Microsoft may appear as “قيد التجهيز”; this does not assert that those providers are technically enabled.
-14. **Post-تسجيل الدخول return:** Return to the intended internal destination and preserve the search query where applicable; reject external return destinations. يسجل هذا التوجه على مستوى المنتج فقط، ولا يثبت التحقق الأمني.
-15. **المساعدة direction:** كامل help center with FAQs, usage guidance, and الإبلاغ عن المشكلات. المسار, exact content, reporting workflow, and launch scope تظل مفتوحة.
-16. **المراجعة البصرية للترويسة:** Interaction rules are accepted, but final overall header composition remains open pending visual comparison. No Pinterest inspiration is inferred without a specific founder-selected reference.
-17. **التنقل على الهاتف order:** Keep المكتبة, المجموعات, الحساب. Do not reopen this order solely because a prototype/audit described a different order.
+1. **التنقل على الهاتف:** ثلاث وجهات أساسية: المكتبة والمجموعات والحساب. المحفوظات ومساهماتي قسمان داخل الحساب، وليستا وجهتين مستقلتين في شريط التنقل السفلي.
+2. **التنقل على سطح المكتب:** تظل المكتبة والمجموعات وجهتين أساسيتين. أُزيلت المحفوظات بوصفها وجهة مستقلة من ترويسة سطح المكتب. ويظل البحث وزر مستقل لإرسال رياكشن في الترويسة.
+3. **إرسال رياكشن:** متاح من المكتبة والحساب؛ ولا يظهر في ترويسة الهاتف العامة أو شريط التنقل السفلي. يُحافظ على تدفق `/submit` القائم واشتراط تسجيل الدخول بواسطة Google عند الإرسال وفق DECISION-5.2.76.
+4. **عناصر التحكم بالحساب على سطح المكتب:** تفتح صورة الحساب صفحة الحساب، بينما يفتح السهم المجاور القائمة المنسدلة. يجب إتاحة التحكم بلوحة المفاتيح وإظهار موضع التركيز بوضوح.
+5. **حساب المستخدم المسجل:** مساحة خاصة بالهوية، وعدد المحفوظات، وعدد المساهمات المنشورة، ومبدّل بين المحفوظات ومساهماتي. لا يظهر قسم مساهماتي عنصرًا في القائمة المنسدلة للحساب.
+6. **حساب الزائر:** يعرض دعوة مختصرة لتسجيل الدخول ويتيح الوصول إلى المحفوظات المحلية. لا تعرض إحصاءات الحساب أو لوحة فارغة مضللة للمساهمات.
+7. **الهوية:** لا توجد ملفات شخصية عامة أو ميزات شبكة اجتماعية. يمكن أن يكون اسم العرض والصورة الشخصية حقلين خاصين بالهوية فقط. ويؤجل تعديل الهوية حتى تتحدد حقول نسبة المساهمة.
+8. **مسار المحفوظات:** ينبغي أن يعيد `/saved` التوجيه إلى الحساب مع تحديد المحفوظات، مع الحفاظ على وصول الزائر إلى المحتوى المحفوظ. هذا متطلب منتج وليس ادعاءً بالتنفيذ.
+9. **الإعدادات:** صفحة إعدادات مستقلة تضم أقسام المظهر والحساب والخصوصية. لا تعرض إلا الخيارات المعتمدة والفعالة، ولا تعرض أقسامًا فارغة. ويتجاوز اعتماد الصفحة اتجاه العرض السابق المعتمد على النافذة فقط، وفي حدود نمط العرض لا غير؛ ولا يغيّر تلقائيًا قيم الإعدادات المعتمدة.
+10. **دعوة اختيارية عند أول زيارة للمكتبة:** يمكن أن تظهر على `/` و`/?q=`، لكن يجب ألا تعيق التصفح، وأن تتيح خيار «الاستمرار كزائر». وتظل روابط الرياكشنات والمجموعات المباشرة تفتح المحتوى المطلوب مباشرة.
+11. **دعوة تسجيل سياقية:** غير معطلة ومرتبطة بسياق صفحات الرياكشنات والمجموعات. بعد إغلاقها أو المتابعة، يجب ألا تظهر مجددًا في المتصفح نفسه، حتى بعد تسجيل الخروج؛ ويمكن أن تظهر في متصفح أو جهاز آخر. يظل النص النهائي وطريقة الإغلاق مفتوحين.
+12. **تسجيل دخول الزائر من قائمة الحساب:** تكون التسمية «تسجيل الدخول» وتفتح صفحة تسجيل دخول كاملة. ويقتصر خيار «الاستمرار كزائر» على دعوة أول زيارة للمكتبة، ولا يظهر في تدفق تسجيل الدخول من قائمة الحساب.
+13. **مزودو تسجيل الدخول:** Google هو الخيار النشط للمنتج. ويمكن عرض Apple وMicrosoft بعبارة «قيد التجهيز»؛ دون الإيحاء بأنهما مفعّلان تقنيًا.
+14. **العودة بعد تسجيل الدخول:** يعود المستخدم إلى الوجهة الداخلية التي كان يقصدها، مع الحفاظ على استعلام البحث عند انطباق ذلك؛ وتُرفض وجهات العودة الخارجية. يسجل هذا التوجه على مستوى المنتج فقط، ولا يثبت التحقق الأمني.
+15. **التوجه الخاص بالمساعدة:** مركز مساعدة كامل يضم الأسئلة الشائعة وإرشادات الاستخدام والإبلاغ عن المشكلات. تظل المسارات والمحتوى الدقيق وتدفق الإبلاغ ونطاق الإطلاق مفتوحة.
+16. **المراجعة البصرية للترويسة:** اعتُمدت قواعد التفاعل، لكن التكوين العام النهائي للترويسة ما يزال مفتوحًا إلى حين المقارنة البصرية. ولا يُفترض وجود استلهام من Pinterest دون مرجع محدد اختاره المؤسس.
+17. **ترتيب التنقل على الهاتف:** يُحافظ على المكتبة ثم المجموعات ثم الحساب. ولا يُعاد فتح هذا الترتيب لمجرد أن نموذجًا أوليًا أو تدقيقًا وصف ترتيبًا مختلفًا.
 
 ### التجاوز المحدود للنطاق and preserved history
 
 - لا يسري تجاوز DECISION-I10 لتكوين التنقل السابق ذي العناصر الخمسة على الهاتف إلا على بنية التنقل الأساسية المتأثرة؛ ويجب الحفاظ على سجله التاريخي والقرارات الأخرى غير المرتبطة به.
-- DECISION-I03/P-37's نافذة الإعدادات presentation is superseded only as the selected presentation pattern. معتمد إعدادات المظهر تظل سارية unless separately changed.
-- القائم decisions on collections, محفوظات الزائر, submission, تسجيل الدخول بواسطة Google at submission, and search routing تظل سارية except for the explicit narrow reconciliations above.
-- المرحلة 5.1 and المرحلة 5.2 remain closed. C-01 remains cancelled as an active topic; P-20 #6 remains DEFERRED with no new assignment; do not create المرحلة 5.3.
+- يُتجاوز عرض نافذة الإعدادات في DECISION-I03/P-37 فقط بوصفه نمط العرض المختار؛ وتظل إعدادات المظهر المعتمدة سارية ما لم يصدر تغيير منفصل.
+- تظل القرارات القائمة بشأن المجموعات ومحفوظات الزائر والإرسال وتسجيل الدخول بواسطة Google عند الإرسال ومسارات البحث سارية، باستثناء التسويات المحدودة المذكورة صراحةً أعلاه.
+- تظل المرحلتان 5.1 و5.2 مغلقتين. ويظل C-01 ملغى كموضوع نشط، وP-20 #6 مؤجلًا دون إسناد جديد؛ ولا تُنشأ المرحلة 5.3.
 
 ### القرارات المفتوحة وحدود التحقق
 
 - تعارض المظهر الافتراضي remains unresolved: P-37 says Day default; DECISION-I08 says Auto default.
 - المسار names for تسجيل الدخول, الحساب, الإعدادات, and المساعدة are not approved by this record.
-- Concrete الإعدادات functions, نطاق إعادة الضبط, contribution identity fields, count formatting and guest-save reconciliation, حالات الفراغ, المساعدة details, invitation copy/close control, and final header visual composition تظل مفتوحة.
+- تظل وظائف الإعدادات المحددة ونطاق إعادة الضبط وحقول هوية المساهم وتنسيق الأعداد وتسوية محفوظات الزائر وحالات الفراغ وتفاصيل المساعدة ونص الدعوة وطريقة إغلاقها والتكوين البصري النهائي للترويسة أمورًا مفتوحة.
 - التقني behavior for redirects, `returnTo` validation, استثناءات زواحف محركات البحث, بطاقات المعاينة, حالات لوحة المفاتيح, دمج محفوظات الزائر, tests/builds, and runtime is unverified.
 - SEC-06 remains unaudited. لا يوجد تنفيذ or launch-readiness claim is made.
 
@@ -2872,10 +2872,10 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - `/collections` — فهرس المجموعات.
 - `/collections/[slug]` — تفاصيل المجموعة.
 - `/submit` — Reaction submission preparation; تسجيل الدخول بواسطة Google remains required at submission.
-- `/saved` — المنتج direction is redirect to الحساب with Saved selected while preserving guest access to local saves; technical implementation remains unverified.
+- `/saved` — التوجه المعتمد للمنتج هو إعادة التوجيه إلى الحساب مع تحديد المحفوظات، مع الحفاظ على وصول الزائر إلى المحفوظات المحلية؛ ولم يتم التحقق من التنفيذ التقني.
 
 ### المسارات المعتمدة حديثًا
-- `/login` — كامل تسجيل الدخول page; Google active, Apple and Microsoft marked “قيد التجهيز” and not assumed technically enabled.
+- `/login` — صفحة تسجيل دخول كاملة؛ Google هو المزود النشط، بينما يظهر Apple وMicrosoft بعبارة «قيد التجهيز» دون افتراض تفعيلهما تقنيًا.
 - `/account` — خاص account page with Saved and مساهماتي sections according to existing المرحلة 5-B decisions.
 - `/settings` — Dedicated صفحة الإعدادات organized around المظهر, الحساب, and الخصوصية; show only approved, real functions.
 - `/help` — مركز المساعدة for FAQs, usage guidance, and الإبلاغ عن المشكلات. Exact content, workflow, and launch scope تظل مفتوحة.
@@ -2885,14 +2885,14 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 ## DECISION-5B.20 — تسوية المظهر الافتراضي — ACCEPTED — 2026-10-27
 
 **الصلاحية:** صريح founder approval.
-**القرار:** Auto is YemReact’s المظهر الافتراضي, following the تفضيل نظام التشغيل via `prefers-color-scheme`. Users may manually choose Day or Night in الإعدادات. معتمد رموز الألوان, قيم العمق الناعم, and 200ms transitions remain governed by DECISION-I08.
+**القرار:** Auto هو المظهر الافتراضي في YemReact، ويتبع تفضيل نظام التشغيل عبر `prefers-color-scheme`. ويمكن للمستخدم اختيار Day أو Night يدويًا من الإعدادات. وتظل رموز الألوان المعتمدة وقيم العمق الناعم وانتقالات 200ms خاضعة لـDECISION-I08.
 
 **محدود النطاق reconciliation:** تُستبدل صياغة «Day هو الافتراضي» في P-37 فيما يخص اختيار المظهر الافتراضي فقط. ويُعاد تأكيد أن «Auto هو الافتراضي» وفق DECISION-I08. يتجاوز قرار المرحلة 5-B السابق بشأن صفحة إعدادات مستقلة اتجاه العرض القديم المعتمد على النافذة فقط، دون تغيير عناصر التحكم أو الرموز المعتمدة للمظهر.
 
 ### الحوكمة and حدود التحقق
 - المرحلة 5 remains OPEN. These decisions do not close المرحلة 5, create المرحلة 5.3, or authorize المرحلة 6.
 - OPEN-Q-08 and OPEN-Q-09 remain separate and OPEN.
-- SEC-06, upload security, على الخادم file enforcement, tests, build, runtime, and سلوك المسارات remain unverified.
+- تظل SEC-06 وأمان الرفع وفرض التحقق من الملفات على الخادم والاختبارات والبناء والتشغيل وسلوك المسارات غير متحققة.
 - قرارات المنتج والتوثيق لا تُعد تنفيذًا أو تحققًا من الجاهزية للإطلاق.
 
 
@@ -2900,34 +2900,34 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ## DECISION-5B.21 — وظائف الإعدادات ونطاق إعادة الضبط — ACCEPTED — 2026-10-27
 
-**الصلاحية:** Founder explicitly delegated صلاحية اتخاذ القرار for this topic and rejected treating earlier proposals as binding constraints.  
+**الصلاحية:** فوّض المؤسس صراحةً صلاحية اتخاذ القرار في هذا الموضوع، ورفض التعامل مع المقترحات السابقة بوصفها قيودًا ملزمة.
 **النطاق:** المنتج behavior for `/settings`; قرار توثيقي only.
 
 - **الصفحة structure:** Dedicated `/settings` page with المظهر, الحساب, and الخصوصية sections.
-- **المظهر:** `Auto` is the default and follows `prefers-color-scheme`; manual options are `Day` and `Night`. Accent choices: Amber, Purple, and Teal. Reduce الحركة: On/Off.
+- **المظهر:** `Auto` هو الخيار الافتراضي ويتبع `prefers-color-scheme`؛ والخيارات اليدوية هي `Day` و`Night`. خيارات لون الإبراز: Amber وPurple وTeal. وتقليل الحركة: On/Off.
 - **الاستمرارية:** ينبغي أن تظل التفضيلات محفوظة بعد إعادة التحميل وعند الزيارات اللاحقة.
 - **الحساب:** show signed-in identity and provide sign-out. لا يجوز إتاحة حذف الحساب إلا من خلال تدفق حقيقي موضح بجلاء ويتطلب تأكيدًا صريحًا؛ ولا تُعرض عناصر تحكم غير فعالة.
-- **الخصوصية:** explain guest/local saves versus account-associated data. Link to privacy information only when a real policy destination exists. لا تضف مفاتيح تبديل وهمية أو عناصر تحكم بالبيانات لا يدعمها النظام.
+- **الخصوصية:** اشرح الفرق بين المحفوظات المحلية للزائر والبيانات المرتبطة بالحساب. لا تربط المستخدم بمعلومات الخصوصية إلا عند وجود وجهة حقيقية للسياسة. لا تضف مفاتيح تبديل وهمية أو عناصر تحكم بالبيانات لا يدعمها النظام.
 - **إعادة الضبط scope:** restore تفضيلات الواجهة only. لا تحذف الحساب أو المحفوظات أو المساهمات أو أي بيانات أخرى للمستخدم. يجب فصل أي إجراء يؤدي إلى حذف البيانات، وأن يتطلب تأكيدًا صريحًا.
 - **الجودة bar:** متجاوبة، ومتاحة لذوي الاحتياجات، ومتسقة مع العلامة v1.0، وسلسة دون الإضرار بالأداء.
-- **المواءمة:** resolves the previously open الإعدادات functions and نطاق إعادة الضبط. Does not change approved DECISION-I08 tokens, قيم العمق الناعم, or 200ms transitions. Auto default remains governed by DECISION-5B.20.
+- **المواءمة:** يحسم هذا القرار وظائف الإعدادات ونطاق إعادة الضبط اللذين كانا مفتوحين سابقًا. ولا يغيّر الرموز المعتمدة في DECISION-I08 أو قيم العمق الناعم أو انتقالات 200ms. ويظل Auto هو الافتراضي وفق DECISION-5B.20.
 
 ## DECISION-5B.22 — ظهور بيانات المساهم ونسبة المساهمة — ACCEPTED — 2026-10-27
 
-**الصلاحية:** Founder direction: define what the contributor and administration can see; no contributor data is exposed to other users.  
+**الصلاحية:** وجّه المؤسس إلى تحديد ما يمكن للمساهم والإدارة الاطلاع عليه؛ مع عدم إظهار بيانات المساهم لأي مستخدم آخر.
 **النطاق:** المنتج privacy and role-visibility requirements; لا يوجد تنفيذ is implied.
 
 - **المساهم view:** المساهمات الخاصة به فقط، بما في ذلك حالة المراجعة وأي سبب أو طلب تعديل موجّه إليه، ضمن قسم مساهماتي بعد تسجيل الدخول.
-- **الإدارة view:** يمكن للمشرفين المخوّلين الاطلاع على associated هوية الحساب, submitted media and metadata, supplied source/reference information, submission time, review status, internal review history, and moderation notes.
-- **Other users:** لا تُعرض هوية المساهم أو سجل مساهماته للعامة افتراضيًا. No public contributor profile, public submission history, or automatic credit on published reactions.
-- **Notes separation:** ملاحظات الإشراف الداخلية are not shown to contributors. المساهم-facing explanations and change requests must be stored/displayed separately.
+- **عرض الإدارة:** يمكن للمشرفين المخوّلين الاطلاع على هوية الحساب المرتبط، والوسائط والبيانات الوصفية المقدمة، ومعلومات المصدر أو المرجع التي أدخلها المساهم، ووقت الإرسال، وحالة المراجعة، وسجل المراجعة الداخلي، وملاحظات الإشراف.
+- **المستخدمون الآخرون:** لا تُعرض هوية المساهم أو سجل مساهماته للعامة افتراضيًا. ولا توجد ملفات شخصية عامة للمساهمين أو سجلات مساهمات عامة أو نسب تلقائي للمساهمة على الرياكشنات المنشورة.
+- **فصل الملاحظات:** لا تظهر ملاحظات الإشراف الداخلية للمساهمين. ويجب حفظ التفسيرات وطلبات التعديل الموجهة للمساهم وعرضها بصورة منفصلة.
 - **Access control:** لا يستطيع المساهمون الاطلاع على مساهمات الآخرين؛ وتُقصر البيانات الإدارية على الأدوار المخوّلة.
-- **تقليل البيانات:** collect and expose only what is needed to process, review, and administer submissions.
+- **تقليل البيانات:** لا تجمع ولا تعرض إلا ما يلزم لمعالجة المساهمات ومراجعتها وإدارتها.
 - **التحقق boundary:** these are requirements, ولا يثبت تنفيذ الواجهة أو المخطط أو الصلاحيات.
 
 ### حدود الحوكمة
 
-المرحلة 5 remains OPEN. لا تُنشأ المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, على الخادم upload enforcement, routes, tests, builds, and runtime remain unverified.
+تظل المرحلة 5 مفتوحة. ولا تُنشأ المرحلة 5.3 أو المرحلة 6. ويظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومفتوحين. كما تظل SEC-06 وفرض التحقق من الملفات على الخادم والمسارات والاختبارات والبناء والتشغيل غير متحققة.
 
 
 ## DECISION-5B.24 — تسوية محفوظات الزائر عند تسجيل الدخول — ACCEPTED — 2026-10-28
@@ -2951,7 +2951,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ### حدود الحوكمة
 
-المرحلة 5 remains OPEN. لا تُنشأ المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, على الخادم upload enforcement, routes, tests, builds, and runtime remain unverified.
+تظل المرحلة 5 مفتوحة. ولا تُنشأ المرحلة 5.3 أو المرحلة 6. ويظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومفتوحين. كما تظل SEC-06 وفرض التحقق من الملفات على الخادم والمسارات والاختبارات والبناء والتشغيل غير متحققة.
 
 
 ## DECISION-5B.25 — حالات الفراغ للمحفوظات وقسم مساهماتي
