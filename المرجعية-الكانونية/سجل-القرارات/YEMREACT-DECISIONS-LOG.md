@@ -582,7 +582,7 @@
   - S10 6 معايير بدون تفصيل — PROPOSED
   - S08 مفتوح Question 2: Rubric operational 6 points vs intuition? Who decides? — OPEN — VERSION DRIFT
   - S06 pipeline 8 steps + quality rubric + checklist بدون تفصيل
-  - S1 Axis B: flexible keyword tool evolving to algorithmic structure — PROPOSED
+  - S1 المحور B: أداة كلمات مفتاحية مرنة تتطور إلى بنية خوارزمية — PROPOSED
   - PD-04 كان يخلط بين "قانوني" + Keyword Tool + استخراج كلام + 40/ساعة + 7 معايير
 
 - **الجديد — 6 معايير نهائية:**
@@ -625,7 +625,7 @@
   نفس المعايير، نفس الشخص (أو الفريق)، في الحالتين
   ```
 
-**Corrections / Modifications from proposal:**
+**التصحيحات / التعديلات على المقترح:**
 
 1) حذف "قانوني" من Rubric — السبب: المنصة حرة تجمع رياكشنات عشوائية — المسؤولية القانونية تُنقل إلى المرحلة 8 — CONFIRMED
 2) "بياناته جاهزة" يتوسع: اسم الرياكشن لو له اسم معروف + اسم الشخص + جملة/كلام مضمن + وصف مشهد + كلمات مفتاحية أساسية + استخراج تلقائي للكلام من الفيديو — OPEN-Q-09
@@ -896,9 +896,9 @@
   - VERSION DRIFT — CONFLICT-020
   - S10/S06/S01: 2-8s strict linked to concept — Reaction = مثل شعبي رقمي كلمة بصرية جاهزة — أول إطار = بداية
   - S01 note: up to 60s flexible note — not fixed
-  - S09 T-04: no limit in code — Media pipeline local validate MIME/size/magic bytes only — durationMs NULL 12 seed — DB Reaction.durationMs NULL — no duration limit
+  - S09 T-04: لا يوجد حد في الكود — يتحقق مسار معالجة الوسائط محليًا من MIME والحجم والبايتات السحرية فقط — durationMs بقيمة NULL في 12 سجل Seed — جدول DB Reaction.durationMs بقيمة NULL — لا يوجد حد للمدة
   - S08 مفتوح Question: مدة الفيديو 2-8s vs 60s — مرتفع impact — affects identity, rubric, performance, storage cost — OPEN
-  - S09 T-05: Media in production blocked — no ffmpeg on Vercel — LocalStorage ephemeral — body limit 4.5MB vs 80MB — 60s heavier than 8s
+  - S09 T-05: معالجة الوسائط في بيئة الإنتاج متعذرة — لا يوجد ffmpeg على Vercel — LocalStorage مؤقت — حد جسم الطلب 4.5MB مقابل 80MB — مقطع 60s أثقل من مقطع 8s
   - PD-07 كان OPEN — CONFLICT-020 — HISTORY + EVIDENCE done 2026-09-14
 
 - **الجديد:**
@@ -998,7 +998,7 @@
 - P-25 مسار المعالجة DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
 - P-13 المكتبة Size 300-500: 60s × 300-500 أثقل لكن لا يمنع الإطلاق — يُراقب
 - التقني المرحلة 7: MediaService.validate — إضافة الحد 2s-60s + auto-reject — modal واضح ليس error تقني — معالجة ffmpeg لا تغيير (يدعم 60s) — Storage 60s × 300-500 قد يكون أثقل لكن لا يمنع الإطلاق — T-04 CURRENT local + T-05 blocked production
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: VD-07 Video duration 2-8s strict → HISTORICAL CONFIRMED as old — S01 note up to 60s → CONFIRMED as new — DECISION-012
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: VD-07 مدة الفيديو 2-8s بحد صارم → HISTORICAL (الحالة التاريخية القديمة) — ملاحظة S01 حتى 60s → CONFIRMED (معتمدة بوصفها الحالة الأحدث) — DECISION-012
 - NEXT: PD-08 Video الأبعاد — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — PD-06 المكتبة Size thresholds 30-50 vs 150-300 SKIPPED — حُسم في DECISION-007 = 300-500 CONFIRMED
 
 **المرحلة:** المرحلة 3 — PD-07 — CLOSED — DECISION-012 ACCEPTED 2026-09-14 — NEXT PD-08 Video الأبعاد
@@ -1032,11 +1032,11 @@
 
 - **السابق:**
   - VERSION DRIFT — CONFLICT-021
-  - S10/S06/S01: 9:16 primary + 1:1 secondary — clip system — Overlays 9:16 + 1:1 + Safe Area Guides x4 Default/Mirrored ×2
+  - S10/S06/S01: نسبة 9:16 أساسية + 1:1 ثانوية — نظام المقاطع — Overlays بنسبة 9:16 و1:1 + أدلة المساحة الآمنة بأربعة أوضاع: Default/Mirrored ×2
   - S01 note: not fixed size — flexible note
-  - S09 T-04: no aspect validation in code — MediaService.validate MIME/size/magic bytes only — ffprobe reads width/height but no reject — ffmpeg watermark w=iw*0.14 works on any aspect — thumbnail scale=480:-2 keeps ratio
+  - S09 T-04: لا يوجد تحقق من نسبة الأبعاد في الكود — MediaService.validate يتحقق من MIME والحجم والبايتات السحرية فقط — يقرأ ffprobe العرض والارتفاع دون رفض — يعمل ffmpeg watermark بالقيمة w=iw*0.14 مع أي نسبة أبعاد — ويحافظ thumbnail scale=480:-2 على النسبة
   - S08 مفتوح Question: Video الأبعاد 9:16+1:1 vs any size — affects العلامة, Overlays, العلامة المائية, Safe Area, شبكة Masonry — OPEN
-  - S09 T-05 blocked production — no ffmpeg on Vercel — MediaAsset 0 prod
+  - S09 T-05: الإنتاج متعذر — لا يوجد ffmpeg على Vercel — عدد MediaAsset في الإنتاج يساوي 0
   - PD-08 كان OPEN — CONFLICT-021 — HISTORY + EVIDENCE done 2026-09-14
   - DECISION-011 مسار المعالجة: المصدر لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — لا يهم المصدر — تعارض جديد: يوتيوب 16:9 vs العلامة 9:16 primary
   - DECISION-012 المدة 2-60s + auto-reject + modal + Reaction Criterion "هل هي رياكشن؟" — ACCEPTED
@@ -2089,7 +2089,7 @@
 
 **3. Inputs:** Text · البحث · Select · Textarea · Height `44px` · Radius `10px` · Border `1px` + `shadow-sm` · Focus ring `2px Accent`
 
-**4. Cards:** Reaction `radius 14px` · Collection `Rail + Square` · Mini `70×70`
+**4. البطاقات:** الرياكشن `radius 14px` · المجموعة `Rail + Square` · المصغّرة `70×70`
 
 **5. Modals:** سطح المكتب = Center Modal · الهاتف = Bottom Sheet `radius 22px top`
 
@@ -2163,7 +2163,7 @@
 ## الموضوع 20 — PD-I10 — CLOSED — DECISION-I10 ACCEPTED — المرحلة 4 — اللغة البصرية للواجهة (Studio Seal)
 
 - الاتجاه: **Direction D — Hybrid «Studio Seal»** — نظام هادئ كـLinear + دفء Qishr + نظام ختم صارم + الشخصية في المحتوى لا الواجهة
-- Foundation: Spacing 4/8/12/16/24/32/48/64 + Breakpoints 640/1024/1440 + Container 1120px + Masonry 2/3/4/5
+- الأساس: Spacing 4/8/12/16/24/32/48/64 + Breakpoints 640/1024/1440 + Container 1120px + شبكة Masonry بأعمدة 2/3/4/5
 - Buttons 5 أنواع × 3 أحجام (40/44/48) × Radius 10px × 5 حالات — Inputs 44px + Radius 10 + Border 1px + shadow-sm + Focus ring 2px Accent
 - Cards: Reaction 14px + شريط المجموعات/Square + Mini 70×70 — Modals: سطح المكتب Center + الهاتف Bottom Sheet 22px
 - States: فارغ للصفحات فقط Lucide + عنوان + إجراء — Loading Skeleton + Spinner 16px — خطأ فصحى هادئة — Toast نجاح + خطأ
@@ -2188,7 +2188,7 @@
 |---|---|---|---|
 | PD-I01 | العلامة Direction | ✅ CLOSED | Direction C — الختم |
 | PD-I02 | Qussasa Mark | ✅ CLOSED | Qussasa Mark v1.0 adopted as-is |
-| PD-I03 | Multi-Accent | ✅ CLOSED | Base Ink/Paper/Grey + Amber/Purple/Teal + Day/Night/Auto |
+| PD-I03 | متعدد اللمسات | ✅ CLOSED | الأساس Ink/Paper/Grey + Amber/Purple/Teal + Day/Night/Auto |
 | PD-I04 | الطباعة | ✅ CLOSED | Lalezar + IBM Plex Sans Arabic + Inter + Plex Mono |
 | PD-I05 | العلامة المائية | ❄️ **DEFERRED** | مُجمّد — PD-I05-R2 بعد الإطلاق |
 | PD-I06 | البطاقة + التفاصيل | ✅ CLOSED | المدة top-right · أزرار نفس السطر · سياسة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25/5B.29 |
@@ -2844,7 +2844,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ### التجاوز المحدود للنطاق and preserved history
 
-- DECISION-I10's former five-item mobile navigation is superseded only for the affected primary-navigation structure; preserve its historical record and unrelated decisions.
+- لا يسري تجاوز DECISION-I10 لتكوين التنقل السابق ذي العناصر الخمسة على الهاتف إلا على بنية التنقل الأساسية المتأثرة؛ ويجب الحفاظ على سجله التاريخي والقرارات الأخرى غير المرتبطة به.
 - DECISION-I03/P-37's نافذة الإعدادات presentation is superseded only as the selected presentation pattern. معتمد إعدادات المظهر تظل سارية unless separately changed.
 - القائم decisions on collections, محفوظات الزائر, submission, تسجيل الدخول بواسطة Google at submission, and search routing تظل سارية except for the explicit narrow reconciliations above.
 - المرحلة 5.1 and المرحلة 5.2 remain closed. C-01 remains cancelled as an active topic; P-20 #6 remains DEFERRED with no new assignment; do not create المرحلة 5.3.
@@ -2867,7 +2867,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 ### المسارات المعتمدة سابقًا والمستمرة
 - `/` — المكتبة/home.
 - `/?q=` — البحث filter on the المكتبة surface.
-- `/search` — Redirect to `/?q=`; no separate search results page.
+- `/search` — إعادة توجيه إلى `/?q=`؛ ولا توجد صفحة مستقلة لنتائج البحث.
 - `/r/[code]` — Shareable تفاصيل الرياكشن. تاريخي `/r/[slug]` references do not prove the runtime parameter name.
 - `/collections` — فهرس المجموعات.
 - `/collections/[slug]` — تفاصيل المجموعة.
@@ -2973,7 +2973,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 1. **محتوى المساعدة:** أولي topics are getting started, finding reactions, guest/account saves, collections and sharing, submissions and مراجعة بشرية, account/settings, and reporting. FAQ copy must describe verified released behavior only; planned or unverified behavior must not be presented as available.
 2. **Single reporting workflow:** `/help` explains reporting. The existing reaction overflow-menu **إبلاغ** action should enter the same workflow with reaction context prefilled. لا ينشئ هذا القرار مسارًا عامًا جديدًا للإبلاغ.
-3. **Categories:** technical issue; reaction/content not working; rights/permission concern; content requiring review; other.
+3. **الفئات:** مشكلة تقنية؛ الرياكشن أو المحتوى لا يعمل؛ مسألة حقوق أو أذونات؛ محتوى يحتاج إلى مراجعة؛ أخرى.
 4. **مطلوب information:** category and concise description; affected reaction code/page URL when relevant. معلومات التواصل اختيارية. لا يُشترط تسجيل الدخول لمجرد إرسال بلاغ. لا تُتاح المرفقات في الإصدار الأول ما لم تخضع لمراجعة أمنية وخصوصية مستقلة.
 5. **Honest feedback:** لا يظهر تأكيد النجاح إلا بعد أن يؤكد الخادم حفظ البيانات. لا تُعرض حالات الفشل على أنها نجاح؛ ويجب إتاحة إعادة المحاولة بوضوح عندما يكون ذلك آمنًا. Add على الخادم validation and basic abuse controls. لا تعد بالرد أو بمدة استجابة ما لم توجد عملية دعم تشغيلية.
 6. **الخصوصية and review:** only authorized personnel can access reports. Keep internal notes separate from reporter-facing communication; minimize collected data and define retention/deletion handling before production. Reports go to مراجعة بشرية، ولا تؤدي إلى حذف المحتوى أو نشره تلقائيًا.
@@ -2992,11 +2992,11 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - **النطاق:** البحث/indexing سياسة المنتج; not دليل على التنفيذ.
 - **القرار:** البحث for the reaction itself, not by situation. Do not rely on editors manually entering keywords as the primary method.
 - **مصادر البحث:** available reliable embedded speech text, title, description, confirmed character name, quality-controlled derived alternate forms, and semantic representation.
-- **Automation:** trusted data may be indexed automatically; doubtful data routed for review; source and derived data remain separate; record provenance, processing type, and verification status; confidence is evaluated per data type; incorrect derived data can be disabled; retries are idempotent and indexes refresh when sources change.
-- **Normalization:** three tiers — safe normalization preserving originals; flexible matching for suitable spelling errors/near variants; semantic retrieval when wording differs. Avoid transformations that change meaning.
-- **Ranking:** composite relevance score based on match strength and data reliability. Trustworthy direct text receives strong preference. Semantic results may outrank only when evaluation shows they are clearly closer. Numeric weights remain unset until representative testing.
-- **No-result behavior:** distinguish weak results from no useful results, communicate uncertainty honestly, and allow query revision. Failed queries may reveal indexing gaps under privacy controls but must not cause arbitrary keyword additions.
-- **Evaluation:** use a fixed representative set covering exact embedded speech, spelling/dialect variations, title/character queries, semantic paraphrases, no-match queries, and shared phrases. Assess top-result success, ranking quality, misleading results, and semantic-search impact before numeric tuning.
+- **الأتمتة:** يمكن فهرسة البيانات الموثوقة تلقائيًا؛ وتُحال البيانات المشكوك فيها للمراجعة؛ وتظل بيانات المصدر والبيانات المشتقة منفصلة؛ ويُسجل مصدر البيانات ونوع المعالجة وحالة التحقق؛ وتُقيّم الثقة بحسب نوع البيانات؛ ويمكن تعطيل البيانات المشتقة غير الصحيحة؛ وتكون إعادة المحاولات آمنة من التكرار، وتُحدّث الفهارس عند تغير المصادر.
+- **التطبيع:** ثلاثة مستويات — تطبيع آمن يحافظ على النصوص الأصلية؛ ومطابقة مرنة للأخطاء الإملائية المناسبة والصيغ القريبة؛ واسترجاع دلالي عند اختلاف الصياغة. تجنب التحويلات التي تغيّر المعنى.
+- **الترتيب:** درجة صلة مركبة تستند إلى قوة المطابقة وموثوقية البيانات. تُمنح النصوص المباشرة الموثوقة أولوية قوية. ولا تتقدم النتائج الدلالية عليها إلا عندما يُظهر التقييم أنها أقرب بوضوح. تبقى الأوزان الرقمية غير محددة إلى حين إجراء اختبارات تمثيلية.
+- **سلوك عدم وجود نتائج:** ميّز بين النتائج الضعيفة وغياب النتائج المفيدة، ووضّح درجة عدم اليقين بصدق، وأتح تعديل الاستعلام. يمكن استخدام الاستعلامات الفاشلة لاكتشاف فجوات الفهرسة ضمن ضوابط الخصوصية، لكن يجب ألا تؤدي إلى إضافة كلمات مفتاحية عشوائية.
+- **التقييم:** استخدم مجموعة تمثيلية ثابتة تشمل العبارات المطابقة للكلام المضمن، واختلافات الإملاء واللهجة، وعمليات البحث بالعناوين والشخصيات، والصيغ المكافئة دلاليًا، والاستعلامات التي لا تطابق أي نتيجة، والعبارات المشتركة. قيّم نجاح النتيجة الأولى وجودة الترتيب والنتائج المضللة وأثر البحث الدلالي قبل ضبط الأوزان الرقمية.
 - **Boundary at the time of this entry:** OPEN-Q-08 only defines that extracted speech can be used for search when available and sufficiently reliable. OPEN-Q-09 was then still open; it was subsequently closed for لأغراض التوثيق فقط in its separate decision later on 2026-10-28. يبقى القراران منفصلين، كما أن تنفيذ الاستخراج لم يخضع للتحقق.
 - **التحقق:** لا يوجد ادعاء بتنفيذ الفهرسة أو التفريغ النصي أو البحث الدلالي أو الاختبارات أو البناء أو التشغيل أو التحقق منها. المرحلة 5 remains OPEN; no المرحلة 5.3/المرحلة 6. SEC-06 and على الخادم upload enforcement remain unverified.
 - **كامل specification:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-08-SEARCH-AND-INDEXING.md`.
