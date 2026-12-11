@@ -2957,49 +2957,49 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 ## DECISION-5B.25 — حالات الفراغ للمحفوظات وقسم مساهماتي
 
 - لا تظهر حالات الفراغ إلا بعد نجاح التحميل والتأكد من عدم وجود عناصر قابلة للعرض؛ أما التحميل وأخطاء الشبكة أو الخادم وفشل الصلاحيات فهي حالات منفصلة.
-- الزائر Saved: “ما حفظت أي رياكشن لحد الآن” / “تصفّح المكتبة واحفظ الرياكشنات التي تعجبك، وبتحصل عليها هنا.” / “استكشف المكتبة” → `/`.
-- Signed-in Saved: “محفوظاتك بتظهر هنا” / “احفظ الرياكشنات التي تريد الرجوع إليها، وستجدها في مكان واحد.” / “استكشف المكتبة” → `/`.
-- Signed-in مساهماتي: “ما عندك مساهمات حتى الآن” / “أرسل رياكشن يمنيًا ليستفيد منه الآخرون بعد مراجعته واعتماده.” / “أرسل رياكشن” → `/submit`.
+- **المحفوظات للزائر:** «ما حفظت أي رياكشن لحد الآن» / «تصفّح المكتبة واحفظ الرياكشنات التي تعجبك، وبتحصل عليها هنا.» / «استكشف المكتبة» → `/`.
+- **المحفوظات للمستخدم المسجل:** «محفوظاتك بتظهر هنا» / «احفظ الرياكشنات التي تريد الرجوع إليها، وستجدها في مكان واحد.» / «استكشف المكتبة» → `/`.
+- **مساهماتي للمستخدم المسجل:** «ما عندك مساهمات حتى الآن» / «أرسل رياكشن يمنيًا ليستفيد منه الآخرون بعد مراجعته واعتماده.» / «أرسل رياكشن» → `/submit`.
 - لا يرى الزائر إحصاءات الحساب أو لوحة فارغة لقسم مساهماتي. تُعد المساهمات ذات الحالات عناصر قائمة؛ واعرض للمساهم الحالة أو الأسباب الموجهة إليه فقط، ولا تعرض ملاحظات الإشراف الداخلية مطلقًا.
 - لا تجعل رموز المحفوظات غير المتاحة المحتوى متاحًا، ولا تتسبب في إسقاط المحفوظات الصالحة. تظل المراجعة البشرية مطلوبة؛ ولا يعني ذلك وجود نشر تلقائي.
-- النطاق: Saved and مساهماتي only. المنتج policy, not دليل على التنفيذ. DECISION-5B-CANONICAL and 5B.22–5B.24 تظل سارية. المرحلة 5 remains OPEN; no المرحلة 5.3/المرحلة 6. OPEN-Q-08/09 remain separate/open; SEC-06 and technical حدود التحقق remain unverified.
+- **النطاق:** المحفوظات ومساهماتي فقط. هذه سياسة على مستوى المنتج، وليست دليلًا على التنفيذ. تظل DECISION-5B-CANONICAL والقرارات 5B.22–5B.24 سارية. المرحلة 5 ما تزال OPEN؛ ولا تُنشأ المرحلة 5.3 أو المرحلة 6. يظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومفتوحين؛ كما تظل SEC-06 وحدود التحقق التقني غير متحققة.
 - كامل decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.25-SAVED-CONTRIBUTIONS-EMPTY-STATES.md`.
 
 
 ## DECISION-5B.26 — مركز المساعدة والإبلاغ عن المشكلات — ACCEPTED — 2026-10-28
 
-**الصلاحية:** Founder said “ابدا” after the next decision was proposed.  
-**النطاق:** المنتج policy and launch requirements for `/help` and الإبلاغ عن المشكلات; not دليل على التنفيذ.
+**الصلاحية:** قال المؤسس «ابدا» بعد اقتراح القرار التالي.
+**النطاق:** سياسة المنتج ومتطلبات الإطلاق للمسار `/help` والإبلاغ عن المشكلات؛ ولا يُعد ذلك دليلًا على التنفيذ.
 
-1. **محتوى المساعدة:** أولي topics are getting started, finding reactions, guest/account saves, collections and sharing, submissions and مراجعة بشرية, account/settings, and reporting. FAQ copy must describe verified released behavior only; planned or unverified behavior must not be presented as available.
-2. **Single reporting workflow:** `/help` explains reporting. The existing reaction overflow-menu **إبلاغ** action should enter the same workflow with reaction context prefilled. لا ينشئ هذا القرار مسارًا عامًا جديدًا للإبلاغ.
+1. **محتوى المساعدة:** تشمل الموضوعات الأولية: البدء باستخدام الموقع، والعثور على الرياكشنات، والمحفوظات للزائر أو لصاحب الحساب، والمجموعات والمشاركة، والمساهمات والمراجعة البشرية، والحساب والإعدادات، والإبلاغ عن المشكلات. يجب ألا تصف الأسئلة الشائعة إلا السلوك الذي تم التحقق من إتاحته في الإصدار المنشور؛ ولا يجوز عرض السلوك المخطط أو غير المتحقق منه على أنه متاح.
+2. **تدفق إبلاغ موحد:** يشرح المسار `/help` طريقة الإبلاغ. ويجب أن ينقل إجراء **إبلاغ** الموجود في قائمة الخيارات الإضافية للرياكشن المستخدم إلى التدفق نفسه، مع تعبئة سياق الرياكشن تلقائيًا. لا ينشئ هذا القرار مسارًا عامًا جديدًا للإبلاغ.
 3. **الفئات:** مشكلة تقنية؛ الرياكشن أو المحتوى لا يعمل؛ مسألة حقوق أو أذونات؛ محتوى يحتاج إلى مراجعة؛ أخرى.
-4. **مطلوب information:** category and concise description; affected reaction code/page URL when relevant. معلومات التواصل اختيارية. لا يُشترط تسجيل الدخول لمجرد إرسال بلاغ. لا تُتاح المرفقات في الإصدار الأول ما لم تخضع لمراجعة أمنية وخصوصية مستقلة.
-5. **Honest feedback:** لا يظهر تأكيد النجاح إلا بعد أن يؤكد الخادم حفظ البيانات. لا تُعرض حالات الفشل على أنها نجاح؛ ويجب إتاحة إعادة المحاولة بوضوح عندما يكون ذلك آمنًا. Add على الخادم validation and basic abuse controls. لا تعد بالرد أو بمدة استجابة ما لم توجد عملية دعم تشغيلية.
-6. **الخصوصية and review:** only authorized personnel can access reports. Keep internal notes separate from reporter-facing communication; minimize collected data and define retention/deletion handling before production. Reports go to مراجعة بشرية، ولا تؤدي إلى حذف المحتوى أو نشره تلقائيًا.
-7. **Launch gate:** accurate static محتوى المساعدة can launch independently. يجب ألا تُعرض عناصر الإبلاغ على أنها تعمل قبل التحقق من الإرسال وحفظ البيانات وإتاحة المراجعة للمخولين ومعالجة الإخفاقات وضوابط إساءة الاستخدام الأساسية من البداية إلى النهاية. If unavailable, do not ship a dead button or fake form; mention an alternative contact channel only if an approved real destination exists.
-8. **المواءمة and boundaries:** DECISION-5B.19’s `/help` route and DECISION-5B.22’s privacy boundaries تظل سارية. المرحلة 5 remains OPEN; no المرحلة 5.3 or المرحلة 6. OPEN-Q-08/09 remain separate/open; SEC-06, routes, tests, builds, runtime, and الإبلاغ من البداية إلى النهاية remain unverified.
+4. **المعلومات المطلوبة:** الفئة ووصف موجز؛ ورمز الرياكشن أو رابط صفحته المتأثرة عند الحاجة. معلومات التواصل اختيارية. لا يُشترط تسجيل الدخول لمجرد إرسال بلاغ. ولا تُتاح المرفقات في الإصدار الأول ما لم تخضع لمراجعة مستقلة للأمان والخصوصية.
+5. **رسائل صادقة:** لا يظهر تأكيد النجاح إلا بعد أن يؤكد الخادم حفظ البيانات. لا تُعرض حالات الفشل على أنها نجاح؛ ويجب إتاحة إعادة المحاولة بوضوح عندما يكون ذلك آمنًا. أضف التحقق على الخادم وضوابط أساسية لمنع إساءة الاستخدام. ولا تعد بالرد أو بمدة استجابة ما لم توجد عملية دعم تشغيلية.
+6. **الخصوصية والمراجعة:** لا يمكن الوصول إلى البلاغات إلا للمخولين. افصل ملاحظات الإدارة الداخلية عن الرسائل الموجهة إلى مُرسل البلاغ؛ وقلّل البيانات المجمعة، وحدد آلية الاحتفاظ بها وحذفها قبل الإطلاق الفعلي. تُحال البلاغات إلى مراجعة بشرية، ولا تؤدي إلى حذف المحتوى أو نشره تلقائيًا.
+7. **شرط الإطلاق:** يمكن إطلاق محتوى المساعدة الثابت والدقيق بصورة مستقلة. يجب ألا تُعرض عناصر الإبلاغ على أنها تعمل قبل التحقق من الإرسال وحفظ البيانات وإتاحة المراجعة للمخولين ومعالجة الإخفاقات وضوابط إساءة الاستخدام الأساسية من البداية إلى النهاية. وإذا لم تكن هذه الوظيفة متاحة، فلا تطلق زرًا معطلًا أو نموذجًا وهميًا؛ ولا تذكر قناة تواصل بديلة إلا إذا وُجدت وجهة حقيقية معتمدة.
+8. **المواءمة والحدود:** يظل مسار `/help` المعتمد في DECISION-5B.19 وحدود الخصوصية الواردة في DECISION-5B.22 ساريين. المرحلة 5 ما تزال OPEN؛ ولا تُنشأ المرحلة 5.3 أو المرحلة 6. يظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومفتوحين؛ كما لم يتم التحقق من SEC-06 أو المسارات أو الاختبارات أو البناء أو التشغيل أو تدفق الإبلاغ من البداية إلى النهاية.
 
 كامل decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.26-HELP-CENTER-AND-ISSUE-REPORTING.md`.
 
 
 ---
 
-## DECISION — OPEN-Q-08 — البحث والفهرسة — ACCEPTED / CLOSED FOR DOCUMENTATION
+## القرار — OPEN-Q-08 — البحث والفهرسة — ACCEPTED / CLOSED FOR DOCUMENTATION
 
 - **الحالة:** ACCEPTED — 2026-10-28
-- **الصلاحية:** Founder delegated صلاحية المراجعة and explicitly authorized updating canonical references and merging the PR after review.
-- **النطاق:** البحث/indexing سياسة المنتج; not دليل على التنفيذ.
-- **القرار:** البحث for the reaction itself, not by situation. Do not rely on editors manually entering keywords as the primary method.
-- **مصادر البحث:** available reliable embedded speech text, title, description, confirmed character name, quality-controlled derived alternate forms, and semantic representation.
+- **الصلاحية:** فوّض المؤسس صلاحية مراجعة القرار، وأذن صراحةً بتحديث المراجع الكانونية ودمج طلب السحب بعد المراجعة.
+- **النطاق:** سياسة المنتج المتعلقة بالبحث والفهرسة؛ وليست دليلًا على التنفيذ.
+- **القرار:** البحث يكون عن الرياكشن نفسه، وليس بحسب الموقف. لا تعتمد على إدخال المحررين للكلمات المفتاحية يدويًا بوصفه الأسلوب الأساسي.
+- **مصادر البحث:** النص الموثوق المستخرج من الكلام المضمن عند توفره، والعنوان، والوصف، واسم الشخصية المؤكد، والصيغ البديلة المشتقة والخاضعة لضبط الجودة، والتمثيل الدلالي.
 - **الأتمتة:** يمكن فهرسة البيانات الموثوقة تلقائيًا؛ وتُحال البيانات المشكوك فيها للمراجعة؛ وتظل بيانات المصدر والبيانات المشتقة منفصلة؛ ويُسجل مصدر البيانات ونوع المعالجة وحالة التحقق؛ وتُقيّم الثقة بحسب نوع البيانات؛ ويمكن تعطيل البيانات المشتقة غير الصحيحة؛ وتكون إعادة المحاولات آمنة من التكرار، وتُحدّث الفهارس عند تغير المصادر.
 - **التطبيع:** ثلاثة مستويات — تطبيع آمن يحافظ على النصوص الأصلية؛ ومطابقة مرنة للأخطاء الإملائية المناسبة والصيغ القريبة؛ واسترجاع دلالي عند اختلاف الصياغة. تجنب التحويلات التي تغيّر المعنى.
 - **الترتيب:** درجة صلة مركبة تستند إلى قوة المطابقة وموثوقية البيانات. تُمنح النصوص المباشرة الموثوقة أولوية قوية. ولا تتقدم النتائج الدلالية عليها إلا عندما يُظهر التقييم أنها أقرب بوضوح. تبقى الأوزان الرقمية غير محددة إلى حين إجراء اختبارات تمثيلية.
 - **سلوك عدم وجود نتائج:** ميّز بين النتائج الضعيفة وغياب النتائج المفيدة، ووضّح درجة عدم اليقين بصدق، وأتح تعديل الاستعلام. يمكن استخدام الاستعلامات الفاشلة لاكتشاف فجوات الفهرسة ضمن ضوابط الخصوصية، لكن يجب ألا تؤدي إلى إضافة كلمات مفتاحية عشوائية.
 - **التقييم:** استخدم مجموعة تمثيلية ثابتة تشمل العبارات المطابقة للكلام المضمن، واختلافات الإملاء واللهجة، وعمليات البحث بالعناوين والشخصيات، والصيغ المكافئة دلاليًا، والاستعلامات التي لا تطابق أي نتيجة، والعبارات المشتركة. قيّم نجاح النتيجة الأولى وجودة الترتيب والنتائج المضللة وأثر البحث الدلالي قبل ضبط الأوزان الرقمية.
-- **Boundary at the time of this entry:** OPEN-Q-08 only defines that extracted speech can be used for search when available and sufficiently reliable. OPEN-Q-09 was then still open; it was subsequently closed for لأغراض التوثيق فقط in its separate decision later on 2026-10-28. يبقى القراران منفصلين، كما أن تنفيذ الاستخراج لم يخضع للتحقق.
-- **التحقق:** لا يوجد ادعاء بتنفيذ الفهرسة أو التفريغ النصي أو البحث الدلالي أو الاختبارات أو البناء أو التشغيل أو التحقق منها. المرحلة 5 remains OPEN; no المرحلة 5.3/المرحلة 6. SEC-06 and على الخادم upload enforcement remain unverified.
-- **كامل specification:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-08-SEARCH-AND-INDEXING.md`.
+- **الحدود وقت تسجيل هذا الإدخال:** يحدد OPEN-Q-08 فقط إمكانية استخدام الكلام المستخرج مصدرًا للبحث عندما يكون متاحًا وموثوقًا بدرجة كافية. كان OPEN-Q-09 لا يزال مفتوحًا حينها، ثم أُغلق لاحقًا لأغراض التوثيق فقط في قراره المستقل بتاريخ 2026-10-28. يظل القراران منفصلين، كما أن تنفيذ الاستخراج لم يخضع للتحقق.
+- **التحقق:** لا يوجد ادعاء بتنفيذ الفهرسة أو التفريغ النصي أو البحث الدلالي أو الاختبارات أو البناء أو التشغيل أو التحقق منها. المرحلة 5 ما تزال OPEN؛ ولا تُنشأ المرحلة 5.3 أو المرحلة 6. كما لم يتم التحقق من SEC-06 أو فرض التحقق من الملفات على الخادم.
+- **المواصفة الكاملة:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-08-SEARCH-AND-INDEXING.md`.
 
 
 ---
@@ -3026,45 +3026,45 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ## DECISION-5B.27 — تفاصيل تجربة المستخدم المتبقية — ACCEPTED — 2026-10-29
 
-- **الصلاحية:** وجّه حمدان صراحةً the assistant to resolve the remaining open decisions and maintain the roadmap/change log after each work item in the current workflow (message received 2026-10-28). This is a delegated resolution of the four named open UX topics, not an independent expansion of scope.
+- **الصلاحية:** وجّه حمدان المساعد صراحةً إلى حسم القرارات المفتوحة المتبقية، والحفاظ على خارطة الطريق وسجل التغييرات بعد كل بند عمل ضمن سير العمل الحالي (الرسالة مستلمة بتاريخ 2026-10-28). هذا تفويض بحسم موضوعات تجربة المستخدم الأربعة المحددة، وليس توسعًا مستقلًا في النطاق.
 - **الحالة:** ACCEPTED — سياسة المنتج والواجهة فقط. لا يوجد ادعاء بالتنفيذ أو الاختبار أو البناء أو التشغيل.
-- **Canonical detail:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.27-REMAINING-UX-DETAILS.md`.
+- **التفاصيل الكانونية:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.27-REMAINING-UX-DETAILS.md`.
 
 ### السابق → الجديد
 
-1. **Signup invitations:** سابقًا, only the non-blocking principle was settled; copy/placement behavior remained open. Now: compact optional inline/banner, explicit dismiss and المتابعة كزائر, no repetitive prompts in the same browser context, no login requirement for browsing or محفوظات الزائر, تسجيل الدخول بواسطة Google فقط copy, and approved Arabic copy for library and account-only collection-follow prompts.
-2. **المرجع البصري للترويسة:** سابقًا, visual comparison was open and Pinterest could not be assumed as the reference. Now: locked YemReact العلامة v1.0 + Qussasa Mark + accepted المرحلة 5-B navigation are the reference. على نمط Pinterest masonry is only a library presentation pattern, not the header/navigation authority.
-3. **المجموعات:** سابقًا, ordering/cards/cover/followed-collection placement were open. Now: published collections are admin-curated and manually ordered; a compact horizontal شريط المجموعات appears on the المكتبة before the reaction grid; cover comes from an admin selection or deterministic available reaction thumbnail; title/optional description and actual clip count only; no follower/engagement counts. Signed-in followed collections appear privately at the top of `/collections`, with no new route or الحساب tab.
-4. **نصوص المساعدة:** سابقًا, final Arabic FAQ copy was open. Now: the initial Arabic copy, topics, and restrictions on unverified claims are recorded in DECISION-5B.27. Issue reporting must not be presented as operational before satisfying DECISION-5B.26's end-to-end gate.
+1. **دعوات التسجيل:** لم يكن محسومًا سابقًا سوى مبدأ عدم تعطيل التصفح؛ أما نص الدعوة وموضعها وسلوكها فظلت مفتوحة. القرار الحالي: دعوة اختيارية ومختصرة تظهر ضمن المحتوى أو كشريط؛ مع خياري إغلاق واضحين أو المتابعة كزائر؛ ومنع تكرار الدعوات في سياق المتصفح نفسه؛ وعدم اشتراط تسجيل الدخول للتصفح أو الحفظ كزائر؛ واعتماد صياغة تسجيل الدخول بواسطة Google فقط؛ واعتماد نصوص عربية لدعوة المكتبة ودعوة متابعة المجموعات التي تتطلب حسابًا.
+2. **المرجع البصري للترويسة:** كانت المقارنة البصرية مفتوحة سابقًا، ولم يكن مسموحًا افتراض أن Pinterest هو المرجع. المرجع المعتمد الآن هو هوية YemReact v1.0 المقفلة وعلامة Qussasa Mark والتنقل المعتمد في Stage 5-B. يقتصر التشابه مع Pinterest في شبكة Masonry على نمط عرض محتوى المكتبة، ولا يحدد تصميم الترويسة أو التنقل.
+3. **المجموعات:** كان ترتيب المجموعات وبطاقاتها وأغلفتها وموضع المجموعات المتابَعة مفتوحًا سابقًا. القرار الحالي: المجموعات المنشورة منسقة بواسطة المشرف ومرتبة يدويًا؛ ويظهر شريط أفقي مختصر للمجموعات في المكتبة قبل شبكة الرياكشنات؛ ويأتي الغلاف من اختيار المشرف أو من صورة مصغرة متاحة لرياكشن وفق قاعدة ثابتة؛ ويُعرض العنوان والوصف الاختياري والعدد الفعلي للمقاطع فقط، دون أعداد المتابعين أو التفاعل. وتظهر المجموعات التي يتابعها المستخدم المسجل بصورة خاصة أعلى `/collections`، دون إنشاء مسار جديد أو تبويب للحساب.
+4. **نصوص المساعدة:** كان النص العربي النهائي للأسئلة الشائعة مفتوحًا سابقًا. سُجل الآن النص العربي الأولي والموضوعات والقيود التي تمنع الادعاءات غير المتحقق منها في DECISION-5B.27. ويجب ألا يُعرض الإبلاغ عن المشكلات على أنه وظيفة تشغيلية قبل استيفاء شرط التحقق من البداية إلى النهاية الوارد في DECISION-5B.26.
 
-### السبب / alternatives rejected
+### السبب / البدائل المرفوضة
 
-- Preserve low-friction guest browsing, truthful account synchronization, product-owned brand/navigation, curated rather than social collections, and honest محتوى المساعدة.
-- Rejected: blocking/repetitive signup prompts, Pinterest-derived header/navigation, engagement-ranked collections or public social counters, and نصوص المساعدة that promises unverified functionality.
+- الحفاظ على سهولة تصفح الزائر، والمزامنة الصادقة للحساب، وامتلاك المنتج لقرارات علامته وتنقله، وتنظيم المجموعات تحريرياً بدل تحويلها إلى عنصر اجتماعي، وتقديم محتوى مساعدة صادق.
+- المرفوض: دعوات التسجيل المعطلة أو المتكررة؛ واشتقاق الترويسة والتنقل من Pinterest؛ وترتيب المجموعات وفق التفاعل أو عرض عدادات اجتماعية عامة؛ ونصوص المساعدة التي تعد بوظائف لم يتم التحقق منها.
 
-### الأثر / stage boundary
+### الأثر / حدود المرحلة
 
-- Resolves the four remaining product questions in the roadmap: signup invitations, header visual reference, collection presentation, and Arabic نصوص المساعدة.
-- DECISION-5B.19 through DECISION-5B.26 تظل سارية; numeric display follows DECISION-5B.23, guest-save reconciliation follows DECISION-5B.24, and reporting launch readiness follows DECISION-5B.26.
-- المرحلة 5 remains OPEN. لا المرحلة 5.3 ولا المرحلة 6.
-- OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط.
-- SEC-06, upload enforcement, سلوك المسارات, permissions, تدفق الإبلاغ, tests, build, and runtime remain UNVERIFIED.
-- This entry records سياسة المنتج only; implementation and الجاهزية للإطلاق are not implied.
+- يحسم هذا القرار أسئلة المنتج الأربعة المتبقية في خارطة الطريق: دعوات التسجيل، والمرجع البصري للترويسة، وطريقة عرض المجموعات، ونصوص المساعدة العربية.
+- تظل القرارات DECISION-5B.19 حتى DECISION-5B.26 سارية؛ ويُتبع DECISION-5B.23 في عرض الأعداد، وDECISION-5B.24 في تسوية محفوظات الزائر، وDECISION-5B.26 في شرط جاهزية الإبلاغ للإطلاق.
+- المرحلة 5 ما تزال OPEN. ولا تُنشأ المرحلة 5.3 أو المرحلة 6.
+- يظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومغلقين لأغراض التوثيق فقط.
+- تظل SEC-06 وفرض التحقق من الملفات عند الرفع وسلوك المسارات والصلاحيات وتدفق الإبلاغ والاختبارات والبناء والتشغيل في حالة UNVERIFIED.
+- يسجل هذا الإدخال سياسة المنتج فقط؛ ولا يعني تنفيذها أو الجاهزية للإطلاق.
 
 
 ---
 
 ## DECISION-5B.28 — حدود حصر المسارات وحالات عدم الإتاحة — ACCEPTED — 2026-10-29
 
-- **الصلاحية:** وجّه حمدان بمواصلة of documentation work before المرحلة 5 closure and explicitly deferred execution-related work until documentation is complete.
-- **النطاق:** المنتج/documentation classification of حصر المسارات gaps; no app-code/database change or التحقق التقني.
-- **المشرف:** `/admin` is the only product-level admin route established for المرحلة 5. لا تخترع أسماء مسارات فرعية على مستوى المنتج. فعلي internal route structure and فرض الصلاحيات remain for a separately authorized technical review.
-- **الخصوصية/legal:** المرحلة 5 does not approve standalone `/privacy`, `/terms`, or `/rights` routes by inference. `/settings` and `/help` remain the accepted product surfaces. Legal obligations and any required disclosures remain a separate legal-scope review; this decision does not waive them.
-- **الإبلاغ:** No standalone public `/report` route is approved; follow DECISION-5B.26's المساعدة/reaction-menu workflow and launch gate.
-- **غير متاح links:** Invalid/unavailable reaction codes use an unavailable/حالة عدم العثور within `/r/[code]`; unknown app paths use the general حالة عدم العثور. Do not render fake empty details or expose ملاحظات الإشراف الداخلية. Default concise copy may be «هذا الرياكشن غير متاح».
-- **ما يزال غير متحقق منه:** البنية الفعلية لمسارات الإدارة, HTTP status/SEO/crawl behavior, فرض الصلاحيات, تدفق الإبلاغ, عرض المسارات, tests/build/runtime.
-- **حدود المرحلة:** المرحلة 5 remains OPEN pending إغلاق التوثيق review and Hamdan's explicit decision. لا المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط.
-- **كامل decision:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.28-ROUTE-INVENTORY-BOUNDARIES.md`.
+- **الصلاحية:** وجّه حمدان بمواصلة العمل التوثيقي قبل إغلاق المرحلة 5، وأجّل صراحةً الأعمال المتعلقة بالتنفيذ إلى حين اكتمال التوثيق.
+- **النطاق:** تصنيف فجوات حصر المسارات على مستوى المنتج والتوثيق؛ دون تغيير كود التطبيق أو قاعدة البيانات ودون تحقق تقني.
+- **الإدارة:** `/admin` هو مسار الإدارة الوحيد المعتمد على مستوى المنتج ضمن Stage 5. لا تخترع أسماء مسارات فرعية على مستوى المنتج. وتبقى البنية الداخلية الفعلية للمسارات وفرض الصلاحيات ضمن مراجعة تقنية منفصلة تتطلب تفويضًا مستقلًا.
+- **الخصوصية والمتطلبات القانونية:** لا تعتمد Stage 5، بالاستنتاج، مسارات مستقلة مثل `/privacy` أو `/terms` أو `/rights`. يظل `/settings` و`/help` واجهتي المنتج المعتمدتين. وتظل الالتزامات القانونية وأي إفصاحات مطلوبة ضمن مراجعة مستقلة للنطاق القانوني؛ ولا يلغي هذا القرار تلك الالتزامات.
+- **الإبلاغ:** لم يُعتمد مسار عام مستقل باسم `/report`؛ ويجب اتباع تدفق مركز المساعدة/قائمة الرياكشن وشرط الإطلاق المحدد في DECISION-5B.26.
+- **الروابط غير المتاحة:** تستخدم رموز الرياكشنات غير الصالحة أو غير المتاحة حالة عدم الإتاحة/عدم العثور داخل `/r/[code]`؛ وتستخدم مسارات التطبيق غير المعروفة حالة عدم العثور العامة. لا تعرض تفاصيل فارغة وهمية أو تكشف ملاحظات الإشراف الداخلية. ويمكن أن يكون النص الافتراضي المختصر: «هذا الرياكشن غير متاح».
+- **ما يزال غير متحقق منه:** شجرة مسارات الإدارة الفعلية، وحالة HTTP وسلوك SEO والزحف، وفرض الصلاحيات، وتدفق الإبلاغ، وعرض المسارات، والاختبارات والبناء والتشغيل.
+- **حدود المرحلة:** تظل المرحلة 5 مفتوحة بانتظار مراجعة إغلاق التوثيق وقرار حمدان الصريح. ولا تُنشأ المرحلة 5.3 أو المرحلة 6. ويظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومغلقين لأغراض التوثيق فقط.
+- **القرار الكامل:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.28-ROUTE-INVENTORY-BOUNDARIES.md`.
 
 
 ---
@@ -3076,27 +3076,27 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - لا تنفيذ أو فحص تقني في هذا العمل. SEC-06 والمسارات الفعلية والصلاحيات والإبلاغ والاختبارات والبناء ووقت التشغيل تبقى UNVERIFIED حتى يكتمل التوثيق ويصدر تكليف منفصل.
 - مرجع العمل: PR #19 — https://github.com/hamdanaltawaf-cpu/YemReact-Project/pull/19.
 
-- مراجعة الإحالات المتقاطعة checked المرحلة 5 decisions through DECISION-5B.28, roadmap, inventory, deferred/cancelled register, and the separate OPEN-Q-08/OPEN-Q-09 decisions. Corrected stale OPEN-Q-09 wording in the OPEN-Q-08 document and updated the المرحلة 5-B status label to DECISION-5B.28.
-- تاريخي note at the time of the earlier closure: the submission discussion source was on `hamdanaltawaf-cpu-patch-1` and had not been relocated to `main`. On 2026-11-05, the original file was copied unchanged to `main` at `docs/product/discussions/reaction-submission-discussion.md`; this later preservation does not alter the earlier closure decision.
-- نتيجة مراجعة التوثيق الحالية: جاهز للعرض لاتخاذ قرار صريح بالإغلاق التوثيقي فقط; المرحلة 5 remains OPEN until Hamdan decides.
+- راجعت مراجعة الإحالات المتقاطعة قرارات Stage 5 حتى DECISION-5B.28، وخارطة الطريق، وحصر الصفحات، وسجل البنود المؤجلة والملغاة، وقراري OPEN-Q-08 وOPEN-Q-09 المستقلين. وصُححت الصياغة القديمة المتعلقة بـOPEN-Q-09 في وثيقة OPEN-Q-08، وحُدّثت تسمية حالة Stage 5-B إلى DECISION-5B.28.
+- **ملاحظة تاريخية:** كان مصدر نقاش الإرسال وقت الإغلاق السابق موجودًا على الفرع `hamdanaltawaf-cpu-patch-1` ولم يكن قد نُقل إلى `main`. وفي 2026-11-05 نُسخ الملف الأصلي دون تغيير إلى `main` في المسار `docs/product/discussions/reaction-submission-discussion.md`. ولا يغيّر هذا الحفظ اللاحق قرار الإغلاق السابق.
+- **نتيجة مراجعة التوثيق الحالية:** أصبح الملف جاهزًا للعرض لاتخاذ قرار صريح بالإغلاق التوثيقي فقط؛ وتظل المرحلة 5 مفتوحة إلى أن يقرر حمدان.
 
 
 ---
 
 ## 2026-10-29 — المرحلة 5 مغلقة لأغراض التوثيق فقط
 
-- **الصلاحية:** Hamdan explicitly directed documentation-only closure after asking that the next recommended documentation step be completed first and that implementation remain deferred until documentation is complete.
-- **الأدلة:** مراجعة الإحالات المتقاطعة and checklist recorded in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-CHECKLIST.md`; closure record in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`.
-- **النطاق:** المرحلة 5 product/IA/navigation لأغراض التوثيق فقط. المرحلة 5.1 and 5.2 remain historically closed within their own scopes; المرحلة 5 overall is now closed for لأغراض التوثيق فقط.
-- **القرار set:** DECISION-5B.19–.28 documented; OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط. C-01 remains cancelled; P-20 #6 remains deferred without reassignment.
-- **تاريخي exception:** the source was not relocated during the earlier closure task. ثم حُفظ لاحقًا دون تغيير على `main` on 2026-11-05 at `docs/product/discussions/reaction-submission-discussion.md`; no technical implementation is implied.
-- **Unverified:** SEC-06, actual سلوك المسارات, permissions, guest-save reconciliation, تدفق الإبلاغ, speech extraction, tests, build, runtime, and الجاهزية للإطلاق. لا يوجد تنفيذ was performed.
-- **حدود المرحلة:** لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. Any technical task requires separate explicit authorization.
+- **الصلاحية:** وجّه حمدان صراحةً إلى الإغلاق التوثيقي بعد طلب استكمال خطوة التوثيق التالية الموصى بها أولًا، وإبقاء التنفيذ مؤجلًا حتى اكتمال التوثيق.
+- **الأدلة:** سُجلت مراجعة الإحالات المتقاطعة وقائمة التحقق في `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-CHECKLIST.md`؛ كما سُجل الإغلاق في `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`.
+- **النطاق:** توثيق المنتج وبنية المعلومات والتنقل في المرحلة 5 فقط. تظل المرحلتان 5.1 و5.2 مغلقتين تاريخيًا ضمن نطاق كل منهما؛ وأُغلقت المرحلة 5 ككل الآن لأغراض التوثيق فقط.
+- **مجموعة القرارات:** وُثقت القرارات DECISION-5B.19–.28؛ ويظل OPEN-Q-08 وOPEN-Q-09 منفصلين ومغلقين لأغراض التوثيق فقط. يظل C-01 ملغى كموضوع نشط؛ ويظل P-20 #6 مؤجلًا دون إعادة إسناد.
+- **الاستثناء التاريخي:** لم يُنقل المصدر خلال مهمة الإغلاق السابقة. ثم حُفظ لاحقًا دون تغيير على `main` بتاريخ 2026-11-05 في `docs/product/discussions/reaction-submission-discussion.md`؛ ولا يعني ذلك أي تنفيذ تقني.
+- **غير متحقق منه:** SEC-06، وسلوك المسارات الفعلي، والصلاحيات، وتسوية محفوظات الزائر، وتدفق الإبلاغ، واستخراج الكلام، والاختبارات، والبناء، والتشغيل، والجاهزية للإطلاق. لم يُنفذ أي عمل برمجي.
+- **حدود المرحلة:** لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. ويتطلب أي عمل تقني تفويضًا صريحًا ومستقلًا.
 
 
 ## UPDATE 2026-10-30 — التدقيق النهائي لاتساق المراجع
 
-- تمت مطابقة سجل الإغلاق التوثيقي وقائمة التحقق وخارطة الطريق مع الـCanonical Baseline وجرد الصفحات والتدفقات.
+- تمت مطابقة سجل الإغلاق التوثيقي وقائمة التحقق وخارطة الطريق مع الخط الأساسي الكانوني وجرد الصفحات والتدفقات.
 - وُجدت صياغات حالية قديمة في الـBaseline والجرد تصف المرحلة 5 بأنها OPEN وتعرض مراجعة الإغلاق على أنها معلقة، رغم وجود سجل إغلاق 2026-10-29.
 - صُححت الصياغات الحالية لتتفق مع **مغلق لأغراض التوثيق فقط**. تبقى الصياغات الأقدم في سجل القرارات بوصفها تاريخًا سابقًا، ولا تتقدم على سجل الإغلاق الأحدث.
 - لا يعني هذا تحقق التنفيذ أو الأمان أو الاختبارات أو البناء أو التشغيل. SEC-06 وبقية البوابات التقنية ما تزال UNVERIFIED/DEFERRED. لا المرحلة 5.3 أو المرحلة 6، ولا تعديل للتطبيق أو قاعدة البيانات.
@@ -3104,20 +3104,20 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ## UPDATE 2026-10-30 — الحد الفاصل بين توثيق المرحلة 5 والتنفيذ
 
-- المرحلة 5 is **مغلق لأغراض التوثيق فقط** under the 2026-10-29 closeout record; the final consistency audit on 2026-10-30 reconciled the current baseline, roadmap, inventory, and checklist wording.
-- The closeout does not authorize implementation. No app-code/database change, technical audit, tests, build, deployment, or التحقق من وقت التشغيل is claimed.
-- SEC-06/على الخادم upload validation, route/redirect and سلوك وجهة العودة الآمنة, guest-save merge/account isolation, فرض الصلاحيات, حفظ البلاغات, إمكانية استخراج الكلام, accessibility, tests, build, runtime, and الجاهزية للإطلاق remain **UNVERIFIED / DEFERRED**.
+- أُغلقت المرحلة 5 لأغراض التوثيق فقط بموجب سجل الإغلاق بتاريخ 2026-10-29؛ كما واءم التدقيق النهائي للاتساق بتاريخ 2026-10-30 صياغة الخط الأساسي الحالي وخارطة الطريق والحصر وقائمة التحقق.
+- لا يمنح الإغلاق إذنًا بالتنفيذ. ولا يُدّعى إجراء تغيير على كود التطبيق أو قاعدة البيانات، أو تدقيق تقني، أو اختبارات، أو بناء، أو نشر، أو تحقق من التشغيل.
+- تظل عملية التحقق من SEC-06 والتحقق من الملفات عند الرفع على الخادم، وسلوك المسارات وإعادة التوجيه ووجهة العودة الآمنة، ودمج محفوظات الزائر وعزل الحسابات، وفرض الصلاحيات، وحفظ البلاغات، وإمكانية استخراج الكلام، وإمكانية الوصول، والاختبارات، والبناء، والتشغيل، والجاهزية للإطلاق في حالة UNVERIFIED / DEFERRED.
 - يتطلب أي عمل تقني تكليفًا صريحًا ومستقلًا من حمدان بعد اكتمال التوثيق. لا تستنتج وجود تفويض من مجرد وجود بوابة مفتوحة أو اقتراح مرحلة مستقبلية.
-- لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. تاريخي OPEN wording remains as historical record only.
+- لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. وتظل الصياغات التاريخية التي تشير إلى OPEN محفوظة بوصفها سجلًا تاريخيًا فقط.
 
 ## 2026-10-30 — DECISION-5B.29 — نصوص حالات الفراغ والخطأ — ACCEPTED
 
-- **الحالة:** ACCEPTED — product/content policy only.
-- **الصلاحية:** Selective adoption from PR #18 under Hamdan's explicit authorization to process its documentation content.
-- **القرار:** أولي Arabic empty/فشل القراءة copy and the rules distinguishing successful empty responses from request failures are recorded in `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.29-EMPTY-AND-ERROR-STATE-COPY.md`.
-- **النطاق:** المكتبة, search, collections list, collection detail, and optional الرياكشنات ذات الصلة/الاكتشاف sections. DECISION-5B.25 remains authoritative for Saved and مساهماتي.
-- **Boundary:** Flow-specific upload/authentication/media/save/report failures, HTTP behavior, retry mechanics, implementation, and tests are not inferred or verified. المرحلة 5 remains مغلق لأغراض التوثيق فقط; لا يوجد تنفيذ or later stage is authorized.
-- **PR source:** PR #18, تم تبنيه بصورة انتقائية. PR #18 remains open; لم يُدمج طلب السحب ولم يُغلق.
+- **الحالة:** ACCEPTED — سياسة المنتج والمحتوى فقط.
+- **الصلاحية:** تبنٍّ انتقائي لمحتوى PR #18 بموجب تفويض حمدان الصريح لمعالجة محتواه التوثيقي.
+- **القرار:** سُجلت الصياغة العربية الأولية لحالات الفراغ وفشل القراءة، والقواعد التي تميز بين الاستجابة الفارغة الناجحة وإخفاق الطلب، في `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.29-EMPTY-AND-ERROR-STATE-COPY.md`.
+- **النطاق:** المكتبة، والبحث، وقائمة المجموعات، وتفاصيل المجموعة، وأقسام الرياكشنات ذات الصلة/الاكتشاف الاختيارية. يظل DECISION-5B.25 المرجع المعتمد للمحفوظات ومساهماتي.
+- **الحدود:** لا يُستنتج ولا يُدّعى التحقق من إخفاقات الرفع أو المصادقة أو الوسائط أو الحفظ أو الإبلاغ الخاصة بكل تدفق، ولا من سلوك HTTP أو آليات إعادة المحاولة أو التنفيذ أو الاختبارات. تظل المرحلة 5 مغلقة لأغراض التوثيق فقط؛ ولا يُصرح بأي تنفيذ أو مرحلة لاحقة.
+- **مصدر PR:** PR #18، وتم تبنيه بصورة انتقائية. يظل PR #18 مفتوحًا؛ ولم يُدمج طلب السحب ولم يُغلق.
 
 ---
 
@@ -3126,13 +3126,13 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 تُفهرس نطاقات القرارات المتقاعدة في `الأرشيف/قرارات-متجاوزة/DECISIONS-ARCHIVE-REGISTER.md`. استخدم ذلك السجل لتحديد القرار البديل والنطاق المتأثر بدقة. لا يمحو ذلك الأدلة الزمنية الواردة في هذا السجل؛ وتظل القرارات التي جرى تجاوزها جزئيًا صالحة خارج النطاق الذي أُحيل صراحةً إلى التقاعد.
 
 
-## 2026-11-05 — توضيح المسار الحالي — المرحلة 5 Documentation Files
+## 2026-11-05 — توضيح المسار الحالي — وثائق المرحلة 5
 
-- تسجل الإدخالات السابقة حفظ ملف نقاش الإرسال على `main` at `docs/product/discussions/reaction-submission-discussion.md` on 2026-11-05. كان ذلك هو المسار التاريخي وقت الحفظ؛ أما مساره الحالي فهو `stage-5-ia-navigation/reaction-submission-discussion.md` بعد عملية إعادة التنظيم اللاحقة.
-- المسارات الحالية لكل من `DECISION-5B.23` through `DECISION-5B.29` are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. References to their former `canonical/` locations in dated historical records describe their location at that earlier time; current operational references have been corrected.
+- تسجل الإدخالات السابقة حفظ ملف نقاش الإرسال على الفرع `main` في `docs/product/discussions/reaction-submission-discussion.md` بتاريخ 2026-11-05. كان ذلك هو المسار التاريخي وقت الحفظ؛ أما مساره الحالي فهو `stage-5-ia-navigation/reaction-submission-discussion.md` بعد عملية إعادة التنظيم اللاحقة.
+- توجد المسارات الحالية للقرارات `DECISION-5B.23` حتى `DECISION-5B.29` ضمن `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. وتصف الإحالات إلى مواقعها السابقة ضمن `canonical/` في السجلات التاريخية المؤرخة مواضعها في ذلك الوقت؛ وقد صُححت الإحالات التشغيلية الحالية.
 - لم يتغير نص أي قرار أو صلاحيته أو نطاق المنتج نتيجة تصحيحات المسارات هذه. تظل المرحلة 5 مغلقة لأغراض التوثيق فقط؛ ويظل التنفيذ والتحقق التقني عملين منفصلين وغير مفوضين بموجب هذا التحديث.
 
 
 ## 2026-11-26 — مواءمة المسارات الحالية
 
-المسارات الحالية لكل من DECISION-5B.23 through DECISION-5B.29 are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. نقاش إرسال الرياكشن هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-إرسال-الرياكشن.md`, ونقاش مسار البحث هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-مسار-البحث-5-1.md`. أُرشف مقترح الحساب والتنقل غير المعتمد في `الأرشيف/مقترحات-غير-معتمدة/مقترح-الحساب-والتنقل-2026-10-18.md`. يوجد سجل إغلاق المرحلة 5 وقائمة التحقق والحصر والتدقيق في `حوكمة-المراحل/`. تحافظ الإدخالات المؤرخة أعلاه على مساراتها الأصلية بوصفها أدلة تاريخية؛ وتحل المواقع الحالية محل أي صياغة سابقة تشير إلى المسار الحالي.
+تقع المسارات الحالية للقرارات `DECISION-5B.23` حتى `DECISION-5B.29` ضمن `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. ملف نقاش إرسال الرياكشن هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-إرسال-الرياكشن.md`، وملف نقاش مسار البحث هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-مسار-البحث-5-1.md`. أُرشف مقترح الحساب والتنقل غير المعتمد في `الأرشيف/مقترحات-غير-معتمدة/مقترح-الحساب-والتنقل-2026-10-18.md`. يوجد سجل إغلاق المرحلة 5 وقائمة التحقق والحصر والتدقيق في `حوكمة-المراحل/`. تحافظ الإدخالات المؤرخة أعلاه على مساراتها الأصلية بوصفها أدلة تاريخية؛ وتحل المواقع الحالية محل أي صياغة سابقة تشير إلى المسار الحالي.
