@@ -1,150 +1,150 @@
-# YEMREACT-DECISIONS-LOG.md — Product Re-Foundation Decisions Log
+# YEMREACT-DECISIONS-LOG.md — سجل قرارات إعادة تأسيس المنتج
 
-> **سلسلة C-xx — Content Axis (محور المحتوى) — افتُتحت رسميًا 2026-10-09 per DECISION-C02.**
-> ترقيم مستقل لقرارات محور المحتوى. السلاسل القائمة: `DECISION-001…015` (Stages 1-3) · `DECISION-I01…I10` (Stage 4) · `DECISION-4R01` (Stage 4R) · **`DECISION-C01…C-xx` (Content Axis)**.
-> C-01 = تعريف المحتوى اليمني — أُلغي كموضوع نشط 2026-10-12؛ الإشارات السابقة محفوظة تاريخيًا · **C-02 = Search Nature — CLOSED 2026-10-09**.
+> **سلسلة C-xx — المحتوى Axis (محور المحتوى) — افتُتحت رسميًا 2026-10-09 per DECISION-C02.**
+> ترقيم مستقل لقرارات محور المحتوى. السلاسل القائمة: `DECISION-001…015` (Stages 1-3) · `DECISION-I01…I10` (المرحلة 4) · `DECISION-4R01` (المرحلة 4R) · **`DECISION-C01…C-xx` (المحتوى Axis)**.
+> C-01 = تعريف المحتوى اليمني — أُلغي كموضوع نشط 2026-10-12؛ الإشارات السابقة محفوظة تاريخيًا · **C-02 = طبيعة البحث — CLOSED 2026-10-09**.
 
 
-> سجل القرارات النهائية المعتمدة من حمدان — كل قرار يمر بـ Previous → New → Reason → Alternative → Impact → Stage
+> سجل القرارات النهائية المعتمدة من حمدان — كل قرار يمر بـ السابق → الجديد → السبب → البديل → الأثر → المرحلة
 > مصدر السلطة الوحيد: حمدان (Founder) — رأي نِبراس أو أي وكيل ليس قرارًا
 > الحالة: ACCEPTED فقط بعد كلمة "تم" صريحة
 
 ---
 
-## DECISION-001 — Product Definition — ACCEPTED
+## DECISION-001 — تعريف المنتج — ACCEPTED
 
-- **Status:** ACCEPTED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-12 — Stage 1 — Product Definition
-- **Topic:** ما هو YemReact؟
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-12 — المرحلة 1 — تعريف المنتج
+- **الموضوع:** ما هو YemReact؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** Product = تعريف متعارض في الكود نفسه:
-  - package.json / layout metadata: "Yemeni visual reaction search engine" (محرك بحث)
+- **السابق:** المنتج = تعريف متعارض في الكود نفسه:
+  - package.json / layout metadata: "Yemeni محرك بحث الرياكشنات المرئية" (محرك بحث)
   - hero eyebrow / header caption: "مكتبة رياكشنات يمنية" (مكتبة)
   - Vision Synthesis S02: "مكتبة رياكشنات يمنية مصنفة مسبقاً قابلة للبحث، جاهزة للاستخدام الفوري"
-  - Core Loop متعارض: utility vs discovery vs hybrid (CONFLICT-001, CONFLICT-036)
+  - الحلقة الأساسية متعارض: utility vs discovery vs hybrid (CONFLICT-001, CONFLICT-036)
 
-- **New:** 
+- **الجديد:** 
   ```
   YemReact = مكتبة رياكشنات يمنية مصنفة مسبقًا، قابلة للبحث وللاستخدام الفوري.
   - المحتوى: فيديو + صور — متكافئان
-  - العرض: Pinterest-like (Masonry Grid) — الشكل فقط
-  - الحفظ: Flat Saves — قائمة موحدة بدون Boards
+  - العرض: على نمط Pinterest (شبكة Masonry) — الشكل فقط
+  - الحفظ: قائمة المحفوظات الموحدة — قائمة موحدة بدون Boards
   - الشبكة الاجتماعية: مرفوضة
   - البحث: متكافئ الأهمية مع التصفح
   - الاكتشاف: محدود (رياكشنات قريبة + مجموعات الأدمن إن وُجدت)
   - الاسم: "يمن رياكت / YemReact" يبقى كما هو
-  English: A curated, searchable Yemeni reaction library — ready to use.
-  Content: Video + Image — equal. Presentation: Pinterest-like Masonry Grid (visual only).
-  Saves: Flat Saves — no user Boards. Social: Rejected. Search: Equal to browsing. Discovery: Limited.
+  بالإنجليزية: A curated, searchable Yemeni مكتبة الرياكشنات — جاهز للاستخدام.
+  المحتوى: فيديو وصورة — equal. طريقة العرض: شبكة Masonry على نمط Pinterest (بصري فقط).
+  المحفوظات: قائمة المحفوظات الموحدة — no user Boards. الشبكة الاجتماعية: Rejected. البحث: متساوٍ to browsing. الاكتشاف: محدود.
   ```
 
-- **Reason:**
-  1) يحل CONFLICT-001 (search engine vs library) و CONFLICT-036 (utility vs discovery) بقرار واحد
+- **السبب:**
+  1) يحل CONFLICT-001 (محرك البحث vs library) و CONFLICT-036 (utility vs discovery) بقرار واحد
   2) يطابق ملاحظات Axis A الأخيرة: "المكتبة المرئية أساس، البحث جانبي مساعد، مزيج العثور والتصفح والاكتشاف"
   3) يطابق سلوك المستخدم اليمني: يعرف ما يريد فيبحث بدون توجيه، أو يتصفح ليكتشف
   4) يعمل مع 30-50 فيديو/صورة (مكتبة صغيرة قابلة للتصفح) ويتحسن مع 150-300
-  5) يحافظ على P-03 No social feed REJECTED و B-02 Reaction = المثل الشعبي الرقمي و B-03 "خذها. حطها. يمنية."
+  5) يحافظ على P-03 لا موجز اجتماعي REJECTED و B-02 Reaction = المثل الشعبي الرقمي و B-03 "خذها. حطها. يمنية."
 
-- **Alternative rejected:**
-  - A) Search Engine First فقط — يفشل مع 30-50 (نتائج فارغة كثيرة)، يتجاهل سلوك التصفح
-  - B) Library First فقط — يضعف وعد السرعة "ألاقي المناسب بأسرع طريقة"
+- **البديل المرفوض:**
+  - A) محرك البحث أولًا فقط — يفشل مع 30-50 (نتائج فارغة كثيرة)، يتجاهل سلوك التصفح
+  - B) المكتبة أولًا فقط — يضعف وعد السرعة "ألاقي المناسب بأسرع طريقة"
   - D) Pinterest كامل (شبكة اجتماعية) — مخالف P-03 صريح
 
-- **Impact:**
-  - Product: يعيد تعريف PD-01 + PD-02 Core Loop + PD-03 Value + PD-20 Metrics
-  - IA: يؤكد IA-01 Home=Library، يفتح UX-01 Search route و UX-02 BottomNav و PD-09/10 Categories/Collections
-  - Content: يفتح PD-04 Rubric + PD-07 Duration + PD-08 Aspect + PD-09/10 + DECISION-002 Video+Image
-  - Technical: يؤثر على TD-01 Media infra + TD-02 Storage + Search pg_trgm + Watermark
-  - Brand: لا يغير Brand v1.0 LOCKED كأساس، لكن يوسع تطبيق الهوية على نوعين محتوى
+- **الأثر:**
+  - المنتج: يعيد تعريف PD-01 + PD-02 الحلقة الأساسية + PD-03 Value + PD-20 Metrics
+  - IA: يؤكد IA-01 Home=المكتبة، يفتح UX-01 مسار البحث و UX-02 BottomNav و PD-09/10 Categories/المجموعات
+  - المحتوى: يفتح PD-04 Rubric + PD-07 المدة + PD-08 الأبعاد + PD-09/10 + DECISION-002 Video+Image
+  - التقني: يؤثر على TD-01 Media infra + TD-02 Storage + البحث pg_trgm + العلامة المائية
+  - العلامة: لا يغير العلامة v1.0 LOCKED كأساس، لكن يوسع تطبيق الهوية على نوعين محتوى
 
-- **Stage:** Stage 1 — Product Definition — يفتح كل المراحل 2-8
-- **Evidence:** CONFLICT-001, CONFLICT-036, U-01, U-02, S02 Vision, S10 Brand, S08 Discussion, Axis A notes
-- **Status in Canonical:** سيدخل كـ P-01 UPDATED + B-08 Name stays
+- **المرحلة:** المرحلة 1 — تعريف المنتج — يفتح كل المراحل 2-8
+- **الأدلة:** CONFLICT-001, CONFLICT-036, U-01, U-02, S02 Vision, S10 العلامة, S08 Discussion, Axis A notes
+- **الحالة in Canonical:** سيدخل كـ P-01 UPDATED + B-08 Name stays
 
 ---
 
-## DECISION-002 — Video + Image — ACCEPTED
+## DECISION-002 — فيديو وصورة — ACCEPTED
 
-- **Status:** ACCEPTED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 1
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 1
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** [النص السابق منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`].
+- **السابق:** [النص السابق منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`].
 
-- **New:** فيديو + صور — نوعا محتوى متكافئان — كلاهما منتج أساسي
+- **الجديد:** فيديو + صور — نوعا محتوى متكافئان — كلاهما منتج أساسي
 
-**Reason:**
+**السبب:**
 1) "رياكشن" في الوعي اليمني يشمل الصور والفيديو معًا (ميمات ثابتة، بوسترات رياكشن، لقطات شاشة)
-2) جمهور Pinterest-like يتوقع رؤية صور — الشكل البصري Masonry يتطلب تنوع أطوال
+2) جمهور على نمط Pinterest يتوقع رؤية صور — الشكل البصري Masonry يتطلب تنوع أطوال
 3) UX: المستخدم يفهم المحتوى بسرعة من الصور (أخف، أسرع تحميل في شبكة يمنية بطيئة)
-4) لا يخالف P-03 No social feed — الصور كمحتوى لا تعني شبكة اجتماعية
+4) لا يخالف P-03 لا موجز اجتماعي — الصور كمحتوى لا تعني شبكة اجتماعية
 5) يفتح قيمة جديدة: تغطية مواقف أكثر بدون الحاجة لتصوير فيديو
 
-**Alternative rejected:**
-1) الفيديو فقط — مقيد، يخالف طبيعة Pinterest-like ويقلل التغطية الموقفية
+**البديل المرفوض:**
+1) الفيديو فقط — مقيد، يخالف طبيعة على نمط Pinterest ويقلل التغطية الموقفية
 2) الصور فقط — يضيع قيمة الفيديو (الحركة والصوت هي جوهر الرياكشن اليمني)
 3) الصور كـ thumbnails فقط — مؤجل للدراسة، لكنه يقلل من قيمة الصور كرياكشن مستقل
 4) Pinterest كامل (شبكة اجتماعية مع Boards و Follow) — مرفوض، يخالف P-03 صريح
 
-**Impact:**
-- Product Definition: يوسع تعريف المنتج من video library إلى visual library
-- Content Model: يفتح OPEN-Q-01/05/06 — هل الصور تدخل نفس الفئات التسع؟ هل البحث موحد؟ هل الشبكة واحدة؟
-- Reaction Card: يحتاج تصميم مختلف للصورة (بدون play button، مع Qussasa فقط؟) → Stage 4
-- Reaction Detail: فيديو مع مشغل vs صورة ثابتة مع تكبير → Stage 6
-- Media Pipeline: فيديو يحتاج ffprobe/ffmpeg/watermark 14% vs صورة تحتاج resize/compress/watermark مختلف → Stage 7 TD-04
-- Search: pg_trgm + similarity يعمل على نص فقط، لكن الصور تحتاج نفس البحث الموقفي → Stage 3
-- Categories: هل الصور تدخل نفس 9 فئات أم فئات فرعية؟ → Stage 3
-- Watermark: واترمارك الفيديو معتمد 11% vs 14%، لكن واترمارك الصور غير محدد → OPEN-Q-03 مؤجل
-- Admin: مراجعة صور أسرع من فيديو، لكن نفس Rubric 6 معايير → Stage 6
+**الأثر:**
+- تعريف المنتج: يوسع تعريف المنتج من video library إلى visual library
+- نموذج المحتوى: يفتح OPEN-Q-01/05/06 — هل الصور تدخل نفس الفئات التسع؟ هل البحث موحد؟ هل الشبكة واحدة؟
+- بطاقة الرياكشن: يحتاج تصميم مختلف للصورة (بدون play button، مع Qussasa فقط؟) → المرحلة 4
+- تفاصيل الرياكشن: فيديو مع مشغل vs صورة ثابتة مع تكبير → المرحلة 6
+- مسار معالجة الوسائط: فيديو يحتاج ffprobe/ffmpeg/watermark 14% vs صورة تحتاج resize/compress/watermark مختلف → المرحلة 7 TD-04
+- البحث: pg_trgm + similarity يعمل على نص فقط، لكن الصور تحتاج نفس البحث الموقفي → المرحلة 3
+- Categories: هل الصور تدخل نفس 9 فئات أم فئات فرعية؟ → المرحلة 3
+- العلامة المائية: واترمارك الفيديو معتمد 11% vs 14%، لكن واترمارك الصور غير محدد → OPEN-Q-03 مؤجل
+- المشرف: مراجعة صور أسرع من فيديو، لكن نفس Rubric 6 معايير → المرحلة 6
 
-**Stage:** Stage 1 — Product Definition — يؤثر على Stage 3 Content & Stage 4 Experience & Stage 5 IA & Stage 7 Technical
+**المرحلة:** المرحلة 1 — تعريف المنتج — يؤثر على المرحلة 3 المحتوى & المرحلة 4 Experience & المرحلة 5 IA & المرحلة 7 التقني
 
-**Supersedes:** P-02 القديم (Video only) — يصبح P-02 UPDATED: Video + Image equal
+**Supersedes:** P-02 القديم (فيديو فقط) — يصبح P-02 UPDATED: فيديو وصورة equal
 
 ---
 
-## DECISION-003 — Flat Saves — ACCEPTED
+## DECISION-003 — قائمة المحفوظات الموحدة — ACCEPTED
 
-- **Status:** ACCEPTED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 1
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 1
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** لا يوجد نظام حفظ ثابت كقرار منتج — 6D بنى Flat Saves في الكود (SavesProvider + localStorage yr:saved + union مع /api/me/saves) لكن لم يُحسم كقرار منتج — كان PROPOSED في S03/S08 مع توتر Saved vs Submit vs Collections في BottomNav
+- **السابق:** لا يوجد نظام حفظ ثابت كقرار منتج — 6D بنى قائمة المحفوظات الموحدة في الكود (SavesProvider + localStorage yr:saved + union مع /api/me/saves) لكن لم يُحسم كقرار منتج — كان PROPOSED في S03/S08 مع توتر Saved vs Submit vs المجموعات في BottomNav
 
-- **New:** Flat Saves — قائمة موحدة لكل مستخدم، بدون Boards — كل رياكشن محفوظ يذهب لقائمة واحدة مرتبة زمنيًا
+- **الجديد:** قائمة المحفوظات الموحدة — قائمة موحدة لكل مستخدم، بدون Boards — كل رياكشن محفوظ يذهب لقائمة واحدة مرتبة زمنيًا
 
-**Reason:**
+**السبب:**
 1) 30-50 رياكشن لا يحتاج تنظيمًا — Boards over-engineering في المرحلة الحالية
 2) UVP = "خذها. حطها." ليس تنظيم — القيمة هي الأخذ السريع والاستخدام، لا التصنيف الشخصي
-3) لا التباس مع Collections (admin-scoped) — Collections هي مجموعات الأدمن (طلاب، قروب، بلا سياق) وليست Boards شخصية
+3) لا التباس مع المجموعات (admin-scoped) — المجموعات هي مجموعات الأدمن (طلاب، قروب، بلا سياق) وليست Boards شخصية
 4) لا Schema change — SavedReaction موجود (2 rows YR-0011) + localStorage union يعمل — لا حاجة لـ Board table جديدة
-5) لا خطر Social Creep — Boards قد تتحول لـ Profile public + Follow + Likes → يخالف P-03
-6) Pinterest-like = الشكل البصري فقط (Masonry Grid) وليس الشبكة الاجتماعية
+5) لا خطر الشبكة الاجتماعية Creep — Boards قد تتحول لـ Profile public + Follow + Likes → يخالف P-03
+6) على نمط Pinterest = الشكل البصري فقط (شبكة Masonry) وليس الشبكة الاجتماعية
 
-**Alternative rejected:**
-- A+Boards — over-engineering في المرحلة الحالية — يحتاج Board table + BoardItem + UI إنشاء/تعديل/حذف + مشاركة Boards → يعقد MVP بدون قيمة مثبتة — مؤجل لما بعد إثبات Product-Market Fit مع Flat Saves
+**البديل المرفوض:**
+- A+Boards — over-engineering في المرحلة الحالية — يحتاج Board table + BoardItem + UI إنشاء/تعديل/حذف + مشاركة Boards → يعقد MVP بدون قيمة مثبتة — مؤجل لما بعد إثبات ملاءمة المنتج للسوق مع قائمة المحفوظات الموحدة
 
-**Impact:**
-- Product: يؤكد P-06 Save is core CTA — "خذها. حطها." — بدون تعقيد
-- IA: يوضح أن Collections ≠ Saves — Collections = مجموعات أدمن في /مجموعات كألبومات، Saves = قائمة شخصية في /saved أو Account sheet
-- Technical: لا تغيير على 6D، لا Schema change، فقط توثيق — SavesProvider الحالي يبقى
+**الأثر:**
+- المنتج: يؤكد P-06 Save is core CTA — "خذها. حطها." — بدون تعقيد
+- IA: يوضح أن المجموعات ≠ المحفوظات — المجموعات = مجموعات أدمن في /مجموعات كألبومات، المحفوظات = قائمة شخصية في /saved أو الحساب sheet
+- التقني: لا تغيير على 6D، لا Schema change، فقط توثيق — SavesProvider الحالي يبقى
 - UX: AccountMenu يظهر عدد المحفوظات بجانب الكلمة — بسيط
-- Growth: Flat Saves أسرع للاستخدام المتكرر — mental availability بدون تنظيم
+- Growth: قائمة المحفوظات الموحدة أسرع للاستخدام المتكرر — الحضور الذهني بدون تنظيم
 
-**Stage:** Stage 1 — Product Definition — يؤكد قرار سابق في الكود كقرار منتج نهائي
+**المرحلة:** المرحلة 1 — تعريف المنتج — يؤكد قرار سابق في الكود كقرار منتج نهائي
 
 ---
 
 ## REJECTED — مرفوضات مؤكدة في هذا الموضوع
 
-- Pinterest كامل (D) — شبكة اجتماعية مع Boards شخصية + Follow + Feed خوارزمي — مخالف P-03 (No social feed) — REJECTED
+- Pinterest كامل (D) — شبكة اجتماعية مع Boards شخصية + Follow + Feed خوارزمي — مخالف P-03 (لا موجز اجتماعي) — REJECTED
 - Boards الشخصية للمستخدم — over-engineering — REJECTED في المرحلة الحالية (قد يُعاد النظر بعد PMF)
 - Trending / Likes / Comments / Followers / Infinite Feed / Leaderboard / Notifications "فلان أعجب" — كما في P-03 — REJECTED
 - Video Intro/Outro Bumper — REJECTED كما في P-04
@@ -152,212 +152,212 @@
 ## CONFIRMED — مؤكدات في هذا الموضوع
 
 - B-XX (جديد): اسم المنتج "يمن رياكت / YemReact" يبقى كما هو رغم توسعة المحتوى من فيديو فقط إلى فيديو+صورة — CONFIRMED
-- IA-01: Home = Library — يبقى مؤكدًا ضمن التعريف الجديد — CONFIRMED
+- IA-01: Home = المكتبة — يبقى مؤكدًا ضمن التعريف الجديد — CONFIRMED
 - P-06: Save is core CTA — يبقى مؤكدًا — CONFIRMED
-- B-01 to B-07: Brand v1.0 LOCKED + Qussasa + Reaction=مثل شعبي رقمي + "خذها. حطها. يمنية." — تبقى CONFIRMED (لا شيء مقدس مطلقًا لكن لم يُقترح تغييرها في هذا الموضوع)
+- B-01 to B-07: العلامة v1.0 LOCKED + Qussasa + Reaction=مثل شعبي رقمي + "خذها. حطها. يمنية." — تبقى CONFIRMED (لا شيء مقدس مطلقًا لكن لم يُقترح تغييرها في هذا الموضوع)
 
 ---
 
 ---
 
-## DECISION-004 — Core Loop — ACCEPTED
+## DECISION-004 — الحلقة الأساسية — ACCEPTED
 
-- **Status:** ACCEPTED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 1 — PD-02
-- **Topic:** ما هي الحلقة الأساسية؟
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 1 — PD-02
+- **الموضوع:** ما هي الحلقة الأساسية؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** Core Loop متعارض:
-  - S10 PROPOSED Utility-first (أداة عند الحاجة، mental availability)
-  - S08 tension: Utility-first "ادعاء كبير يستاهل اعتراضًا صريحًا" vs Discovery-first vs Hybrid Utility "Find right reaction, discover next, share naturally" DISCUSSION
-  - S02 Search→Preview→Take
+- **السابق:** الحلقة الأساسية متعارض:
+  - S10 PROPOSED المنفعة أولًا (أداة عند الحاجة، الحضور الذهني)
+  - S08 tension: المنفعة أولًا "ادعاء كبير يستاهل اعتراضًا صريحًا" vs الاكتشاف أولًا vs Hybrid Utility "Find right reaction, discover next, share naturally" DISCUSSION
+  - S02 البحث→Preview→Take
   - S11/S12 Hybrid library/search/share
 
-- **New:** Hybrid — 5 خطوات داخل الجلسة + Outcome خارج الحلقة:
+- **الجديد:** Hybrid — 5 خطوات داخل الجلسة + النتيجة خارج الحلقة:
   ```
-  Core Loop (in-session):
-  1) Open — يفتح المستخدم YemReact
+  الحلقة الأساسية (داخل الجلسة):
+  1) مفتوح — يفتح المستخدم YemReact
   2) Enter — نقطة دخول مزدوجة متكافئة:
-     - Browse: تصفح المكتبة المرئية (Masonry) — للزيارة الأولى
-     - Search: بحث موقفي — عند وجود حاجة
+     - التصفح: تصفح المكتبة المرئية (Masonry) — للزيارة الأولى
+     - البحث: بحث موقفي — عند وجود حاجة
      الاثنان متكافئان — لا أحدهما مهيمن
   3) Understand & Choose — صفحة التفاصيل /r/[code]:
      - فيديو/صورة + وصف أساسي
      - وصف ثنائي مطوي (يظهر فقط إن وُجد)
-  4) Save / Share / Use — Flat Saves + تنزيل + نسخ رابط + مشاركة
-  5) Discover similar — محدود:
+  4) Save / Share / Use — قائمة المحفوظات الموحدة + تنزيل + نسخ رابط + مشاركة
+  5) اكتشاف رياكشنات مشابهة — محدود:
      - رياكشنات قريبة: 10 initial، + Load More 10، الحد الأقصى 50 حسب الصلة
      - مجموعات الأدمن إن وُجدت كبطاقة واحدة
      - بدون feed لا نهائي
 
-  OUTCOME (post-session):
-  → Return when need (mental availability)
+  النتيجة (بعد الجلسة):
+  → العودة عند الحاجة (الحضور الذهني)
 
-  English:
-  1) Open
-  2) Enter — Browse OR Search — equal
+  بالإنجليزية:
+  1) مفتوح
+  2) Enter — التصفح أو البحث — equal
   3) Understand & Choose — /r/[code]
-  4) Save / Share / Use — Flat Saves + download + copy + share
-  5) Discover similar — limited (10 initial, Load More, max 50 by relevance)
-  Outcome: Return when need
+  4) Save / Share / Use — قائمة المحفوظات الموحدة + download + copy + share
+  5) اكتشاف رياكشنات مشابهة — limited (10 initial, Load More, max 50 by relevance)
+  النتيجة: العودة عند الحاجة
 
-  DEFERRED DETAILS (ليست جزءًا من Core Loop، تُحسم لاحقًا):
-  - "حفظ بـ Google فقط" — تفصيل Auth/Save → Stage 6
-  - "بدون تصنيف ظاهر" — تفصيل وصف/تصنيف → Stage 3/6
+  DEFERRED DETAILS (ليست جزءًا من الحلقة الأساسية، تُحسم لاحقًا):
+  - "حفظ بـ Google فقط" — تفصيل Auth/Save → المرحلة 6
+  - "بدون تصنيف ظاهر" — تفصيل وصف/تصنيف → المرحلة 3/6
   ```
 
-**Reason — القرار النهائي vs رأي المراجعة:**
+**السبب — القرار النهائي vs رأي المراجعة:**
 
 - **قرار نهائي مدعوم:** 
-  1) DECISION-001 ACCEPTED — Product Definition هو Hybrid (Library + Search equal + Discovery limited + Flat Saves + Pinterest visual only) — Core Loop يجب أن يتماشى معه
-  2) يحل CONFLICT-036 (Core Loop) — توتر S08 بين utility vs discovery vs hybrid
-  3) يحل CONFLICT-001 جزئيًا — Product Definition Hybrid يحتاج Core Loop Hybrid
+  1) DECISION-001 ACCEPTED — تعريف المنتج هو Hybrid (المكتبة + البحث مكافئ + اكتشاف محدود + قائمة المحفوظات الموحدة + Pinterest بصري فقط) — الحلقة الأساسية يجب أن يتماشى معه
+  2) يحل CONFLICT-036 (الحلقة الأساسية) — توتر S08 بين utility vs discovery vs hybrid
+  3) يحل CONFLICT-001 جزئيًا — تعريف المنتج Hybrid يحتاج الحلقة الأساسية Hybrid
 
 - **رأي/تحليل المراجعة (ليس قرارًا):**
   - "مزيج العثور والتصفح والاكتشاف" — من Axis A الأخير — تحليل يدعم Hybrid لكنه ليس دليلًا نهائيًا
   - يعمل مع 30-50 و150-300 — تقدير حجم مكتبة — يحتاج قرار PD-06 لاحقًا
-  - ملاحظة: لا infinite feed — مستند إلى P-03 REJECTED Infinite Feed + DECISION-001 Discovery limited — لكن P-03 يرفض Infinite Feed كميزة، لا يرفض Discovery-first كمفهوم كامل — التمييز مهم
+  - ملاحظة: لا infinite feed — مستند إلى P-03 REJECTED Infinite Feed + DECISION-001 اكتشاف محدود — لكن P-03 يرفض Infinite Feed كميزة، لا يرفض الاكتشاف أولًا كمفهوم كامل — التمييز مهم
 
-**Alternative rejected — مصحح:**
+**البديل المرفوض — مصحح:**
 
-- A) Utility-first الخالص — PROPOSED سابقًا في S10 — تم رفضه كحل وحيد لأن Product Definition اعتُمد Hybrid في DECISION-001 — Utility-first وحده لا يحقق نقطتي دخول متكافئتين (Browse + Search) اللتين اعتمدتا في DECISION-004 — ليس لأنه "لا يبرر Flat Saves" — Flat Saves قرار مستقل DECISION-003
-- B) Discovery-first الخالص — كان مطروحًا في S08 — تم رفضه كحل وحيد لأنه يركز على التصفح فقط بدون مساواة البحث — DECISION-001 اعتمد Search equal to browsing — Discovery-first وحده لا يحقق المساواة — أما مسألة مخالفة P-03، فـ P-03 يرفض Trending/Likes/Comments/Followers/Infinite Feed كميزات محددة، وليس فكرة التصفح نفسها — لذا لا نسجل "يخالف P-03" كادعاء عام بدون تفصيل
+- A) المنفعة أولًا الخالص — PROPOSED سابقًا في S10 — تم رفضه كحل وحيد لأن تعريف المنتج اعتُمد Hybrid في DECISION-001 — المنفعة أولًا وحده لا يحقق نقطتي دخول متكافئتين (التصفح + البحث) اللتين اعتمدتا في DECISION-004 — ليس لأنه "لا يبرر قائمة المحفوظات الموحدة" — قائمة المحفوظات الموحدة قرار مستقل DECISION-003
+- B) الاكتشاف أولًا الخالص — كان مطروحًا في S08 — تم رفضه كحل وحيد لأنه يركز على التصفح فقط بدون مساواة البحث — DECISION-001 اعتمد البحث مكافئ للتصفح — الاكتشاف أولًا وحده لا يحقق المساواة — أما مسألة مخالفة P-03، فـ P-03 يرفض Trending/Likes/Comments/Followers/Infinite Feed كميزات محددة، وليس فكرة التصفح نفسها — لذا لا نسجل "يخالف P-03" كادعاء عام بدون تفصيل
 
-**Impact:**
-- Product: يحسم PD-02 + يفتح PD-03 Value vs Screen Record + PD-20 Metrics مزيج Search Success Rate + Save Rate
-- IA: Home = مكتبة مرئية + بحث في الهيدر متكافئ — Search route Stage 5 — BottomNav Stage 5
-- Content: Rubric 6 معايير + تنوع + كلمات مفتاحية مرنة تتطور لخوارزمية (S1 Axis B) — Pipeline Option C 30-50 أولًا
-- Technical: Search pg_trgm يبقى + اقتراحات بنترست عند الكتابة فقط — Media Pipeline فيديو+صورة — Event tracking يحتاج إصلاح BUG-1 لقياس Metrics — Flat Saves union يبقى
-- Growth: Facebook launch 30-50 + بحث جانبي + حفظ بجوجل فقط + تفاصيل برابط — لا Viral Loop حقيقي — Watermark كقناة توزيع
+**الأثر:**
+- المنتج: يحسم PD-02 + يفتح PD-03 Value vs تسجيل الشاشة + PD-20 Metrics مزيج معدل نجاح البحث + معدل الحفظ
+- IA: Home = مكتبة مرئية + بحث في الهيدر متكافئ — مسار البحث المرحلة 5 — BottomNav المرحلة 5
+- المحتوى: Rubric 6 معايير + تنوع + كلمات مفتاحية مرنة تتطور لخوارزمية (S1 Axis B) — مسار المعالجة Option C 30-50 أولًا
+- التقني: البحث pg_trgm يبقى + اقتراحات بنترست عند الكتابة فقط — مسار معالجة الوسائط فيديو+صورة — Event tracking يحتاج إصلاح BUG-1 لقياس Metrics — قائمة المحفوظات الموحدة union يبقى
+- Growth: Facebook launch 30-50 + بحث جانبي + حفظ بجوجل فقط + تفاصيل برابط — لا Viral Loop حقيقي — العلامة المائية كقناة توزيع
 
-**Stage:** Stage 1 — PD-02 — يفتح Stage 2 Audience & Value و Stage 3 Content
-**Evidence:** DECISION-001, DECISION-002, DECISION-003, P-06 Save core CTA, IA-01 Home=Library, P-03 No social feed, CONFLICT-036, U-02, Axis A notes
-
----
-
-## DECISION-005 — Return as Outcome — ACCEPTED
-
-- **Status:** ACCEPTED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 1 — PD-02
-
-**Previous → New:**
-
-- **Previous:** Return when need كان يُعتبر خطوة داخل Core Loop في بعض المصادر (S10 utility: Open → Search → Take → Return) — غير واضح هل هو خطوة أم نتيجة
-
-- **New:** Return when need خارج Core Loop — هو Outcome (post-session) — نتيجة الحلقة، ليست خطوة داخلها
-  - Core Loop = داخل الجلسة فقط (5 خطوات قابلة للقياس)
-  - Return = نتيجة — تقاس على مستوى أسابيع/أشهر — Metric منفصل: Retention (mental availability)
-
-**Reason:**
-1) Core Loop يجب أن يكون قابلًا للقياس داخل الجلسة (Open → Enter → Understand → Save/Share/Use → Discover) — Return لا يمكن قياسه داخل نفس الجلسة
-2) يتوافق مع مفهوم mental availability vs daily habit — المستخدم لا يعود يوميًا، يعود عند الحاجة — هذا Retention وليس Engagement Loop
-3) يفصل Metrics: In-session Metrics (Search Success Rate, Save Rate, Share Rate) vs Post-session Metrics (Return Rate, Mental Availability)
-
-**Alternative rejected:**
-- Return كخطوة داخل Core Loop — يخلط بين ما يحدث داخل الجلسة وما يحدث بعدها — يصعب قياسه
-
-**Impact:**
-- Metrics: PD-20 يصبح مزيج In-session (Search Success + Save + Share) + Post-session (Return when need)
-- Product: يوضح أن YemReact ليس تطبيق عادة يومية — هو أداة تذكر وقت الحاجة
-- Growth: لا نحتاج Daily Active Users — نحتاج Mental Availability — "هل تذكرت YemReact عندما احتجت رياكشن؟"
-
-**Stage:** Stage 1 — PD-02
+**المرحلة:** المرحلة 1 — PD-02 — يفتح المرحلة 2 Audience & Value و المرحلة 3 المحتوى
+**الأدلة:** DECISION-001, DECISION-002, DECISION-003, P-06 Save core CTA, IA-01 Home=المكتبة, P-03 لا موجز اجتماعي, CONFLICT-036, U-02, Axis A notes
 
 ---
 
-## DECISION-006 — Discover similar محدود — ACCEPTED
+## DECISION-005 — العودة بوصفها نتيجة — ACCEPTED
 
-- **Status:** ACCEPTED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 1 — PD-02
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 1 — PD-02
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** "رياكشنات قريبة" غير محددة العدد في S03/S04/S10 — "مجموعات مرتبطة إن وجدت فقط ثم فيديوهات قريبة" في Axis C — لا يوجد حد
+- **السابق:** العودة عند الحاجة كان يُعتبر خطوة داخل الحلقة الأساسية في بعض المصادر (S10 utility: مفتوح → البحث → Take → Return) — غير واضح هل هو خطوة أم نتيجة
 
-- **New:** Discover similar محدود:
-  - Initial load: 10 رياكشن قريب حسب الصلة
+- **الجديد:** العودة عند الحاجة خارج الحلقة الأساسية — هو النتيجة (بعد الجلسة) — نتيجة الحلقة، ليست خطوة داخلها
+  - الحلقة الأساسية = داخل الجلسة فقط (5 خطوات قابلة للقياس)
+  - Return = نتيجة — تقاس على مستوى أسابيع/أشهر — Metric منفصل: Retention (الحضور الذهني)
+
+**السبب:**
+1) الحلقة الأساسية يجب أن يكون قابلًا للقياس داخل الجلسة (مفتوح → Enter → Understand → Save/Share/Use → Discover) — Return لا يمكن قياسه داخل نفس الجلسة
+2) يتوافق مع مفهوم الحضور الذهني vs عادة يومية — المستخدم لا يعود يوميًا، يعود عند الحاجة — هذا Retention وليس حلقة التفاعل
+3) يفصل Metrics: مقاييس داخل الجلسة (معدل نجاح البحث, معدل الحفظ, معدل المشاركة) vs مقاييس ما بعد الجلسة (معدل العودة, Mental Availability)
+
+**البديل المرفوض:**
+- Return كخطوة داخل الحلقة الأساسية — يخلط بين ما يحدث داخل الجلسة وما يحدث بعدها — يصعب قياسه
+
+**الأثر:**
+- Metrics: PD-20 يصبح مزيج In-session (البحث نجاح + Save + Share) + Post-session (العودة عند الحاجة)
+- المنتج: يوضح أن YemReact ليس تطبيق عادة يومية — هو أداة تذكر وقت الحاجة
+- Growth: لا نحتاج المستخدمون النشطون يوميًا — نحتاج Mental Availability — "هل تذكرت YemReact عندما احتجت رياكشن؟"
+
+**المرحلة:** المرحلة 1 — PD-02
+
+---
+
+## DECISION-006 — اكتشاف رياكشنات مشابهة محدود — ACCEPTED
+
+- **الحالة:** ACCEPTED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 1 — PD-02
+
+**السابق → الجديد:**
+
+- **السابق:** "رياكشنات قريبة" غير محددة العدد في S03/S04/S10 — "مجموعات مرتبطة إن وجدت فقط ثم فيديوهات قريبة" في Axis C — لا يوجد حد
+
+- **الجديد:** اكتشاف رياكشنات مشابهة محدود:
+  - أولي load: 10 رياكشن قريب حسب الصلة
   - Load More: 10 إضافية عند الضغط
   - Max: 50 — الحد الأقصى حسب الصلة
   - الترتيب: حسب الصلة (similarity + keywords + category + collections)
   - مجموعات الأدمن إن وُجدت تظهر كبطاقة واحدة (ليست re-feed) — عنوان+عدد
   - بدون feed لا نهائي — لا infinite scroll
 
-**Reason:**
+**السبب:**
 1) أداء على 3G — 10 أخف من 50 — يمني مع شبكة بطيئة
 2) UX — لا يشتت المستخدم — 10 كافية للاختيار، 50 لمن يريد التعمق
-3) يتوافق مع "الاكتشاف المحدود" في DECISION-001 — Discovery limited
+3) يتوافق مع "الاكتشاف المحدود" في DECISION-001 — اكتشاف محدود
 4) يسمح للمستخدم بالتعمق حسب رغبته (Load More) بدون إجباره على feed لا نهائي
 5) يحافظ على P-03 No infinite feed REJECTED
 
-**Alternative rejected:**
-- Discover similar غير محدود (Infinite Feed) — يخالف P-03 + DECISION-001 Discovery limited — يشتت المستخدم — أداء سيء على 3G
-- مسار مختلف للصور vs الفيديو داخل Discover — REJECTED — DECISION: مسار موحد للصور والفيديو في Core Loop (CONFIRMED)
+**البديل المرفوض:**
+- اكتشاف رياكشنات مشابهة غير محدود (Infinite Feed) — يخالف P-03 + DECISION-001 اكتشاف محدود — يشتت المستخدم — أداء سيء على 3G
+- مسار مختلف للصور vs الفيديو داخل Discover — REJECTED — DECISION: مسار موحد للصور والفيديو في الحلقة الأساسية (CONFIRMED)
 
-**Impact:**
+**الأثر:**
 - IA: صفحة التفاصيل /r/[code] — فيديو/صورة + وصف + ثلاث نقاط + مجموعات إن وجدت + قريبة 10 + Load More حتى 50
-- Technical: Related query يحتاج limit 10 + offset + max 50 — similarity scoring — لا infinite scroll
-- Content: يحتاج كلمات مفتاحية + فئات + مجموعات لحساب الصلة — يفتح OPEN-Q-01/05/06
+- التقني: استعلام الرياكشنات ذات الصلة يحتاج limit 10 + offset + max 50 — similarity scoring — لا infinite scroll
+- المحتوى: يحتاج كلمات مفتاحية + فئات + مجموعات لحساب الصلة — يفتح OPEN-Q-01/05/06
 - Performance: 10 initial أفضل لـ 3G — Load More اختياري
 
-**Stage:** Stage 1 — PD-02 — يؤثر على Stage 5 IA و Stage 6 Core Flows
+**المرحلة:** المرحلة 1 — PD-02 — يؤثر على المرحلة 5 IA و المرحلة 6 Core Flows
 
 ---
 
-## REJECTED — مرفوضات Topic 2 — مصحح
+## REJECTED — مرفوضات الموضوع 2 — مصحح
 
-- Utility-first الخالص كحل وحيد — رُفض لأن DECISION-001 اعتمد Hybrid (Library + Search متكافئان) — Utility-first وحده لا يحقق نقطتي دخول متكافئتين — ليس لأنه "لا يبرر Flat Saves" — Flat Saves قرار مستقل DECISION-003
-- Discovery-first الخالص كحل وحيد — رُفض لأنه يركز على التصفح فقط بدون مساواة البحث — DECISION-001 اعتمد Search equal — أما P-03 فيرفض ميزات محددة (Trending/Likes/Comments/Followers/Infinite Feed) وليس فكرة التصفح نفسها — لذا لا نسجل مخالفة عامة لـ P-03
-- Return كخطوة داخل Core Loop — أصبح Outcome خارج الحلقة — DECISION-005
-- Discover similar غير محدود (Infinite Feed) — رُفض لأن DECISION-001 اعتمد Discovery limited + DECISION-006 حدد 10 initial + Load More max 50 — يتوافق مع P-03 REJECTED Infinite Feed كميزة محددة
-- مسار مختلف للصور vs الفيديو داخل Core Loop — REJECTED — مسار موحد CONFIRMED — جزء من DECISION-004
+- المنفعة أولًا الخالص كحل وحيد — رُفض لأن DECISION-001 اعتمد Hybrid (المكتبة + البحث متكافئان) — المنفعة أولًا وحده لا يحقق نقطتي دخول متكافئتين — ليس لأنه "لا يبرر قائمة المحفوظات الموحدة" — قائمة المحفوظات الموحدة قرار مستقل DECISION-003
+- الاكتشاف أولًا الخالص كحل وحيد — رُفض لأنه يركز على التصفح فقط بدون مساواة البحث — DECISION-001 اعتمد البحث مكافئ — أما P-03 فيرفض ميزات محددة (Trending/Likes/Comments/Followers/Infinite Feed) وليس فكرة التصفح نفسها — لذا لا نسجل مخالفة عامة لـ P-03
+- Return كخطوة داخل الحلقة الأساسية — أصبح النتيجة خارج الحلقة — DECISION-005
+- اكتشاف رياكشنات مشابهة غير محدود (Infinite Feed) — رُفض لأن DECISION-001 اعتمد اكتشاف محدود + DECISION-006 حدد 10 initial + Load More max 50 — يتوافق مع P-03 REJECTED Infinite Feed كميزة محددة
+- مسار مختلف للصور vs الفيديو داخل الحلقة الأساسية — REJECTED — مسار موحد CONFIRMED — جزء من DECISION-004
 
-## CONFIRMED — مؤكدات Topic 2 — مصحح
+## CONFIRMED — مؤكدات الموضوع 2 — مصحح
 
-- مسار موحد للصور والفيديو في Core Loop — CONFIRMED — DECISION-004
-- Flat Saves يبقى core CTA (P-06) — CONFIRMED — DECISION-003
-- Search + Browse متكافئان — نقطتا دخول مزدوجة — CONFIRMED — DECISION-004
-- Home = Library يبقى مؤكدًا ضمن Hybrid — CONFIRMED — IA-01 + DECISION-001
+- مسار موحد للصور والفيديو في الحلقة الأساسية — CONFIRMED — DECISION-004
+- قائمة المحفوظات الموحدة يبقى core CTA (P-06) — CONFIRMED — DECISION-003
+- البحث + التصفح متكافئان — نقطتا دخول مزدوجة — CONFIRMED — DECISION-004
+- Home = المكتبة يبقى مؤكدًا ضمن Hybrid — CONFIRMED — IA-01 + DECISION-001
 - Name stays "يمن رياكت / YemReact" — CONFIRMED — DECISION-001
-- DEFERRED DETAILS: "حفظ بـ Google فقط" و "بدون تصنيف ظاهر" — ليست جزءًا من Core Loop — تُحسم في Stage 3/6
+- DEFERRED DETAILS: "حفظ بـ Google فقط" و "بدون تصنيف ظاهر" — ليست جزءًا من الحلقة الأساسية — تُحسم في المرحلة 3/6
 
-## Topic 2 — CLOSED — نهائي
+## الموضوع 2 — CLOSED — نهائي
 
-- DECISION-004/005/006 ACCEPTED كما هي — مع تصحيح توثيقي يحذف تفاصيل لم تعتمد كقرار Product
+- DECISION-004/005/006 ACCEPTED كما هي — مع تصحيح توثيقي يحذف تفاصيل لم تعتمد كقرار المنتج
 - النتيجة النهائية المحفوظة:
   - Hybrid
-  - Browse + Search كنقطتي دخول متكافئتين
+  - التصفح + البحث كنقطتي دخول متكافئتين
   - Understand & Choose
   - Save / Share / Use
-  - Discover Similar محدود: 10 أولية + Load More حتى 50
-  - Return when need = Outcome وليس خطوة
+  - اكتشاف رياكشنات مشابهة محدود: 10 أولية + Load More حتى 50
+  - العودة عند الحاجة = النتيجة وليس خطوة
 
-## التالي — بعد Topic 2 — CLOSED
+## التالي — بعد الموضوع 2 — CLOSED
 
 - تحديث Canonical Baseline بـ DECISION-004/005/006 مع التصحيح
-- فتح Topic 3: PD-03 — Value vs Screen Record — Stage 2
+- فتح الموضوع 3: PD-03 — Value vs تسجيل الشاشة — المرحلة 2
 
 ---
 
-## DECISION-007 — Value — ACCEPTED — Stage 2 — PD-03
+## DECISION-007 — Value — ACCEPTED — المرحلة 2 — PD-03
 
-- **Status:** ACCEPTED — CLOSED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 2 — PD-03 — Value vs Screen Record
-- **Topic:** ما القيمة الأساسية التي تجعل المستخدم يختار YemReact بدل Screen Record؟
+- **الحالة:** ACCEPTED — CLOSED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 2 — PD-03 — Value vs تسجيل الشاشة
+- **الموضوع:** ما القيمة الأساسية التي تجعل المستخدم يختار YemReact بدل تسجيل الشاشة؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:** 
-  - S08 Open Question: Value Proposition vs Screen Record — does situational search + curation + watermark beat screen recording? — no real usage evidence — OPEN
-  - S02 differentiation matrix: situational search + dialect authenticity + pre-processed ready-to-use + discovery without feed + LOCKED brand — PROPOSED
-  - S10 Reaction = المثل الشعبي الرقمي — "خذها. حطها. يمنية." — ready-to-use — PROPOSED
+- **السابق:** 
+  - S08 مفتوح Question: عرض القيمة vs تسجيل الشاشة — does البحث بحسب الموقف + curation + watermark beat screen recording? — no real usage evidence — OPEN
+  - S02 differentiation matrix: البحث بحسب الموقف + dialect authenticity + pre-processed جاهز للاستخدام + discovery without feed + LOCKED brand — PROPOSED
+  - S10 Reaction = المثل الشعبي الرقمي — "خذها. حطها. يمنية." — جاهز للاستخدام — PROPOSED
   - PD-03 كان مخلوطًا مع Keyword Tool architecture — CONFLATED
 
-- **New:**
+- **الجديد:**
   ```
   YemReact = مكتبة رياكشنات يمنية منتقاة، قابلة للبحث، جاهزة للاستخدام الفوري.
 
@@ -367,50 +367,50 @@
   - بهوية يمنية
   - بدون قص أو تحرير
 
-  English: YemReact = A curated, searchable Yemeni reaction library — ready to use.
-  Promise: Find the right reaction — high-quality human curation — Yemeni identity — no editing needed.
+  بالإنجليزية: YemReact = A curated, searchable Yemeni مكتبة الرياكشنات — جاهز للاستخدام.
+  Promise: Find the right reaction — انتقاء بشري عالي الجودة — Yemeni identity — لا حاجة إلى تحرير.
 
   Note: الصياغة النهائية (تاغلاين، وصف، عنوان الموقع) مؤجلة لمرحلة الهوية — وليست جزءًا من PD-03
   ```
 
-**Reason:**
+**السبب:**
 
-1) يحل PD-03 — Value vs Screen Record — كقرار قيمة جوهرية — المعنى الجوهري للمنتج — ليس فرضية تحتاج إثبات قبل المتابعة — نحن في مرحلة إعادة تأسيس نبني الأفضل ثم نطلق — Validation Framework بـ 4 أسابيع قياس مرفوض per قرار حمدان
-2) يتوافق مع DECISION-001 Product Definition Hybrid (مكتبة مصنفة مسبقًا قابلة للبحث جاهزة للاستخدام الفوري) + DECISION-004 Core Loop Hybrid — القيمة = منتقاة + قابلة للبحث + جاهزة
+1) يحل PD-03 — Value vs تسجيل الشاشة — كقرار قيمة جوهرية — المعنى الجوهري للمنتج — ليس فرضية تحتاج إثبات قبل المتابعة — نحن في مرحلة إعادة تأسيس نبني الأفضل ثم نطلق — Validation Framework بـ 4 أسابيع قياس مرفوض per قرار حمدان
+2) يتوافق مع DECISION-001 تعريف المنتج Hybrid (مكتبة مصنفة مسبقًا قابلة للبحث جاهزة للاستخدام الفوري) + DECISION-004 الحلقة الأساسية Hybrid — القيمة = منتقاة + قابلة للبحث + جاهزة
 3) يميز عن البدائل:
-   - vs Screen Record TikTok: انتقاء بشري + جودة عالية + هوية يمنية + بدون قص — Screen Record يحتاج قص وإزالة واجهة
+   - vs تسجيل الشاشة TikTok: انتقاء بشري + جودة عالية + هوية يمنية + بدون قص — تسجيل الشاشة يحتاج قص وإزالة واجهة
    - vs حفظ في واتساب/المعرض: قابل للبحث — واتساب غير قابل للبحث — مكتبة منظمة
    - vs Giphy/Tenor: هوية يمنية — Giphy غير يمني
-4) لا يحسم Keyword Tool — Keyword Tool مؤجل Stage 3 — لا يعتبر موافقة على C موافقة على Keyword Tool
-5) لا يحسم Search Architecture — البحث ليس "بالموقف" فقط — يشمل اسم الرياكشن، اسم الشخص، جملة، وصف مشهد، كلام مضمن — OPEN-Q-07 جديد — مؤجل Stage 5
+4) لا يحسم Keyword Tool — Keyword Tool مؤجل المرحلة 3 — لا يعتبر موافقة على C موافقة على Keyword Tool
+5) لا يحسم معمارية البحث — البحث ليس "بالموقف" فقط — يشمل اسم الرياكشن، اسم الشخص، جملة، وصف مشهد، كلام مضمن — OPEN-Q-07 جديد — مؤجل المرحلة 5
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - A) Utility Value فقط "أسرع طريقة" — ضيق — لا يبرر Curation + هوية يمنية
-- B) Discovery/Curated Value فقط "تتصفح وتكتشف" — ضيق — لا يبرر Search equal
-- C) Hybrid Value مع Keyword Tool كجزء من القرار — مرفوض كخلط — Keyword Tool قرار منفصل Content/Search Architecture — مؤجل
+- B) الاكتشاف/Curated Value فقط "تتصفح وتكتشف" — ضيق — لا يبرر البحث مكافئ
+- C) Hybrid Value مع Keyword Tool كجزء من القرار — مرفوض كخلط — Keyword Tool قرار منفصل المحتوى/معمارية البحث — مؤجل
 - D) Value Hypothesis تحتاج إثبات قبل اعتمادها كقرار — مرفوض per قرار حمدان — REJECTED: "Validation Framework بـ 4 أسابيع قياس — لا نحتاجها. نحن في مرحلة إعادة تأسيس — نبني الأفضل، ثم نطلق." + "افتراض أن Value مثبتة تجريبيًا — القيمة مقبولة كقرار منتج، وليست بحاجة إلى إثبات قبل المتابعة."
 
-**Impact:**
+**الأثر:**
 
-- Product: يحسم PD-03 — Value = منتقاة + قابلة للبحث + جاهزة للاستخدام الفوري — يفتح PD-20 Metrics + Audience
-- Content: يفتح PD-04 Rubric (ما هو "جودة عالية"؟) + PD-06 Library Size Target 300-500 CONFIRMED
-- Search: يفتح OPEN-Q-07 — البحث ليس بالموقف فقط — يشمل اسم الرياكشن، اسم الشخص، جملة، وصف مشهد، كلام مضمن — مؤجل Stage 5
+- المنتج: يحسم PD-03 — Value = منتقاة + قابلة للبحث + جاهزة للاستخدام الفوري — يفتح PD-20 Metrics + Audience
+- المحتوى: يفتح PD-04 Rubric (ما هو "جودة عالية"؟) + PD-06 المكتبة Size Target 300-500 CONFIRMED
+- البحث: يفتح OPEN-Q-07 — البحث ليس بالموقف فقط — يشمل اسم الرياكشن، اسم الشخص، جملة، وصف مشهد، كلام مضمن — مؤجل المرحلة 5
 - IA: Home = مكتبة منتقاة قابلة للبحث — يتوافق مع IA-01
-- Technical: لا يحسم Search Architecture — مؤجل Stage 5 + Stage 7 — لا يحسم Media Pipeline
+- التقني: لا يحسم معمارية البحث — مؤجل المرحلة 5 + المرحلة 7 — لا يحسم مسار معالجة الوسائط
 - Growth: Facebook launch + بحث + حفظ — مع قيمة واضحة: منتقاة + قابلة للبحث + جاهزة
 
 **Corrections recorded in this decision:**
 
-- **تصحيح 1 — البحث ليس "بالموقف" فقط:** الافتراض السابق "المستخدم يجي بموقف محدد مثل: لما صاحبي يكذب" مصحح — المستخدم يبحث عن: اسم الرياكشن نفسه (مصطفى المومري)، اسم الشخص (هديل مانع)، جملة محددة ("اقرب اقرب لو انت رجال")، وصف المشهد (فيديو الذي يعد الرز)، الكلام المضمن في الفيديو — يُسجل في OPEN-Q-07 — مؤجل Stage 5
+- **تصحيح 1 — البحث ليس "بالموقف" فقط:** الافتراض السابق "المستخدم يجي بموقف محدد مثل: لما صاحبي يكذب" مصحح — المستخدم يبحث عن: اسم الرياكشن نفسه (مصطفى المومري)، اسم الشخص (هديل مانع)، جملة محددة ("اقرب اقرب لو انت رجال")، وصف المشهد (فيديو الذي يعد الرز)، الكلام المضمن في الفيديو — يُسجل في OPEN-Q-07 — مؤجل المرحلة 5
 - **تصحيح 2 — حجم المكتبة المستهدف:** Target 300-500 رياكشن قبل الإطلاق — CONFIRMED — يلغي مشكلة "12 رياكشن" كعائق تقييم — لا نحتاج نعالج مشكلة مؤقتة
 
 **Deferred (يبقى مؤجلًا):**
 
-- Keyword Tool → Stage 3 (المحتوى)
-- Library Size النهائي → Stage 3 (لكن Target 300-500 CONFIRMED كهدف إطلاق)
-- Search Architecture التفصيلي → Stage 5
-- Media Pipeline → Stage 7
+- Keyword Tool → المرحلة 3 (المحتوى)
+- المكتبة Size النهائي → المرحلة 3 (لكن Target 300-500 CONFIRMED كهدف إطلاق)
+- معمارية البحث التفصيلي → المرحلة 5
+- مسار معالجة الوسائط → المرحلة 7
 - Percentages 70%/80% → سُحبت، لا نستخدمها — لا أساس موثق
 
 **Rejected in this topic:**
@@ -418,52 +418,52 @@
 - Validation Framework بـ "4 أسابيع قياس" — لا نحتاجها — نحن في مرحلة إعادة تأسيس نبني الأفضل ثم نطلق — REJECTED
 - افتراض أن Value مثبتة تجريبيًا — القيمة مقبولة كقرار منتج وليست بحاجة لإثبات قبل المتابعة — REJECTED
 
-**Stage:** Stage 2 — PD-03 — Value — CLOSED
+**المرحلة:** المرحلة 2 — PD-03 — Value — CLOSED
 
-**Evidence:** DECISION-001, DECISION-004, P-06, B-02, B-03, S02 differentiation, S10 Reaction=مثل شعبي رقمي
+**الأدلة:** DECISION-001, DECISION-004, P-06, B-02, B-03, S02 differentiation, S10 Reaction=مثل شعبي رقمي
 
 ---
 
 ## OPEN — NEXT QUESTION FROM FOUNDER
 
-- السؤال 1: هل نكمل Stage 2 (Audience & Value) — الذي بقي فيه: PD-20 (مقاييس النجاح) + الجمهور؟
-- السؤال 2: أم تفضل الانتقال مباشرة إلى Stage 3 (المحتوى ونظام التحرير)؟
+- السؤال 1: هل نكمل المرحلة 2 (Audience & Value) — الذي بقي فيه: PD-20 (مقاييس النجاح) + الجمهور؟
+- السؤال 2: أم تفضل الانتقال مباشرة إلى المرحلة 3 (المحتوى ونظام التحرير)؟
 
 بانتظار قرار حمدان — لا انتقال تلقائي
 
 ---
 
-## Topic 3 — PD-03 — CLOSED — DECISION-007 ACCEPTED
+## الموضوع 3 — PD-03 — CLOSED — DECISION-007 ACCEPTED
 
 - Value = مكتبة يمنية منتقاة + قابلة للبحث + جاهزة للاستخدام الفوري
 - الوعد: تلاقي الرياكشن المناسب — بجودة عالية — بهوية يمنية — بدون قص أو تحرير
-- OPEN-Q-07 جديد: البحث ليس بالموقف فقط — اسم، شخص، جملة، وصف مشهد، كلام مضمن — DEFERRED Stage 5
-- Library Size Target 300-500 CONFIRMED
-- Keyword Tool DEFERRED Stage 3 — لا يعتبر موافقة على C موافقة على Keyword Tool
+- OPEN-Q-07 جديد: البحث ليس بالموقف فقط — اسم، شخص، جملة، وصف مشهد، كلام مضمن — DEFERRED المرحلة 5
+- المكتبة Size Target 300-500 CONFIRMED
+- Keyword Tool DEFERRED المرحلة 3 — لا يعتبر موافقة على C موافقة على Keyword Tool
 - Percentages 70%/80% سُحبت
 - Validation Framework مرفوض
-- NEXT: قرار حمدان — نكمل Stage 2 أولًا Topic واحد PD-20 ثم Stage 3 — الترتيب ملزم
+- NEXT: قرار حمدان — نكمل المرحلة 2 أولًا الموضوع واحد PD-20 ثم المرحلة 3 — الترتيب ملزم
 
 ---
 
-## DECISION-008 — Directional Signals + Audience — ACCEPTED — Stage 2 — PD-20
+## DECISION-008 — المؤشرات الاتجاهية + Audience — ACCEPTED — المرحلة 2 — PD-20
 
-- **Status:** ACCEPTED — CLOSED — Stage 2 CLOSED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 2 — PD-20 Metrics + Audience
-- **Topic:** ما الذي نراقبه لنعرف أننا نسير في الاتجاه الصحيح؟ ومن هو الجمهور؟
+- **الحالة:** ACCEPTED — CLOSED — المرحلة 2 CLOSED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 2 — PD-20 Metrics + Audience
+- **الموضوع:** ما الذي نراقبه لنعرف أننا نسير في الاتجاه الصحيح؟ ومن هو الجمهور؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - S08 Open Question 5: Success metrics: Search Success Rate? Save Rate? Share Rate? Submission Conversion? Retention mental availability vs engagement loop? — no numeric success definition — OPEN — كان يطرح أرقام 70%/80% + Validation Framework 4 أسابيع — PROPOSED
+- **السابق:**
+  - S08 مفتوح Question 5: نجاح metrics: معدل نجاح البحث? معدل الحفظ? معدل المشاركة? Submission Conversion? Retention الحضور الذهني vs engagement loop? — no numeric success definition — OPEN — كان يطرح أرقام 70%/80% + Validation Framework 4 أسابيع — PROPOSED
   - S02 Vision: Audience "صناع ميمز 16-30" + differentiation WhatsApp personal collections vs TikTok — PROPOSED
   - S09: Event tracking معطل BUG-1 UUID vs code → 404 — savesCount=0 — لا قياس — CONFIRMED BUG
   - S07: لا سجلات مركزية — Observability مفقودة
-  - DECISION-005: Return as Outcome — Return when need خارج Core Loop — Metric منفصل Retention mental availability
+  - DECISION-005: العودة بوصفها نتيجة — العودة عند الحاجة خارج الحلقة الأساسية — Metric منفصل Retention الحضور الذهني
   - DECISION-007: Percentages 70%/80% REJECTED — Validation Framework 4 أسابيع REJECTED — لا نحول Metrics لأهداف رقمية
 
-- **New:**
+- **الجديد:**
 
   ```
   Audience (الجمهور):
@@ -479,7 +479,7 @@
   الثانوي:
   - صناع ميمز، طلاب، أصحاب صفحات
 
-  Directional Signals (3 فقط — بدون أرقام — مؤشرات اتجاه وليست أهداف):
+  المؤشرات الاتجاهية (3 فقط — بدون أرقام — مؤشرات اتجاه وليست أهداف):
 
   1) هل لقى اللي يدور عليه؟
      → عدد البحوث اللي رجعت نتيجة vs فاضية — بدون هدف رقمي — مجرد اتجاه: هل نحن نتحسن مع 300-500؟
@@ -508,84 +508,84 @@
   👑 حمدان (Founder)
      │
      ▼
-  🧠 نِبراس — Product Discussion
+  🧠 نِبراس — المنتج Discussion
      │
      ▼
   📜 Blueprint
      │
      ▼
-  🏗️ Arena-Agent — Implementation
+  🏗️ Arena-Agent — التنفيذ
   ```
 
-**Reason:**
+**السبب:**
 
-1) يحل PD-20 — Metrics + Audience — كقرار Stage 2 — يغلق Stage 2 — الترتيب ملزم per قرار حمدان — Stage 2 أولًا ثم Stage 3
-2) يصحح Audience: ليس "مستخدم واتساب" فقط — الأساسي أي شخص في موقف يحتاج رياكشن — أول فكرة YemReact — العمر تركيز شباب غير محدد — المنصة ما نحدد — اللغة لهجة يمنية — الجهاز جوال متوسط — 30% قوي 10% ضعيف — الثانوي صناع ميمز/طلاب/أصحاب صفحات — يطابق Collections الحالية students/group-chat/no-context hint + S02 differentiation WhatsApp personal collections كبديل
+1) يحل PD-20 — Metrics + Audience — كقرار المرحلة 2 — يغلق المرحلة 2 — الترتيب ملزم per قرار حمدان — المرحلة 2 أولًا ثم المرحلة 3
+2) يصحح Audience: ليس "مستخدم واتساب" فقط — الأساسي أي شخص في موقف يحتاج رياكشن — أول فكرة YemReact — العمر تركيز شباب غير محدد — المنصة ما نحدد — اللغة لهجة يمنية — الجهاز جوال متوسط — 30% قوي 10% ضعيف — الثانوي صناع ميمز/طلاب/أصحاب صفحات — يطابق المجموعات الحالية students/group-chat/no-context hint + S02 differentiation WhatsApp personal collections كبديل
 3) يصحح Signals: "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — لا نراقبها كمؤشر — 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف — 7 مؤشرات السابقة استُبدلت بـ 3 فقط — بدون أرقام مستهدفة — مؤشرات اتجاه وليست أهداف — يطابق قاعدة حمدان: "ما الذي يجب أن نراقبه لنعرف إن كنا نسير في الاتجاه الصحيح؟ كيف نعرف أن المنتج ينجح أو يفشل؟ لكن بدون أرقام مخترعة وبدون تحويلها لالتزامات"
 4) يصحح Acquisition: ما نفترض قناة — نراقب فقط مباشر/مشاركة/بحث/موقع آخر — لا نفترض SEO أو Facebook هي القناة — نترك البيانات تقول
 5) يثبت المرحلة التجريبية: Arena-Agent يتولى إصلاح BUG-1 + رفع 300-500 + اختبار داخلي شامل + ثم الإطلاق الرسمي — لن تكون هناك "مرحلة إصلاح BUG-1" منفصلة — هي جزء من المرحلة التجريبية قبل الإطلاق
-6) يثبت هيكل الفريق: حمدان → نِبراس Product Discussion → Blueprint → Arena-Agent Implementation — واضح
+6) يثبت هيكل الفريق: حمدان → نِبراس المنتج Discussion → Blueprint → Arena-Agent التنفيذ — واضح
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - A) Utility Signals + جمهور واتساب يمني عام فقط — 4 Signals — رُفض لأن الجمهور ليس "مستخدم واتساب" فقط — استُبدل بـ "أي شخص في موقف" — و Signals استُبدلت بـ 3 فقط
-- B) Discovery/Curated Signals + جمهور صناع ميمز 16-30 فقط — رُفض لأنه يخالف تصحيح "ليس صناع ميمز فقط" + يركز على Discovery فقط بدون Utility
-- C) Hybrid Signals 7 مؤشرات + جمهور هجين واتساب عام أساسي + صناع ميمز ثانوي + Library growth كمؤشر — رُفض جزئيًا — "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — استُبدلت بـ 3 Signals فقط — و Audience استُبدل بـ "أي شخص في موقف"
+- B) الاكتشاف/Curated Signals + جمهور صناع ميمز 16-30 فقط — رُفض لأنه يخالف تصحيح "ليس صناع ميمز فقط" + يركز على الاكتشاف فقط بدون Utility
+- C) Hybrid Signals 7 مؤشرات + جمهور هجين واتساب عام أساسي + صناع ميمز ثانوي + المكتبة growth كمؤشر — رُفض جزئيًا — "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — استُبدلت بـ 3 Signals فقط — و Audience استُبدل بـ "أي شخص في موقف"
 - أرقام مستهدفة 70%/80% — مرفوضة per DECISION-007 + DECISION-008 — لا أساس موثق
 - Validation Framework 4 أسابيع — مرفوض per DECISION-007 + DECISION-008
 - "واتساب يمني" كوصف الجمهور — استُبدل بـ "أي شخص في موقف" — REJECTED
 - "المكتبة تكبر" كمؤشر منتج — REJECTED — هي مؤشر إنتاج
 
-**Impact:**
+**الأثر:**
 
-- Product: يحسم PD-20 + Audience — يغلق Stage 2 — يفتح Stage 3 Content & Editorial System — PD-04 Rubric
-- Content: Library Size Target 300-500 CONFIRMED كهدف إطلاق — لكن "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف
-- Search: OPEN-Q-07 أنواع البحث — مؤجل Stage 5 — لكن Signals تراقب هل البحث وجد نتيجة
+- المنتج: يحسم PD-20 + Audience — يغلق المرحلة 2 — يفتح المرحلة 3 نظام المحتوى والتحرير — PD-04 Rubric
+- المحتوى: المكتبة Size Target 300-500 CONFIRMED كهدف إطلاق — لكن "المكتبة تكبر" ليست مؤشر منتج — هي مؤشر إنتاج — 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف
+- البحث: OPEN-Q-07 أنواع البحث — مؤجل المرحلة 5 — لكن Signals تراقب هل البحث وجد نتيجة
 - IA: Home = مكتبة منتقاة قابلة للبحث — يطابق Audience أي شخص في موقف
-- Technical: BUG-1 Event tracking يُحل في المرحلة التجريبية قبل الإطلاق — Arena-Agent يتولاها — لا مرحلة منفصلة — مع رفع 300-500 + اختبار داخلي شامل
+- التقني: BUG-1 Event tracking يُحل في المرحلة التجريبية قبل الإطلاق — Arena-Agent يتولاها — لا مرحلة منفصلة — مع رفع 300-500 + اختبار داخلي شامل
 - Team: هيكل الفريق CONFIRMED — حمدان → نِبراس → Blueprint → Arena-Agent
-- Growth: Acquisition ما نفترض قناة — نراقب مباشر/مشاركة/بحث/موقع آخر — Watermark كقناة توزيع محتملة لكن لا نفترضها
+- Growth: Acquisition ما نفترض قناة — نراقب مباشر/مشاركة/بحث/موقع آخر — العلامة المائية كقناة توزيع محتملة لكن لا نفترضها
 
-**Stage:** Stage 2 — PD-20 — CLOSED — Stage 2 CLOSED — NEXT Stage 3 Content
+**المرحلة:** المرحلة 2 — PD-20 — CLOSED — المرحلة 2 CLOSED — NEXT المرحلة 3 المحتوى
 
-**Evidence:** DECISION-001 to 007, P-06 Save CTA, P-09 Core Loop Hybrid, P-12 Value, P-13 Library Size Target 300-500 CONFIRMED, T-06 Search, T-07 Saves, T-03 DB 12, SEC-01 BUG-1, Collections students/group-chat/no-context, S02 Audience, S08 Metrics, S08 Acquisition unknown
+**الأدلة:** DECISION-001 to 007, P-06 Save CTA, P-09 الحلقة الأساسية Hybrid, P-12 Value, P-13 المكتبة Size Target 300-500 CONFIRMED, T-06 البحث, T-07 المحفوظات, T-03 DB 12, SEC-01 BUG-1, المجموعات students/group-chat/no-context, S02 Audience, S08 Metrics, S08 Acquisition unknown
 
 ---
 
-## Topic 4 — PD-20 — CLOSED — DECISION-008 ACCEPTED — Stage 2 CLOSED
+## الموضوع 4 — PD-20 — CLOSED — DECISION-008 ACCEPTED — المرحلة 2 CLOSED
 
 - Audience الأساسي: أي شخص في موقف يحتاج رياكشن — أول فكرة YemReact — تركيز شباب غير محدد — ما نحدد منصة — لهجة يمنية — جوال متوسط — 30% قوي 10% ضعيف — الثانوي صناع ميمز/طلاب/أصحاب صفحات
-- Directional Signals 3 فقط بدون أرقام: 1) هل لقى اللي يدور عليه؟ (بحث وجد vs فاضي) 2) هل استخدمه؟ (نزّل/نسخ/شارك/حفظ) 3) هل رجع؟ (كوكي مجهول خلال أسبوعين)
+- المؤشرات الاتجاهية 3 فقط بدون أرقام: 1) هل لقى اللي يدور عليه؟ (بحث وجد vs فاضي) 2) هل استخدمه؟ (نزّل/نسخ/شارك/حفظ) 3) هل رجع؟ (كوكي مجهول خلال أسبوعين)
 - Acquisition: ما نفترض قناة — نراقب مباشر/مشاركة/بحث/موقع آخر — لا نفترض SEO/Facebook
 - "المكتبة تكبر" ليست مؤشر منتج — مؤشر إنتاج — 300-500 خطوة إطلاق بعدها نمو تدريجي
 - المرحلة التجريبية قبل الإطلاق: Arena-Agent — إصلاح BUG-1 + رفع 300-500 + اختبار داخلي شامل + ثم الإطلاق
 - هيكل الفريق: حمدان → نِبراس → Blueprint → Arena-Agent — CONFIRMED
-- NEXT: Stage 3 Content & Editorial System — PD-04 Rubric — ما معنى "محتوى جيد"؟
+- NEXT: المرحلة 3 نظام المحتوى والتحرير — PD-04 Rubric — ما معنى "محتوى جيد"؟
 
-## NEXT — بانتظار فتح Stage 3
+## NEXT — بانتظار فتح المرحلة 3
 
-- Stage 2 مغلق
-- Stage 3 — Content & Editorial System — Topic الأول PD-04 Rubric — السؤال المتوقع: ما معنى "محتوى جيد"؟ كيف نعرف أن رياكشن يستحق أن يدخل المكتبة؟
+- المرحلة 2 مغلق
+- المرحلة 3 — نظام المحتوى والتحرير — الموضوع الأول PD-04 Rubric — السؤال المتوقع: ما معنى "محتوى جيد"؟ كيف نعرف أن رياكشن يستحق أن يدخل المكتبة؟
 
 ---
 
-## DECISION-009 — Rubric — 6 معايير نهائية — ACCEPTED — Stage 3 — PD-04
+## DECISION-009 — Rubric — 6 معايير نهائية — ACCEPTED — المرحلة 3 — PD-04
 
-- **Status:** ACCEPTED — CLOSED — PD-04 CLOSED
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 3 — PD-04 Rubric
-- **Topic:** ما معنى "محتوى جيد"؟ كيف نعرف أن رياكشن يستحق أن يدخل المكتبة؟
+- **الحالة:** ACCEPTED — CLOSED — PD-04 CLOSED
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 3 — PD-04 Rubric
+- **الموضوع:** ما معنى "محتوى جيد"؟ كيف نعرف أن رياكشن يستحق أن يدخل المكتبة؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
+- **السابق:**
   - S10 6 معايير بدون تفصيل — PROPOSED
-  - S08 Open Question 2: Rubric operational 6 points vs intuition? Who decides? — OPEN — VERSION DRIFT
+  - S08 مفتوح Question 2: Rubric operational 6 points vs intuition? Who decides? — OPEN — VERSION DRIFT
   - S06 pipeline 8 steps + quality rubric + checklist بدون تفصيل
   - S1 Axis B: flexible keyword tool evolving to algorithmic structure — PROPOSED
   - PD-04 كان يخلط بين "قانوني" + Keyword Tool + استخراج كلام + 40/ساعة + 7 معايير
 
-- **New — 6 معايير نهائية:**
+- **الجديد — 6 معايير نهائية:**
 
   ```
   1) نظافة فنية
@@ -627,61 +627,61 @@
 
 **Corrections / Modifications from proposal:**
 
-1) حذف "قانوني" من Rubric — السبب: المنصة حرة تجمع رياكشنات عشوائية — المسؤولية القانونية تُنقل إلى Stage 8 — CONFIRMED
+1) حذف "قانوني" من Rubric — السبب: المنصة حرة تجمع رياكشنات عشوائية — المسؤولية القانونية تُنقل إلى المرحلة 8 — CONFIRMED
 2) "بياناته جاهزة" يتوسع: اسم الرياكشن لو له اسم معروف + اسم الشخص + جملة/كلام مضمن + وصف مشهد + كلمات مفتاحية أساسية + استخراج تلقائي للكلام من الفيديو — OPEN-Q-09
 3) "تنوع" يبسط: رياكشن جديد، ليس متكرر — بدون قواعد معقدة
 4) Keyword Tool منفصل تمامًا → OPEN-Q-08 — DEFERRED
-5) استخراج الكلام تلقائي → OPEN-Q-09 — DEFERRED Stage 3/7
+5) استخراج الكلام تلقائي → OPEN-Q-09 — DEFERRED المرحلة 3/7
 
-**Reason:**
+**السبب:**
 
 1) يحل PD-04 Rubric — ما معنى "محتوى جيد"؟ — 6 معايير واضحة قابلة للتطبيق على 300-500 Target CONFIRMED — P-13
 2) يتوافق مع DECISION-007 Value منتقاة + بجودة عالية + هوية يمنية + بدون قص — Rubric يحقق Value — P-12
 3) يتوافق مع P-04 first frame = reaction start — نظافة فنية أول إطار = بداية
 4) يتوافق مع B-02 مثل شعبي رقمي + P-15 Audience أي شخص في موقف + OPEN-Q-07 أنواع البحث (اسم، شخص، جملة، وصف مشهد، كلام مضمن) — "بياناته جاهزة" يغطي أنواع البحث
-5) يفصل Legal عن Rubric — Legal يُعالج في Stage 8 مع Report Button + Takedown + شروط — لا يخلط
+5) يفصل Legal عن Rubric — Legal يُعالج في المرحلة 8 مع زر الإبلاغ + Takedown + شروط — لا يخلط
 6) يفصل Keyword Tool عن Rubric — Keyword Tool أداة منفصلة تتطور لخوارزمية — S1 Axis B — OPEN-Q-08
 7) يفصل استخراج الكلام تلقائي عن Rubric — أداة تلقائية مجانية تخدم لهجة يمنية — OPEN-Q-09 — Flow معتمد خيار 2: رفع → خيار استخراج → معالجة → نص يظهر للأدمن قبل النشر → تعديل → نشر — المخرجات: النص في الوصف الثنائي + يُستخدم في البحث + قابل للتعديل
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
-- "قانوني" كمعيار في Rubric — REJECTED — Legal منفصل Stage 8
+- "قانوني" كمعيار في Rubric — REJECTED — Legal منفصل المرحلة 8
 - "40 في الساعة" كرقم مستهدف — REJECTED — لا أرقام مستهدفة per قاعدة حمدان
 - "7 معايير" — نبقى 6 — REJECTED
 - Keyword Tool داخل Rubric — REJECTED — منفصل OPEN-Q-08
 - "تنوع بقواعد معقدة" — REJECTED — مبسط: جديد ليس متكرر
 
-**Impact:**
+**الأثر:**
 
-- Content: يحسم PD-04 — Rubric 6 معايير نهائية — يفتح PD-05 Pipeline كيف نجمع 300-500؟ + PD-06 Library Size + PD-07 Duration + PD-08 Aspect + PD-09/10 Categories/Collections
-- Search: "بياناته جاهزة" يغطي OPEN-Q-07 أنواع البحث — اسم، شخص، جملة، وصف مشهد، كلام مضمن + كلمات مفتاحية أساسية + استخراج تلقائي OPEN-Q-09 — النص في الوصف الثنائي + يُستخدم في البحث
-- IA: Reaction Detail /r/[code] — فيديو/صورة + وصف أساسي + وصف ثنائي مطوي (يظهر فقط إن وجد) + كلام مستخرج تلقائي — Stage 6
-- Technical: OPEN-Q-09 استخراج كلام تلقائي مجانية تخدم لهجة يمنية — اختيار الأداة Stage 7 — OPEN-Q-08 Keyword Tool منفصل Stage 3/5
-- Legal: حذف "قانوني" من Rubric — Legal Stage 8 مع Report Button DECISION-010 + Takedown + شروط
+- المحتوى: يحسم PD-04 — Rubric 6 معايير نهائية — يفتح PD-05 مسار المعالجة كيف نجمع 300-500؟ + PD-06 المكتبة Size + PD-07 المدة + PD-08 الأبعاد + PD-09/10 Categories/المجموعات
+- البحث: "بياناته جاهزة" يغطي OPEN-Q-07 أنواع البحث — اسم، شخص، جملة، وصف مشهد، كلام مضمن + كلمات مفتاحية أساسية + استخراج تلقائي OPEN-Q-09 — النص في الوصف الثنائي + يُستخدم في البحث
+- IA: تفاصيل الرياكشن /r/[code] — فيديو/صورة + وصف أساسي + وصف ثنائي مطوي (يظهر فقط إن وجد) + كلام مستخرج تلقائي — المرحلة 6
+- التقني: OPEN-Q-09 استخراج كلام تلقائي مجانية تخدم لهجة يمنية — اختيار الأداة المرحلة 7 — OPEN-Q-08 Keyword Tool منفصل المرحلة 3/5
+- Legal: حذف "قانوني" من Rubric — Legal المرحلة 8 مع زر الإبلاغ DECISION-010 + Takedown + شروط
 - Team: من يقرر حمدان أساسي + أي أدمن لاحقًا — نفس المعايير في الحالتين (أدمن يرفع بنفسه أو مستخدم يرسل مساهمة)
 
-**Stage:** Stage 3 — PD-04 — CLOSED — NEXT PD-05 Pipeline
+**المرحلة:** المرحلة 3 — PD-04 — CLOSED — NEXT PD-05 مسار المعالجة
 
-**Evidence:** DECISION-007 Value, P-04 first frame, P-05 human decision, B-02 مثل شعبي, P-13 300-500 Target, P-15 Audience, OPEN-Q-07, S10 6 criteria, S08 Rubric vs intuition, S1 Axis B
+**الأدلة:** DECISION-007 Value, P-04 first frame, P-05 قرار بشري, B-02 مثل شعبي, P-13 300-500 Target, P-15 Audience, OPEN-Q-07, S10 6 criteria, S08 Rubric vs intuition, S1 Axis B
 
 ---
 
 ## OPEN-Q-08 — Keyword Tool منفصل — DEFERRED
 
-- **Topic:** أداة كلمات مفتاحية مرنة تتطور لخوارزمية — S1 Axis B clarification
-- **Details:** أداة حتى نكون قادرين على تطويره فيما بعد حتى نكون هيكله خوارزميه للموقع كامل — requires flexible keyword tool that can evolve into algorithmic structure for whole site
-- **Previous:** كان داخل Rubric — تم فصله per DECISION-009 تعديل 4 — منفصل تمامًا عن PD-04
-- **Status:** DEFERRED → Stage 3 (Topic لاحق) أو Stage 5 (IA/Search)
-- **Depends on:** DECISION-009 Rubric + P-14 Search Nature + OPEN-Q-07 + S1 Axis B
-- **Impact:** Content Model + Search + Related + Collections + Admin
-- **Source:** DECISION-009 — S1 Axis B
+- **الموضوع:** أداة كلمات مفتاحية مرنة تتطور لخوارزمية — S1 Axis B clarification
+- **التفاصيل:** أداة حتى نكون قادرين على تطويره فيما بعد حتى نكون هيكله خوارزميه للموقع كامل — requires flexible keyword tool that can evolve into algorithmic structure for whole site
+- **السابق:** كان داخل Rubric — تم فصله per DECISION-009 تعديل 4 — منفصل تمامًا عن PD-04
+- **الحالة:** DEFERRED → المرحلة 3 (الموضوع لاحق) أو المرحلة 5 (IA/البحث)
+- **Depends on:** DECISION-009 Rubric + P-14 طبيعة البحث + OPEN-Q-07 + S1 Axis B
+- **الأثر:** نموذج المحتوى + البحث + ذو صلة + المجموعات + المشرف
+- **المصدر:** DECISION-009 — S1 Axis B
 
 ---
 
 ## OPEN-Q-09 — استخراج الكلام تلقائي — DEFERRED — Flow معتمد خيار 2
 
-- **Topic:** أداة تلقائية تستخرج الكلام من الفيديو — مجانية إلزامي — تخدم لهجة يمنية (تحدي قد نحتاج هجين)
-- **Details:**
+- **الموضوع:** أداة تلقائية تستخرج الكلام من الفيديو — مجانية إلزامي — تخدم لهجة يمنية (تحدي قد نحتاج هجين)
+- **التفاصيل:**
   - Flow المعتمد (خيار 2):
     1. الأدمن يرفع الفيديو
     2. يظهر خيار "استخراج الكلام"
@@ -689,31 +689,31 @@
     4. النص يظهر للأدمن قبل النشر
     5. الأدمن يعدّل ويصحّح
     6. ثم ينشر
-  - متطلبات الأداة: مجانية (إلزامي) — تخدم اللهجة اليمنية (تحدي قد نحتاج هجين) — اختيار الأداة المحددة → Stage 7
+  - متطلبات الأداة: مجانية (إلزامي) — تخدم اللهجة اليمنية (تحدي قد نحتاج هجين) — اختيار الأداة المحددة → المرحلة 7
   - المخرجات: النص يظهر في "الوصف الثنائي" — النص يُستخدم في البحث — النص قابل للتعديل من الأدمن
-- **Previous:** كان داخل "بياناته جاهزة" — تم فصله كأداة منفصلة per DECISION-009 تعديل 5 + توسع 2
-- **Status:** DEFERRED → Stage 3 (البيانات) / Stage 7 (الأداة)
-- **Depends on:** DECISION-009 Rubric معيار 4 "بياناته جاهزة" + P-14 Search Nature + OPEN-Q-07 + T-04 Media pipeline
-- **Impact:** Content + Search + Reaction Detail + Admin + Media Pipeline + Cost (مجانية إلزامي)
-- **Source:** DECISION-009
+- **السابق:** كان داخل "بياناته جاهزة" — تم فصله كأداة منفصلة per DECISION-009 تعديل 5 + توسع 2
+- **الحالة:** DEFERRED → المرحلة 3 (البيانات) / المرحلة 7 (الأداة)
+- **Depends on:** DECISION-009 Rubric معيار 4 "بياناته جاهزة" + P-14 طبيعة البحث + OPEN-Q-07 + T-04 Media pipeline
+- **الأثر:** المحتوى + البحث + تفاصيل الرياكشن + المشرف + مسار معالجة الوسائط + Cost (مجانية إلزامي)
+- **المصدر:** DECISION-009
 
 ---
 
-## DECISION-010 — Report Button — إضافة زر "إبلاغ" — ACCEPTED — Stage 3
+## DECISION-010 — زر الإبلاغ — إضافة زر "إبلاغ" — ACCEPTED — المرحلة 3
 
-- **Status:** ACCEPTED — CONFIRMED — Topic منفصل لاحقًا
-- **Decided by:** حمدان
-- **Date:** 2026-09-12 — Stage 3 — PD-04 Rubric — Report Button جديد
-- **Topic:** إضافة زر "إبلاغ" داخل قائمة الثلاث نقاط في الرياكشن
+- **الحالة:** ACCEPTED — CONFIRMED — الموضوع منفصل لاحقًا
+- **صاحب القرار:** حمدان
+- **التاريخ:** 2026-09-12 — المرحلة 3 — PD-04 Rubric — زر الإبلاغ جديد
+- **الموضوع:** إضافة زر "إبلاغ" داخل قائمة الثلاث نقاط في الرياكشن
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
+- **السابق:**
   - قائمة الثلاث نقاط النهائية كانت: حفظ + تنزيل + نسخ رابط + مشاركة — من Axis C notes — PROPOSED
   - لا يوجد زر إبلاغ — OPEN
   - Legal كان داخل Rubric — ثم حُذف — REJECTED كمعيار
 
-- **New:**
+- **الجديد:**
   ```
   قائمة الثلاث نقاط النهائية:
   - حفظ
@@ -734,84 +734,84 @@
   - الأدمن يراجع → يقرر (إبقاء / حذف / تعديل)
 
   التنفيذ:
-  - UI الزر → يُسجّل الآن، يُنفّذ في Stage 4 (Experience) أو Stage 6 (Flows)
-  - Backend الإبلاغ → Stage 8 (Legal & Compliance)
+  - UI الزر → يُسجّل الآن، يُنفّذ في المرحلة 4 (Experience) أو المرحلة 6 (Flows)
+  - Backend الإبلاغ → المرحلة 8 (Legal & Compliance)
 
   Legal:
-  - آلية إبلاغ (Report) — الآن معتمد كزر
+  - آلية إبلاغ (الإبلاغ) — الآن معتمد كزر
   - آلية Takedown
   - شروط استخدام
-  - كلها Stage 8
+  - كلها المرحلة 8
   ```
 
-**Reason:**
+**السبب:**
 
-1) يحل Legal الذي حُذف من Rubric — Legal يُعالج في Stage 8 مع آلية إبلاغ + Takedown + شروط — Report Button جزء من Legal
-2) يتوافق مع P-05 No automatic publishing + DECISION-009 Rubric أخلاقي (لا إساءة، لا تحقير، لا تنمر، لا محتوى غير لائق) — المستخدم يمكنه الإبلاغ إذا خالف Rubric
+1) يحل Legal الذي حُذف من Rubric — Legal يُعالج في المرحلة 8 مع آلية إبلاغ + Takedown + شروط — زر الإبلاغ جزء من Legal
+2) يتوافق مع P-05 لا نشر تلقائي + DECISION-009 Rubric أخلاقي (لا إساءة، لا تحقير، لا تنمر، لا محتوى غير لائق) — المستخدم يمكنه الإبلاغ إذا خالف Rubric
 3) يتوافق مع DECISION-007 Value منتقاة + بجودة عالية — الإبلاغ يساعد الحفاظ على الجودة بعد الإطلاق
-4) يفصل UI عن Backend — UI يُسجل الآن ويُنفذ Stage 4/6 — Backend Stage 8 Legal & Compliance
+4) يفصل UI عن Backend — UI يُسجل الآن ويُنفذ المرحلة 4/6 — Backend المرحلة 8 Legal & Compliance
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - لا يوجد زر إبلاغ — REJECTED — نحتاج آلية إبلاغ
 - إبلاغ بدون أسباب محددة — REJECTED — نحتاج أسباب: غير لائق، إساءة، حقوق ملكية، مضلل، آخر
 
-**Impact:**
+**الأثر:**
 
-- IA: قائمة الثلاث نقاط في /r/[code] — حفظ + تنزيل + نسخ رابط + مشاركة + إبلاغ — Stage 6 Core Flows
-- UX: Experience زر إبلاغ — Stage 4/6
-- Legal: Backend إبلاغ + Takedown + شروط — Stage 8 — اقتراح 3 من حمدان Legal & Compliance
-- Content: يساعد الحفاظ على Rubric بعد الإطلاق — 300-500 + نمو تدريجي
+- IA: قائمة الثلاث نقاط في /r/[code] — حفظ + تنزيل + نسخ رابط + مشاركة + إبلاغ — المرحلة 6 Core Flows
+- UX: Experience زر إبلاغ — المرحلة 4/6
+- Legal: Backend إبلاغ + Takedown + شروط — المرحلة 8 — اقتراح 3 من حمدان Legal & Compliance
+- المحتوى: يساعد الحفاظ على Rubric بعد الإطلاق — 300-500 + نمو تدريجي
 
-**Stage:** Stage 3 — Report Button — CONFIRMED — UI Stage 4/6 + Backend Stage 8
+**المرحلة:** المرحلة 3 — زر الإبلاغ — CONFIRMED — UI المرحلة 4/6 + Backend المرحلة 8
 
-**Evidence:** DECISION-009 Rubric أخلاقي, P-05 human decision, DECISION-007 Value, P-15 Audience, S08 open questions, اقتراح 3 Legal
+**الأدلة:** DECISION-009 Rubric أخلاقي, P-05 قرار بشري, DECISION-007 Value, P-15 Audience, S08 open questions, اقتراح 3 Legal
 
 ---
 
-## Topic 5 — PD-04 — CLOSED — DECISION-009 ACCEPTED — Stage 3
+## الموضوع 5 — PD-04 — CLOSED — DECISION-009 ACCEPTED — المرحلة 3
 
 - Rubric 6 معايير نهائية: 1) نظافة فنية (وضوح كامل + صوت نظيف + صورة نقية + أول إطار=بداية + لا Bumper/لوجو غريب) 2) هوية يمنية (لهجة/سياق/شخص يمني معروف) 3) أخلاقي (لا إساءة/تحقير/تنمر/غير لائق) 4) بياناته جاهزة (اسم لو معروف + اسم شخص + جملة/كلام مضمن + وصف مشهد + كلمات مفتاحية أساسية + استخراج تلقائي OPEN-Q-09) 5) تنوع (جديد ليس متكرر) 6) جاهز للاستخدام (بدون قص/تحرير خذها حطها) — من يقرر حمدان أساسي + أي أدمن لاحقًا — نفس المعايير في الحالتين (أدمن يرفع بنفسه أو مستخدم يرسل مساهمة)
-- تعديلات: حذف "قانوني" من Rubric → Stage 8 Legal — "بياناته جاهزة" توسع + استخراج تلقائي OPEN-Q-09 Flow خيار 2 — "تنوع" مبسط — Keyword Tool منفصل OPEN-Q-08 — استخراج كلام OPEN-Q-09 مجانية تخدم لهجة يمنية — Report Button جديد في ثلاث نقاط: حفظ+تنزيل+نسخ رابط+مشاركة+إبلاغ — UI Stage 4/6 + Backend Stage 8
+- تعديلات: حذف "قانوني" من Rubric → المرحلة 8 Legal — "بياناته جاهزة" توسع + استخراج تلقائي OPEN-Q-09 Flow خيار 2 — "تنوع" مبسط — Keyword Tool منفصل OPEN-Q-08 — استخراج كلام OPEN-Q-09 مجانية تخدم لهجة يمنية — زر الإبلاغ جديد في ثلاث نقاط: حفظ+تنزيل+نسخ رابط+مشاركة+إبلاغ — UI المرحلة 4/6 + Backend المرحلة 8
 - REJECTED: "قانوني" كمعيار + "40/ساعة" كرقم مستهدف + "7 معايير" + Keyword Tool داخل Rubric + تنوع بقواعد معقدة
-- NEXT: PD-05 Pipeline — كيف نجمع 300-500؟ هل نسجلها بأنفسنا؟ هل نفتح مساهمات فورًا؟ هل نستورد من مصادر؟ حقوق النشر؟
+- NEXT: PD-05 مسار المعالجة — كيف نجمع 300-500؟ هل نسجلها بأنفسنا؟ هل نفتح مساهمات فورًا؟ هل نستورد من مصادر؟ حقوق النشر؟
 
-## NEXT — Stage 3 — PD-05 Pipeline — CLOSED per DECISION-011
+## NEXT — المرحلة 3 — PD-05 مسار المعالجة — CLOSED per DECISION-011
 
-- Stage 3 — Content & Editorial System — PD-05 Pipeline CLOSED — DECISION-011 ACCEPTED 2026-09-14
+- المرحلة 3 — نظام المحتوى والتحرير — PD-05 مسار المعالجة CLOSED — DECISION-011 ACCEPTED 2026-09-14
 
 ---
 
-## DECISION-011 — Pipeline — Open Sourcing + Blur Before Launch — ACCEPTED — Stage 3 — PD-05
+## DECISION-011 — مسار المعالجة — التوريد المفتوح للمحتوى + التمويه قبل الإطلاق — ACCEPTED — المرحلة 3 — PD-05
 
-- **Status:** ACCEPTED — CLOSED — PD-05 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-14 — Stage 3 — PD-05 Pipeline
-- **Topic:** كيف نجمع 300-500 رياكشن؟
+- **الحالة:** ACCEPTED — CLOSED — PD-05 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-14 — المرحلة 3 — PD-05 مسار المعالجة
+- **الموضوع:** كيف نجمع 300-500 رياكشن؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - PD-05 Pipeline كان OPEN — DISCUSSION — 3 خيارات: A Admin-only Manual / B Open from Day 1 / C Hybrid Sourcing + Queue — PROPOSED
+- **السابق:**
+  - PD-05 مسار المعالجة كان OPEN — DISCUSSION — 3 خيارات: A يدوي بواسطة الإدارة فقط / B مفتوح من اليوم الأول / C توريد هجين مع قائمة انتظار — PROPOSED
   - P-18 قال "Arena-Agent يرفع 300-500" — يحتاج تصحيح — كان CONFIRMED في DECISION-008 لكنه خلط بين بناء النظام ورفع المحتوى
   - Submit tension A/B/C من Axis C — لم يُحسم — CONFLICT-038
-  - Content Sourcing Plan اقتراح 1: من أين نأتي بـ300-500؟ حقوق النشر؟ — OPEN
+  - المحتوى Sourcing Plan اقتراح 1: من أين نأتي بـ300-500؟ حقوق النشر؟ — OPEN
 
-- **New:**
+- **الجديد:**
 
   ```
-  1. Source — المصدر:
+  1. المصدر — المصدر:
   - لقطات قصيرة من مواقع التواصل الاجتماعي (يوتيوب/تيك توك/إنستغرام)
   - ليست رياكشنات ذاتية
   - القص المناسب فقط — لا فيديوهات كاملة
   - المنصة حرة — لا حقوق
-  - Reason: YemReact منصة رياكشنات، ليست تجارة. المحتوى لقطة قصيرة عشوائية.
+  - السبب: YemReact منصة رياكشنات، ليست تجارة. المحتوى لقطة قصيرة عشوائية.
 
   2. Who Uploads — من يرفع:
   - Arena-Agent: يبني النظام كاملًا (كود + بنية + اختبار + BUG-1 + نشر)
   - حمدان (الأساسي): بعد اكتمال البناء والنشر → يرفع 300-500 بنفسه
   - Arena-Agent لا يرفع محتوى — فقط يجهّز النظام
-  - Reason: Arena-Agent دوره برمجي/هندسي. الرفع عملية تحريرية تحتاج عين بشرية.
+  - السبب: Arena-Agent دوره برمجي/هندسي. الرفع عملية تحريرية تحتاج عين بشرية.
   ⚠️ هذا يُعدّل P-18 جزئيًا:
     - [الصياغة السابقة منقولة إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`].
     - P-18 المُعدّل: "Arena-Agent يبني ويجهّز وينشر. حمدان يرفع 300-500."
@@ -820,18 +820,18 @@
   - قبل الإطلاق: زر (+) يظهر لكنه مقفل فعليًا — blur + "قريبًا"
   - عند الإطلاق: حذف كود بسيط → الزر يعمل
   - بعد الإطلاق: المساهمات مفتوحة من أول إطلاق
-  - Reason: حماية الجودة أثناء مرحلة البناء. الإطلاق يفتح الباب.
+  - السبب: حماية الجودة أثناء مرحلة البناء. الإطلاق يفتح الباب.
 
   4. Rights — الحقوق:
   - المنصة حرة — لا حقوق على المحتوى
-  - Report Button (DECISION-010) يحمي بعد النشر
-  - Legal كامل في Stage 8: Terms + Privacy + Takedown + Content Policy
-  - Reason: المحتوى لقطات قصيرة، ليست تجارة. الإبلاغ يحمي.
+  - زر الإبلاغ (DECISION-010) يحمي بعد النشر
+  - Legal كامل في المرحلة 8: Terms + الخصوصية + Takedown + المحتوى Policy
+  - السبب: المحتوى لقطات قصيرة، ليست تجارة. الإبلاغ يحمي.
 
-  5. Quality / Speed:
+  5. الجودة / Speed:
   - لا يهم — التنوع والتغطية أهم من السرعة
   - Rubric 6 معايير (DECISION-009) يُطبَّق على كل لقطة من حمدان
-  - Reason: 300-500 هدف إطلاق. الجودة تُطبَّق عبر Rubric، لكن التنوع أولاً.
+  - السبب: 300-500 هدف إطلاق. الجودة تُطبَّق عبر Rubric، لكن التنوع أولاً.
 
   6. نمو تدريجي:
   - 300-500 خطوة إطلاق
@@ -839,69 +839,69 @@
   - "المكتبة تكبر" ليست مؤشر منتج — مؤشر إنتاج
   ```
 
-**Reason:**
+**السبب:**
 
-1) يحل PD-05 Pipeline — CONFLICT-038 — Submit tension A/B/C — كيف نجمع 300-500؟ — Source لقطات قصيرة من مواقع التواصل + ليست ذاتية + قص مناسب فقط + منصة حرة لا حقوق — يطابق DECISION-009 تعديل 1 المنصة حرة تجمع رياكشنات عشوائية + P-24 حذف قانوني → Stage8
+1) يحل PD-05 مسار المعالجة — CONFLICT-038 — Submit tension A/B/C — كيف نجمع 300-500؟ — المصدر لقطات قصيرة من مواقع التواصل + ليست ذاتية + قص مناسب فقط + منصة حرة لا حقوق — يطابق DECISION-009 تعديل 1 المنصة حرة تجمع رياكشنات عشوائية + P-24 حذف قانوني → المرحلة8
 2) يصحح P-18 — Arena-Agent يبني النظام كاملًا (كود + بنية + اختبار + BUG-1 + نشر) — حمدان يرفع 300-500 بنفسه بعد اكتمال البناء والنشر — Arena-Agent لا يرفع محتوى — فقط يجهّز — دوره برمجي/هندسي — الرفع تحريري يحتاج عين بشرية — الصياغة السابقة منقولة إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`؛ القرار النافذ موضح في هذا القسم. — تعديل جزئي CONFIRMED
 3) يحل Submissions Timing — قبل الإطلاق زر (+) يظهر لكنه مقفل فعليًا blur + "قريبًا" — عند الإطلاق حذف كود بسيط → يعمل — بعد الإطلاق مفتوحة من أول إطلاق — حماية الجودة أثناء البناء — الإطلاق يفتح الباب — يطابق Recent Axis C "زر المساهمة (+) يظهر الآن للجميع" لكن مع blur قبل الإطلاق
-4) يحل Rights — المنصة حرة لا حقوق — Report Button DECISION-010 يحمي بعد النشر — Legal كامل Stage 8 Terms + Privacy + Takedown + Content Policy — المحتوى لقطات قصيرة ليست تجارة — الإبلاغ يحمي
-5) يوضح Quality/Speed — لا يهم — التنوع والتغطية أهم من السرعة — Rubric 6 يُطبق على كل لقطة — 300-500 هدف إطلاق — الجودة عبر Rubric لكن التنوع أولاً — يطابق DECISION-009 Rubric 6 + DECISION-008 "المكتبة تكبر ليست مؤشر منتج"
+4) يحل Rights — المنصة حرة لا حقوق — زر الإبلاغ DECISION-010 يحمي بعد النشر — Legal كامل المرحلة 8 Terms + الخصوصية + Takedown + المحتوى Policy — المحتوى لقطات قصيرة ليست تجارة — الإبلاغ يحمي
+5) يوضح الجودة/Speed — لا يهم — التنوع والتغطية أهم من السرعة — Rubric 6 يُطبق على كل لقطة — 300-500 هدف إطلاق — الجودة عبر Rubric لكن التنوع أولاً — يطابق DECISION-009 Rubric 6 + DECISION-008 "المكتبة تكبر ليست مؤشر منتج"
 6) يثبت نمو تدريجي — 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف per DECISION-008 — P-13 يبقى CONFIRMED
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
-- A) Admin-only Manual: حمدان يسجل 300-500 بنفسه — مرفوض (بطيء جدًا، غير عملي) — per DECISION-011
-- B) Open from Day 1 بلا قيود: مرفوض (جودة متغيرة + لا حماية قبل الإطلاق) — per DECISION-011
-- C) Hybrid Sourcing + Queue: مرفوض (Queue يبطئ النمو — حمدان يرفع بنفسه أولًا) — per DECISION-011 — كان PROPOSED في Topic PD-05 لكنه رُفض كـ Queue
+- A) يدوي بواسطة الإدارة فقط: حمدان يسجل 300-500 بنفسه — مرفوض (بطيء جدًا، غير عملي) — per DECISION-011
+- B) مفتوح من اليوم الأول بلا قيود: مرفوض (جودة متغيرة + لا حماية قبل الإطلاق) — per DECISION-011
+- C) توريد هجين مع قائمة انتظار: مرفوض (Queue يبطئ النمو — حمدان يرفع بنفسه أولًا) — per DECISION-011 — كان PROPOSED في الموضوع PD-05 لكنه رُفض كـ Queue
 
-**Impact:**
+**الأثر:**
 
-- PD-05 CLOSED — Stage 3 PD-05 CLOSED
+- PD-05 CLOSED — المرحلة 3 PD-05 CLOSED
 - P-18 يُعدّل جزئيًا: Arena-Agent يبني + ينشر، لا يرفع محتوى — P-18 Modified → P-26
 - P-13 300-500 يبقى CONFIRMED — Target إطلاق
 - DECISION-009 Rubric 6 يبقى — يُطبق على كل لقطة من حمدان
-- DECISION-010 Report Button يبقى — يحمي بعد النشر
-- يفتح: PD-06 Library Size Details (كيف تُطبق Rubric على 300-500؟ كيف يتم التنوع؟) + PD-07 Duration + PD-08 Aspect
-- Content Sourcing Plan اقتراح 1: من أين نأتي بـ300-500؟ — حُسم: لقطات قصيرة من مواقع التواصل (يوتيوب/تيك توك/إنستغرام) — ليست ذاتية — قص مناسب فقط — منصة حرة لا حقوق — Rights Stage 8
+- DECISION-010 زر الإبلاغ يبقى — يحمي بعد النشر
+- يفتح: PD-06 المكتبة Size التفاصيل (كيف تُطبق Rubric على 300-500؟ كيف يتم التنوع؟) + PD-07 المدة + PD-08 الأبعاد
+- المحتوى Sourcing Plan اقتراح 1: من أين نأتي بـ300-500؟ — حُسم: لقطات قصيرة من مواقع التواصل (يوتيوب/تيك توك/إنستغرام) — ليست ذاتية — قص مناسب فقط — منصة حرة لا حقوق — Rights المرحلة 8
 - Submissions Timing: blur + "قريبًا" قبل الإطلاق — حذف كود بسيط عند الإطلاق → يعمل — مفتوحة بعد الإطلاق
 
-**Stage:** Stage 3 — PD-05 — CLOSED — DECISION-011 ACCEPTED 2026-09-14 — NEXT PD-06 Library Size Details
+**المرحلة:** المرحلة 3 — PD-05 — CLOSED — DECISION-011 ACCEPTED 2026-09-14 — NEXT PD-06 المكتبة Size التفاصيل
 
-**Evidence:** DECISION-007 Value, DECISION-008 Audience/Signals/Trial Phase, DECISION-009 Rubric 6, DECISION-010 Report Button, P-13 300-500 Target, P-18 Trial Phase old, P-24 حذف قانوني → Stage8, Recent Axis C زر (+) يظهر للجميع, CONFLICT-038 Pipeline, اقتراح1 Content Sourcing Plan
+**الأدلة:** DECISION-007 Value, DECISION-008 Audience/Signals/Trial Phase, DECISION-009 Rubric 6, DECISION-010 زر الإبلاغ, P-13 300-500 Target, P-18 Trial Phase old, P-24 حذف قانوني → المرحلة8, Recent Axis C زر (+) يظهر للجميع, CONFLICT-038 مسار المعالجة, اقتراح1 المحتوى Sourcing Plan
 
 ---
 
-## Topic 6 — PD-05 — CLOSED — DECISION-011 ACCEPTED — Stage 3
+## الموضوع 6 — PD-05 — CLOSED — DECISION-011 ACCEPTED — المرحلة 3
 
-- Source: لقطات قصيرة من مواقع التواصل (يوتيوب/تيك توك/إنستغرام) — ليست ذاتية — قص مناسب فقط — منصة حرة لا حقوق — YemReact منصة رياكشنات ليست تجارة
+- المصدر: لقطات قصيرة من مواقع التواصل (يوتيوب/تيك توك/إنستغرام) — ليست ذاتية — قص مناسب فقط — منصة حرة لا حقوق — YemReact منصة رياكشنات ليست تجارة
 - Who Uploads: Arena-Agent يبني النظام كاملًا (كود+بنية+اختبار+BUG-1+نشر) — حمدان بعد اكتمال البناء والنشر → يرفع 300-500 بنفسه — Arena-Agent لا يرفع محتوى — فقط يجهّز — يُعدّل P-18 جزئيًا
 - Submissions Timing: قبل الإطلاق زر (+) مقفل فعليًا blur + "قريبًا" — عند الإطلاق حذف كود بسيط → يعمل — بعد الإطلاق مفتوحة من أول إطلاق — حماية الجودة
-- Rights: منصة حرة لا حقوق — Report Button DECISION-010 يحمي بعد النشر — Legal كامل Stage8 Terms+Privacy+Takedown+Content Policy
-- Quality/Speed: لا يهم — التنوع والتغطية أهم — Rubric 6 يُطبق
+- Rights: منصة حرة لا حقوق — زر الإبلاغ DECISION-010 يحمي بعد النشر — Legal كامل المرحلة8 Terms+الخصوصية+Takedown+المحتوى Policy
+- الجودة/Speed: لا يهم — التنوع والتغطية أهم — Rubric 6 يُطبق
 - نمو تدريجي: 300-500 خطوة إطلاق بعدها نمو تدريجي بدون توقف — "المكتبة تكبر" ليست مؤشر منتج
-- REJECTED: A Admin-only Manual بطيء غير عملي + B Open from Day1 بلا قيود جودة متغيرة + C Hybrid Sourcing+Queue Queue يبطئ النمو
+- REJECTED: A يدوي بواسطة الإدارة فقط بطيء غير عملي + B مفتوح from Day1 بلا قيود جودة متغيرة + C Hybrid Sourcing+Queue Queue يبطئ النمو
 - P-18 Modified: Arena-Agent يبني ويجهّز وينشر — حمدان يرفع 300-500 — P-26
-- NEXT: PD-06 Library Size Details — كيف تُطبق Rubric على 300-500؟ كيف يتم التنوع؟
+- NEXT: PD-06 المكتبة Size التفاصيل — كيف تُطبق Rubric على 300-500؟ كيف يتم التنوع؟
 
-## DECISION-012 — Video Duration — ACCEPTED — Stage 3 — PD-07
+## DECISION-012 — مدة الفيديو — ACCEPTED — المرحلة 3 — PD-07
 
-- **Status:** ACCEPTED — CLOSED — PD-07 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-14 — Stage 3 — PD-07 Video Duration
-- **Topic:** ما هي المدة المسموحة للرياكشن؟
+- **الحالة:** ACCEPTED — CLOSED — PD-07 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-14 — المرحلة 3 — PD-07 مدة الفيديو
+- **الموضوع:** ما هي المدة المسموحة للرياكشن؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
+- **السابق:**
   - VERSION DRIFT — CONFLICT-020
   - S10/S06/S01: 2-8s strict linked to concept — Reaction = مثل شعبي رقمي كلمة بصرية جاهزة — أول إطار = بداية
   - S01 note: up to 60s flexible note — not fixed
   - S09 T-04: no limit in code — Media pipeline local validate MIME/size/magic bytes only — durationMs NULL 12 seed — DB Reaction.durationMs NULL — no duration limit
-  - S08 Open Question: Video Duration 2-8s vs 60s — High impact — affects identity, rubric, performance, storage cost — OPEN
+  - S08 مفتوح Question: مدة الفيديو 2-8s vs 60s — مرتفع impact — affects identity, rubric, performance, storage cost — OPEN
   - S09 T-05: Media in production blocked — no ffmpeg on Vercel — LocalStorage ephemeral — body limit 4.5MB vs 80MB — 60s heavier than 8s
   - PD-07 كان OPEN — CONFLICT-020 — HISTORY + EVIDENCE done 2026-09-14
 
-- **New:**
+- **الجديد:**
 
   ```
   1. النطاق:
@@ -932,7 +932,7 @@
   - وصف واضح + ذكر المدة الفعلية [XX] + ذكر الحد 2s-60s
   - اقتراح الحل (القص)
   - زر واحد بسيط [حسناً]
-  - RTL + عربي + متوافق مع Brand v1.0 LOCKED (B-01 to B-07)
+  - RTL + عربي + متوافق مع العلامة v1.0 LOCKED (B-01 to B-07)
   - UX محترمة — ليست رسالة تقنية
 
   4. عرض الحد قبل الرفع:
@@ -959,13 +959,13 @@
   8. التوافق:
   - P-04 Video Intro/Outro Bumper REJECTED — أول إطار = بداية الرياكشن — متوافق مع 60s — أول إطار = بداية بغض النظر عن المدة
   - P-20 Rubric 6 — المدة حد تقني منفصل — لا يُضاف للمعايير — "نظافة فنية" تُطبّق على كل لقطة بغض النظر عن المدة
-  - P-25 Pipeline DECISION-011 — لقطات قصيرة من مواقع التواصل — القص المناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
-  - P-13 Library Size 300-500 — 60s × 300-500 أثقل من 8s — لكن لا يمنع الإطلاق — يُراقب Storage/Bandwidth/Processing cost
+  - P-25 مسار المعالجة DECISION-011 — لقطات قصيرة من مواقع التواصل — القص المناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
+  - P-13 المكتبة Size 300-500 — 60s × 300-500 أثقل من 8s — لكن لا يمنع الإطلاق — يُراقب Storage/Bandwidth/Processing cost
   ```
 
-**Reason:**
+**السبب:**
 
-1) يتوافق مع DECISION-011 Pipeline — Source لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — ليست ذاتية — قص مناسب فقط — لا فيديوهات كاملة — منصة حرة لا حقوق — YemReact منصة رياكشنات ليست تجارة — محتوى لقطة قصيرة عشوائية — "أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني" — 2-60s يحقق "ثواني" + "قصيرة" + "قص مناسب"
+1) يتوافق مع DECISION-011 مسار المعالجة — المصدر لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — ليست ذاتية — قص مناسب فقط — لا فيديوهات كاملة — منصة حرة لا حقوق — YemReact منصة رياكشنات ليست تجارة — محتوى لقطة قصيرة عشوائية — "أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني" — 2-60s يحقق "ثواني" + "قصيرة" + "قص مناسب"
 2) يحل VERSION DRIFT + CONFLICT-020 — S10/S06/S01 2-8s strict vs S01 note up to 60s vs S09 T-04 no limit — الآن 2-60s CONFIRMED hard limits
 3) الحد 60s يحمي:
    - Storage — 60s × 300-500 أثقل من 8s — لكن لا يمنع الإطلاق
@@ -976,72 +976,72 @@
    - مقاطع فارغة — 0-1s بلا معنى
    - GIFs بلا معنى — أقل من 2s ليست رياكشن
    - أخطاء رفع — ملف تالف
-5) Modal يمنح تجربة UX محترمة — ليست رسالة تقنية — وصف واضح + ذكر المدة الفعلية [XX] + ذكر الحد + اقتراح الحل (القص) + زر واحد بسيط — RTL + عربي + متوافق Brand v1.0 — يظهر في SubmissionForm + AdminForm — سطر "المدة: من 2s حتى 60s" يظهر دائماً قبل الرفع — ليس tooltip
+5) Modal يمنح تجربة UX محترمة — ليست رسالة تقنية — وصف واضح + ذكر المدة الفعلية [XX] + ذكر الحد + اقتراح الحل (القص) + زر واحد بسيط — RTL + عربي + متوافق العلامة v1.0 — يظهر في SubmissionForm + AdminForm — سطر "المدة: من 2s حتى 60s" يظهر دائماً قبل الرفع — ليس tooltip
 6) "هل هي رياكشن؟" كمعيار قبول — يسمح بمرونة إبداعية — لقطة 45s مقبولة إذا كانت رياكشن — Rubric 6 هو الفيصل — "نظافة فنية" + "جاهز للاستخدام" — لا نحكم بالمدة بل بالمحتوى
 7) قابلية المراجعة — الحد 60s قابل للتعديل لاحقاً بقرار جديد — إذا احتجنا 90s بعد سنة → PD جديد — لا نغلق الباب — revisable
 8) يتوافق مع P-04 — أول إطار = بداية الرياكشن بغض النظر عن المدة — 60s لا تعني Intro/Outro Bumper — REJECTED يبقى
 9) يتوافق مع P-20 Rubric 6 — المدة حد تقني منفصل — لا يُضاف للمعايير — "نظافة فنية" تُطبّق على كل لقطة بغض النظر عن المدة — وضوح كامل + صوت نظيف + صورة نقية + أول إطار=بداية + لا Bumper/لوجو غريب — كلها مستقلة عن المدة
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - A) 2-8s strict linked to concept — REJECTED per DECISION-012 — 60s مقبول كرياكشن إذا كان "هل هي رياكشن؟" — 2-8s كان PROPOSED في S10/S06/S01 لكنه ضيق — لا يغطي لقطات قصيرة عشوائية مثل Pinterest — REJECTED
 - B) up to 60s بدون حد أدنى — REJECTED — 2s مطلوب لمنع مقاطع فارغة/GIFs بلا معنى — REJECTED
 - D) لا حد صارم — توجيه فقط عبر Rubric — REJECTED per DECISION-012 — الحد صارم + رفض تلقائي + modal — لا توجيه فقط — نحتاج حد تقني يحمي Storage/Bandwidth/Processing + يمنع فيديوهات كاملة — REJECTED
 
-**Impact:**
+**الأثر:**
 
-- PD-07 CLOSED — Stage 3 PD-07 CLOSED — DECISION-012 ACCEPTED 2026-09-14 — 58 → 60 facts
-- P-27 NEW: Video Duration 2-60s + auto-reject >60s/<2s + modal rejection + display limit in forms + revisable
-- P-28 NEW: Reaction Criterion vs Duration — "هل هي رياكشن؟" وليس "كم مدتها؟" — لقطة 45s مقبولة إذا كانت رياكشن — Rubric 6 هو الفيصل
+- PD-07 CLOSED — المرحلة 3 PD-07 CLOSED — DECISION-012 ACCEPTED 2026-09-14 — 58 → 60 facts
+- P-27 NEW: مدة الفيديو 2-60s + auto-reject >60s/<2s + modal rejection + display limit in forms + revisable
+- P-28 NEW: Reaction Criterion vs المدة — "هل هي رياكشن؟" وليس "كم مدتها؟" — لقطة 45s مقبولة إذا كانت رياكشن — Rubric 6 هو الفيصل
 - P-20 Rubric 6: المدة حد تقني منفصل — لا يُضاف للمعايير — "نظافة فنية" تُطبّق بغض النظر عن المدة
 - P-04 Video Intro/Outro Bumper REJECTED: متوافق — أول إطار = بداية الرياكشن بغض النظر عن المدة — 60s لا تعني Bumper
-- P-25 Pipeline DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
-- P-13 Library Size 300-500: 60s × 300-500 أثقل لكن لا يمنع الإطلاق — يُراقب
-- Technical Stage 7: MediaService.validate — إضافة الحد 2s-60s + auto-reject — modal واضح ليس error تقني — معالجة ffmpeg لا تغيير (يدعم 60s) — Storage 60s × 300-500 قد يكون أثقل لكن لا يمنع الإطلاق — T-04 CURRENT local + T-05 blocked production
+- P-25 مسار المعالجة DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — 2-60s يحقق "قصيرة" + "قص مناسب"
+- P-13 المكتبة Size 300-500: 60s × 300-500 أثقل لكن لا يمنع الإطلاق — يُراقب
+- التقني المرحلة 7: MediaService.validate — إضافة الحد 2s-60s + auto-reject — modal واضح ليس error تقني — معالجة ffmpeg لا تغيير (يدعم 60s) — Storage 60s × 300-500 قد يكون أثقل لكن لا يمنع الإطلاق — T-04 CURRENT local + T-05 blocked production
 - YEMREACT-HISTORICAL-NOT-CURRENT.md: VD-07 Video duration 2-8s strict → HISTORICAL CONFIRMED as old — S01 note up to 60s → CONFIRMED as new — DECISION-012
-- NEXT: PD-08 Video Aspect — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — PD-06 Library Size thresholds 30-50 vs 150-300 SKIPPED — حُسم في DECISION-007 = 300-500 CONFIRMED
+- NEXT: PD-08 Video الأبعاد — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — PD-06 المكتبة Size thresholds 30-50 vs 150-300 SKIPPED — حُسم في DECISION-007 = 300-500 CONFIRMED
 
-**Stage:** Stage 3 — PD-07 — CLOSED — DECISION-012 ACCEPTED 2026-09-14 — NEXT PD-08 Video Aspect
+**المرحلة:** المرحلة 3 — PD-07 — CLOSED — DECISION-012 ACCEPTED 2026-09-14 — NEXT PD-08 Video الأبعاد
 
-**Evidence:** S10 Brand v1.0 2-8s strict, S06 Content pipeline 8 steps, S01 Taxonomy clip system, S09 T-04 no limit + T-03 durationMs NULL + T-05 blocked, S08 CONFLICT-020 VERSION DRIFT, DECISION-011 Pipeline لقطات قصيرة عشوائية, DECISION-009 Rubric 6 نظافة فنية, P-04 Bumper REJECTED, P-13 300-500 Target, CORRECTION duration NOT 8s max up to 60s max, Note "أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني"
+**الأدلة:** S10 العلامة v1.0 2-8s strict, S06 المحتوى pipeline 8 steps, S01 Taxonomy clip system, S09 T-04 no limit + T-03 durationMs NULL + T-05 blocked, S08 CONFLICT-020 VERSION DRIFT, DECISION-011 مسار المعالجة لقطات قصيرة عشوائية, DECISION-009 Rubric 6 نظافة فنية, P-04 Bumper REJECTED, P-13 300-500 Target, CORRECTION duration NOT 8s max up to 60s max, Note "أي لقطة عشوائية مثل الرياكشنات في بنترست — أي لقطة ثواني"
 
 ---
 
-## Topic 7 — PD-07 — CLOSED — DECISION-012 ACCEPTED — Stage 3
+## الموضوع 7 — PD-07 — CLOSED — DECISION-012 ACCEPTED — المرحلة 3
 
-- Video Duration: 2-60s — الحد الأدنى 2s — الحد الأقصى 60s — المرونة كاملة 2s→60s — أي لقطة ثواني عشوائية مثل Pinterest
+- مدة الفيديو: 2-60s — الحد الأدنى 2s — الحد الأقصى 60s — المرونة كاملة 2s→60s — أي لقطة ثواني عشوائية مثل Pinterest
 - رفض تلقائي: >60s → رفض — <2s → رفض — للجميع مستخدم+أدمن لا استثناء — hard limits
-- طريقة الرفض: Modal ليس error تقني — ⚠️ المدة خارج النطاق المسموح — المقطع مدته [XX] ثانية — المدة المسموحة من 2s إلى 60s — يرجى قص المقطع ثم المحاولة — [حسناً] — RTL عربي Brand v1.0 — وصف واضح + مدة فعلية + حد + اقتراح حل
+- طريقة الرفض: Modal ليس error تقني — ⚠️ المدة خارج النطاق المسموح — المقطع مدته [XX] ثانية — المدة المسموحة من 2s إلى 60s — يرجى قص المقطع ثم المحاولة — [حسناً] — RTL عربي العلامة v1.0 — وصف واضح + مدة فعلية + حد + اقتراح حل
 - عرض الحد قبل الرفع: SubmissionForm + AdminForm سطر واضح "المدة: من 2s حتى 60s" يظهر دائماً ليس tooltip
 - معيار القبول: "هل هي رياكشن؟" وليس "كم مدتها؟" — لقطة 45s مقبولة إذا كانت رياكشن — Rubric 6 هو الفيصل — 60s لا تعني فيديو كامل — لا فيديوهات كاملة per DECISION-011
 - الصور: مستثناة تماماً — validation المدة للفيديو فقط — الصور حجم فقط
 - قابلية المراجعة: 60s قابل للتعديل لاحقاً بقرار جديد — 90s بعد سنة → PD جديد — لا نغلق الباب
-- التوافق: P-04 Bumper REJECTED متوافق أول إطار=بداية بغض النظر عن المدة — P-20 Rubric 6 المدة حد تقني منفصل لا يُضاف — P-25 Pipeline متوافق قصيرة+قص مناسب — P-13 300-500 أثقل لكن لا يمنع
+- التوافق: P-04 Bumper REJECTED متوافق أول إطار=بداية بغض النظر عن المدة — P-20 Rubric 6 المدة حد تقني منفصل لا يُضاف — P-25 مسار المعالجة متوافق قصيرة+قص مناسب — P-13 300-500 أثقل لكن لا يمنع
 - REJECTED: A 2-8s strict ضيق — B up to 60s بدون حد أدنى يسمح فارغ — D لا حد صارم توجيه فقط لا يحمي Storage
-- P-27 Video Duration + P-28 Reaction Criterion — 58 → 60 facts — Stage 3 PD-07 CLOSED
-- NEXT: PD-08 Video Aspect — HISTORY + EVIDENCE فقط — PD-06 SKIPPED حُسم في DECISION-007 300-500
+- P-27 مدة الفيديو + P-28 Reaction Criterion — 58 → 60 facts — المرحلة 3 PD-07 CLOSED
+- NEXT: PD-08 Video الأبعاد — HISTORY + EVIDENCE فقط — PD-06 SKIPPED حُسم في DECISION-007 300-500
 
-## DECISION-013 — Aspect Ratio — ACCEPTED — Stage 3 — PD-08
+## DECISION-013 — نسبة أبعاد العرض — ACCEPTED — المرحلة 3 — PD-08
 
-- **Status:** ACCEPTED — CLOSED — PD-08 CLOSED — CONFLICT-021 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-14 — Stage 3 — PD-08 Video Aspect
-- **Topic:** ما هو المقاس المسموح للفيديو؟
+- **الحالة:** ACCEPTED — CLOSED — PD-08 CLOSED — CONFLICT-021 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-14 — المرحلة 3 — PD-08 Video الأبعاد
+- **الموضوع:** ما هو المقاس المسموح للفيديو؟
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
+- **السابق:**
   - VERSION DRIFT — CONFLICT-021
   - S10/S06/S01: 9:16 primary + 1:1 secondary — clip system — Overlays 9:16 + 1:1 + Safe Area Guides x4 Default/Mirrored ×2
   - S01 note: not fixed size — flexible note
   - S09 T-04: no aspect validation in code — MediaService.validate MIME/size/magic bytes only — ffprobe reads width/height but no reject — ffmpeg watermark w=iw*0.14 works on any aspect — thumbnail scale=480:-2 keeps ratio
-  - S08 Open Question: Video Aspect 9:16+1:1 vs any size — affects Brand, Overlays, Watermark, Safe Area, Masonry Grid — OPEN
+  - S08 مفتوح Question: Video الأبعاد 9:16+1:1 vs any size — affects العلامة, Overlays, العلامة المائية, Safe Area, شبكة Masonry — OPEN
   - S09 T-05 blocked production — no ffmpeg on Vercel — MediaAsset 0 prod
   - PD-08 كان OPEN — CONFLICT-021 — HISTORY + EVIDENCE done 2026-09-14
-  - DECISION-011 Pipeline: Source لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — لا يهم المصدر — تعارض جديد: يوتيوب 16:9 vs Brand 9:16 primary
-  - DECISION-012 Duration 2-60s + auto-reject + modal + Reaction Criterion "هل هي رياكشن؟" — ACCEPTED
+  - DECISION-011 مسار المعالجة: المصدر لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — لا يهم المصدر — تعارض جديد: يوتيوب 16:9 vs العلامة 9:16 primary
+  - DECISION-012 المدة 2-60s + auto-reject + modal + Reaction Criterion "هل هي رياكشن؟" — ACCEPTED
 
-- **New:**
+- **الجديد:**
 
   ```
   1. المقاس:
@@ -1061,15 +1061,15 @@
   - نأخذ الرياكشن بأي مقاس يكون
   - لا نقص حسب المقاس — نقبل كما هو — لا نقص 16:9 لـ 9:16
 
-  4. Watermark + Qussasa:
+  4. العلامة المائية + Qussasa:
   - تطبيق ديناميكي على أي مقاس
-  - Watermark: نسبة من عرض الفيديو (14% تقنيًا حاليًا — CONFLICT-019 يُحل في Stage 4/7 — 11% vs 14%)
+  - العلامة المائية: نسبة من عرض الفيديو (14% تقنيًا حاليًا — CONFLICT-019 يُحل في المرحلة 4/7 — 11% vs 14%)
   - Qussasa: في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored
   - يعملان على 9:16, 1:1, 16:9, 4:5 — بغض النظر عن المقاس — scale2ref يحافظ على النسبة
 
   5. حد صارم أم توجيه:
   - توجيه فقط — Rubric 6 يقرر — P-20 نظافة فنية تشمل الآن "بدون فراغ أسود"
-  - لا رفض تلقائي على المقاس (بخلاف Duration 2-60s hard limits)
+  - لا رفض تلقائي على المقاس (بخلاف المدة 2-60s hard limits)
   - إذا كان المقاس غريبًا أو غير مناسب — Rubric 6 (نظافة فنية) يقرر
   - القاعدة: "هل هي رياكشن؟" — وليس "ما مقاسها؟" — P-30
 
@@ -1079,295 +1079,295 @@
   - لا قيد فراغ أسود على الصور (الصور بطبيعتها لا تمتد)
   - Rubric 6 يُطبّق (نظافة فنية — صورة نقية) — P-02 Video+Image equal
 
-  7. التفاصيل المؤجلة — Stage 4 + Stage 7:
+  7. التفاصيل المؤجلة — المرحلة 4 + المرحلة 7:
   - كيفية تطبيق "بدون فراغ أسود" تقنيًا:
     - Option A: Crop — نأخذ مركز الفيديو ونملأ البطاقة
     - Option B: Scale + Pad — نُوسّع الفيديو ونضيف padding
-    - Option C: Masonry يتكيف مع المقاس الأصلي — لا crop ولا pad — Pinterest-like
-  - Qussasa في الزاوية: يحتاج مراجعة لـ 16:9 (الزاوية مختلفة؟) — Stage 4
-  - Safe Area Guides لكل مقاس: يحتاج تصميم — Stage 4 — Brand v1.0 Safe Area لـ 9:16 فقط (أعلى 6% أسفل 20% يمين 14% يسار 6%)
-  - Overlays جديدة: إذا احتجنا لـ 16:9/4:5/3:4 — Stage 4 — الحالية 9:16+1:1 تبقى كمرجع بصري ليست حد
-  - ffmpeg watermark: مراجعة لـ "بدون فراغ أسود" — aspect fill vs fit — Stage 7
+    - Option C: Masonry يتكيف مع المقاس الأصلي — لا crop ولا pad — على نمط Pinterest
+  - Qussasa في الزاوية: يحتاج مراجعة لـ 16:9 (الزاوية مختلفة؟) — المرحلة 4
+  - Safe Area Guides لكل مقاس: يحتاج تصميم — المرحلة 4 — العلامة v1.0 Safe Area لـ 9:16 فقط (أعلى 6% أسفل 20% يمين 14% يسار 6%)
+  - Overlays جديدة: إذا احتجنا لـ 16:9/4:5/3:4 — المرحلة 4 — الحالية 9:16+1:1 تبقى كمرجع بصري ليست حد
+  - ffmpeg watermark: مراجعة لـ "بدون فراغ أسود" — aspect fill vs fit — المرحلة 7
 
   8. التوافق:
   - P-04 Bumper REJECTED — أول إطار=بداية بغض النظر عن المقاس — متوافق
   - P-20 Rubric 6 — نظافة فنية تشمل الآن "بدون فراغ أسود" — P-20 UPDATED
-  - P-27 Duration 2-60s — متوافق — لا تعارض — حد تقني للمدة + توجيه للمقاس
-  - P-25 Pipeline — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — أي مقاس يحقق "قصيرة" + "قص مناسب"
-  - P-13 Library Size 300-500 — أي مقاس × 300-500 — لا يمنع الإطلاق
-  - B-04 Qussasa + B-07 Watermark LOCKED concept — تطبيق ديناميكي — متوافق
-  - CONFLICT-019 Watermark 11% vs 14% — لم يُحل بعد — يبقى لـ Stage 4/7 — PD-08 لم يحسمه
+  - P-27 المدة 2-60s — متوافق — لا تعارض — حد تقني للمدة + توجيه للمقاس
+  - P-25 مسار المعالجة — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — أي مقاس يحقق "قصيرة" + "قص مناسب"
+  - P-13 المكتبة Size 300-500 — أي مقاس × 300-500 — لا يمنع الإطلاق
+  - B-04 Qussasa + B-07 العلامة المائية LOCKED concept — تطبيق ديناميكي — متوافق
+  - CONFLICT-019 العلامة المائية 11% vs 14% — لم يُحل بعد — يبقى لـ المرحلة 4/7 — PD-08 لم يحسمه
   ```
 
-**Reason:**
+**السبب:**
 
-1) يتوافق مع DECISION-011 Pipeline — Source لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — ليست ذاتية — قص مناسب فقط — لا فيديوهات كاملة — منصة حرة — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — أي مقاس مسموح يحقق "لقطات عشوائية من مصادر متعددة المقاسات" — لا نقص حسب المقاس
-2) يتوافق مع DECISION-012 Duration — معيار "هل هي رياكشن؟" وليس "كم مدتها؟" — الآن "هل هي رياكشن؟" وليس "ما مقاسها؟" — مرونة إبداعية — Rubric 6 هو الفيصل — 60s مقبولة إذا كانت رياكشن + أي مقاس مقبول إذا كان رياكشن
-3) Pinterest-like Masonry = مرونة مقاسات — الشكل الأساسي — Masonry Grid يعرض أي مقاس — 9:16, 1:1, 4:5, 3:4, 16:9 — كلها مقبولة في Pinterest — YemReact presentation = Pinterest-like visual only — P-08
-4) رفض الحد الصارم = حرية إبداعية أكبر — لا رفض تلقائي على المقاس — توجيه فقط — Rubric 6 يقرر — إذا كان المقاس غريبًا أو غير مناسب — نظافة فنية — يختلف عن Duration 2-60s hard limits الذي يحمي Storage/Bandwidth/Processing — المقاس لا يحتاج حماية بنفس الدرجة
-5) "بدون فراغ أسود" = تجربة بصرية نظيفة — لا letterboxing + لا pillarboxing — الفيديو يملأ الإطار — توجيه — ليس رفض تقني — يضاف لـ P-20 نظافة فنية — يحل مشكلة 16:9 في بطاقة 9:16 — يجب أن يملأها (crop أو scale) — Stage 4/7 يقرر كيفية التطبيق تقنيًا
-6) Watermark + Qussasa ديناميكيان = لا حاجة لـ Overlays جديدة لكل مقاس — w=iw*0.14 نسبة من عرض الفيديو — scale2ref يحافظ على النسبة — overlay (W-w-16:H-h-16) أسفل-يمين — يعمل على أي مقاس — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — B-04 + B-07 LOCKED concept — متوافق — Overlays الحالية 9:16+1:1 تبقى كمرجع بصري ليست حد
+1) يتوافق مع DECISION-011 مسار المعالجة — المصدر لقطات قصيرة من مواقع التواصل يوتيوب/تيك توك/إنستغرام — ليست ذاتية — قص مناسب فقط — لا فيديوهات كاملة — منصة حرة — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — أي مقاس مسموح يحقق "لقطات عشوائية من مصادر متعددة المقاسات" — لا نقص حسب المقاس
+2) يتوافق مع DECISION-012 المدة — معيار "هل هي رياكشن؟" وليس "كم مدتها؟" — الآن "هل هي رياكشن؟" وليس "ما مقاسها؟" — مرونة إبداعية — Rubric 6 هو الفيصل — 60s مقبولة إذا كانت رياكشن + أي مقاس مقبول إذا كان رياكشن
+3) شبكة Masonry على نمط Pinterest = مرونة مقاسات — الشكل الأساسي — شبكة Masonry يعرض أي مقاس — 9:16, 1:1, 4:5, 3:4, 16:9 — كلها مقبولة في Pinterest — YemReact presentation = على نمط Pinterest بصري فقط — P-08
+4) رفض الحد الصارم = حرية إبداعية أكبر — لا رفض تلقائي على المقاس — توجيه فقط — Rubric 6 يقرر — إذا كان المقاس غريبًا أو غير مناسب — نظافة فنية — يختلف عن المدة 2-60s hard limits الذي يحمي Storage/Bandwidth/Processing — المقاس لا يحتاج حماية بنفس الدرجة
+5) "بدون فراغ أسود" = تجربة بصرية نظيفة — لا letterboxing + لا pillarboxing — الفيديو يملأ الإطار — توجيه — ليس رفض تقني — يضاف لـ P-20 نظافة فنية — يحل مشكلة 16:9 في بطاقة 9:16 — يجب أن يملأها (crop أو scale) — المرحلة 4/7 يقرر كيفية التطبيق تقنيًا
+6) العلامة المائية + Qussasa ديناميكيان = لا حاجة لـ Overlays جديدة لكل مقاس — w=iw*0.14 نسبة من عرض الفيديو — scale2ref يحافظ على النسبة — overlay (W-w-16:H-h-16) أسفل-يمين — يعمل على أي مقاس — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — B-04 + B-07 LOCKED concept — متوافق — Overlays الحالية 9:16+1:1 تبقى كمرجع بصري ليست حد
 7) الصور أكثر مرونة = Pinterest يقبل أي مقاس للصور — DECISION-002 Video+Image equal — لكن الصور بطبيعتها لا تمتد — لا قيد فراغ أسود على الصور — Rubric 6 صورة نقية — أكثر مرونة
 8) يحل CONFLICT-021 — 9:16+1:1 vs not fixed size — VERSION DRIFT — الآن أي مقاس مسموح + لا فراغ أسود + توجيه فقط — CONFLICT-021 CLOSED
-9) يحل تعارض جديد بعد DECISION-011 — يوتيوب 16:9 vs Brand 9:16 primary — الآن أي مقاس مقبول — لا نقص 16:9 لـ 9:16 — يفقد محتوى — REJECTED قص 16:9 لـ 9:16
+9) يحل تعارض جديد بعد DECISION-011 — يوتيوب 16:9 vs العلامة 9:16 primary — الآن أي مقاس مقبول — لا نقص 16:9 لـ 9:16 — يفقد محتوى — REJECTED قص 16:9 لـ 9:16
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - B) 9:16+1:1+4:5 فقط — REJECTED per DECISION-013 — نريد مرونة كاملة — أي مقاس مسموح — لا نحدد 3 فقط — REJECTED
 - C) 9:16+1:1 فقط (S10 الأصلي) — REJECTED per DECISION-013 — قيد على التنوع — S10 كان PROPOSED لكنه ضيق — لا يغطي يوتيوب 16:9 — REJECTED
 - D) 9:16 فقط — REJECTED per DECISION-013 — قيد صارم — REJECTED
 - B) قص 16:9 لـ 9:16 — REJECTED per DECISION-013 — يفقد محتوى — نأخذ الرياكشن بأي مقاس يكون — لا نقص حسب المقاس — REJECTED
-- C) نمط موحد على كل مقاس — REJECTED per DECISION-013 — نريد ديناميكية — Watermark + Qussasa ديناميكيان — REJECTED
-- A) رفض تقني (مثل Duration) — REJECTED per DECISION-013 — توجيه فقط — لا رفض تلقائي على المقاس — يختلف عن Duration 2-60s — المقاس توجيه فقط Rubric 6 يقرر — REJECTED
+- C) نمط موحد على كل مقاس — REJECTED per DECISION-013 — نريد ديناميكية — العلامة المائية + Qussasa ديناميكيان — REJECTED
+- A) رفض تقني (مثل المدة) — REJECTED per DECISION-013 — توجيه فقط — لا رفض تلقائي على المقاس — يختلف عن المدة 2-60s — المقاس توجيه فقط Rubric 6 يقرر — REJECTED
 
-**Impact:**
+**الأثر:**
 
-- PD-08 CLOSED — Stage 3 PD-08 CLOSED — CONFLICT-021 CLOSED — DECISION-013 ACCEPTED 2026-09-14 — 60 → 62 facts
-- P-29 NEW: Aspect Ratio — أي مقاس مسموح (9:16, 1:1, 16:9, 4:5, 3:4, أي مقاس) + لا حد تقني + لا رفض تلقائي + بدون فراغ أسود (no black bars — لا letterboxing + لا pillarboxing — يملأ الإطار) + توجيه فقط Rubric 6 يقرر + المصدر لا يهم + لا نقص حسب المقاس + Watermark+Qussasa ديناميكي + الصور أكثر مرونة أي مقاس
-- P-30 NEW: Aspect Criterion vs Size — "هل هي رياكشن؟" وليس "ما مقاسها؟" — Rubric 6 نظافة فنية تشمل "بدون فراغ أسود" — إذا كان المقاس غريبًا Rubric يقرر
+- PD-08 CLOSED — المرحلة 3 PD-08 CLOSED — CONFLICT-021 CLOSED — DECISION-013 ACCEPTED 2026-09-14 — 60 → 62 facts
+- P-29 NEW: نسبة أبعاد العرض — أي مقاس مسموح (9:16, 1:1, 16:9, 4:5, 3:4, أي مقاس) + لا حد تقني + لا رفض تلقائي + بدون فراغ أسود (no black bars — لا letterboxing + لا pillarboxing — يملأ الإطار) + توجيه فقط Rubric 6 يقرر + المصدر لا يهم + لا نقص حسب المقاس + العلامة المائية+Qussasa ديناميكي + الصور أكثر مرونة أي مقاس
+- P-30 NEW: الأبعاد Criterion vs Size — "هل هي رياكشن؟" وليس "ما مقاسها؟" — Rubric 6 نظافة فنية تشمل "بدون فراغ أسود" — إذا كان المقاس غريبًا Rubric يقرر
 - P-20 Rubric 6 UPDATED: نظافة فنية تشمل الآن "بدون فراغ أسود" — وضوح كامل + صوت نظيف + صورة نقية + أول إطار=بداية + لا Bumper/لوجو غريب + بدون فراغ أسود (لا letterboxing/pillarboxing) — لا يُضاف "المقاس" صريحًا كمعيار منفصل — Rubric 6 يقرر
 - P-04 Bumper REJECTED: متوافق — أول إطار=بداية بغض النظر عن المقاس — 60s + أي مقاس لا يعني Bumper
-- P-27 Duration 2-60s: متوافق — لا تعارض — حد صارم للمدة + توجيه للمقاس — 2-60s + أي مقاس
-- P-25 Pipeline DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — أي مقاس يحقق "قصيرة" + "قص مناسب" — يوتيوب 16:9 مقبول
-- P-13 Library Size 300-500: أي مقاس × 300-500 — لا يمنع الإطلاق
-- B-04 Qussasa + B-07 Watermark LOCKED concept: متوافق — تطبيق ديناميكي على أي مقاس — w=iw*0.14 — scale2ref — قاعدة قلب الكتلة
-- CONFLICT-019 Watermark 11% vs 14%: لم يُحل بعد — يبقى لـ Stage 4 (Experience) أو Stage 7 (Technical) — PD-08 لم يحسمه — VD-09 يبقى OPEN
-- CONFLICT-021 Video Aspect: يُغلق الآن — DECISION-013 يحسمه — 9:16+1:1 vs any size → أي مقاس مسموح + لا فراغ أسود — CLOSED
-- Overlays 9:16 + 1:1: تبقى كمرجع بصري — ليست حد — Stage 4 يقرر هل نحتاج Overlays جديدة لـ 16:9/4:5/3:4 — VD-08 HISTORICAL
-- Stage 4 (Experience): يُفتح — Safe Area Guides لكل مقاس + Overlays جديدة؟ + Qussasa في الزاوية مراجعة لـ 16:9 + كيفية تطبيق "بدون فراغ أسود" (Crop vs Scale+Pad vs Masonry يتكيف)
-- Stage 7 (Technical): MediaService.validate — لا يضيف فحص مقاس (لا حد صارم) — T-04 يبقى لا يفرض مقاس — ffmpeg watermark يحتاج مراجعة لـ "بدون فراغ أسود" (aspect fill vs fit) — T-04 CURRENT local
+- P-27 المدة 2-60s: متوافق — لا تعارض — حد صارم للمدة + توجيه للمقاس — 2-60s + أي مقاس
+- P-25 مسار المعالجة DECISION-011: متوافق — لقطات قصيرة من مواقع التواصل — قص مناسب فقط — لا فيديوهات كاملة — أي مقاس يحقق "قصيرة" + "قص مناسب" — يوتيوب 16:9 مقبول
+- P-13 المكتبة Size 300-500: أي مقاس × 300-500 — لا يمنع الإطلاق
+- B-04 Qussasa + B-07 العلامة المائية LOCKED concept: متوافق — تطبيق ديناميكي على أي مقاس — w=iw*0.14 — scale2ref — قاعدة قلب الكتلة
+- CONFLICT-019 العلامة المائية 11% vs 14%: لم يُحل بعد — يبقى لـ المرحلة 4 (Experience) أو المرحلة 7 (التقني) — PD-08 لم يحسمه — VD-09 يبقى OPEN
+- CONFLICT-021 Video الأبعاد: يُغلق الآن — DECISION-013 يحسمه — 9:16+1:1 vs any size → أي مقاس مسموح + لا فراغ أسود — CLOSED
+- Overlays 9:16 + 1:1: تبقى كمرجع بصري — ليست حد — المرحلة 4 يقرر هل نحتاج Overlays جديدة لـ 16:9/4:5/3:4 — VD-08 HISTORICAL
+- المرحلة 4 (Experience): يُفتح — Safe Area Guides لكل مقاس + Overlays جديدة؟ + Qussasa في الزاوية مراجعة لـ 16:9 + كيفية تطبيق "بدون فراغ أسود" (Crop vs Scale+Pad vs Masonry يتكيف)
+- المرحلة 7 (التقني): MediaService.validate — لا يضيف فحص مقاس (لا حد صارم) — T-04 يبقى لا يفرض مقاس — ffmpeg watermark يحتاج مراجعة لـ "بدون فراغ أسود" (aspect fill vs fit) — T-04 CURRENT local
 - NEXT: PD-09 Categories — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — لا تعارض مع PD-08
 
-**Stage:** Stage 3 — PD-08 — CLOSED — DECISION-013 ACCEPTED 2026-09-14 — NEXT PD-09 Categories — CONFLICT-021 CLOSED
+**المرحلة:** المرحلة 3 — PD-08 — CLOSED — DECISION-013 ACCEPTED 2026-09-14 — NEXT PD-09 Categories — CONFLICT-021 CLOSED
 
-**Evidence:** S10 Brand v1.0 LOCKED 9:16 Safe Area 6% top 20% bottom 14% right 6% left + Qussasa 6-15% + Watermark 9-15% double shadow, S06 Content Pipeline Overlays 9:16+1:1 + Safe Area Guides x4 + Step2 vertical vs S01 note not fixed size, S01 Asset Inventory clip system 9:16+1:1 vs note not fixed, S09 T-04 no aspect validation + ffprobe width/height no reject + ffmpeg watermark w=iw*0.14 + thumbnail scale=480:-2 keeps ratio + DB no aspect column, S08 CONFLICT-021 VERSION DRIFT 9:16+1:1 vs not fixed size NEEDS PRODUCT DECISION, DECISION-011 Pipeline يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 لقطات عشوائية قص مناسب, DECISION-012 Duration 2-60s + auto-reject + modal + Reaction Criterion هل هي رياكشن, P-04 Bumper REJECTED أول إطار=بداية, P-20 Rubric 6 نظافة فنية, P-02 Video+Image equal, B-04 Qussasa + B-07 Watermark LOCKED concept, CONFLICT-019 Watermark 11% vs 14% remains, CONFLICT-021 Video Aspect
+**الأدلة:** S10 العلامة v1.0 LOCKED 9:16 Safe Area 6% top 20% bottom 14% right 6% left + Qussasa 6-15% + العلامة المائية 9-15% double shadow, S06 المحتوى مسار المعالجة Overlays 9:16+1:1 + Safe Area Guides x4 + Step2 vertical vs S01 note not fixed size, S01 Asset Inventory clip system 9:16+1:1 vs note not fixed, S09 T-04 no aspect validation + ffprobe width/height no reject + ffmpeg watermark w=iw*0.14 + thumbnail scale=480:-2 keeps ratio + DB no aspect column, S08 CONFLICT-021 VERSION DRIFT 9:16+1:1 vs not fixed size NEEDS PRODUCT DECISION, DECISION-011 مسار المعالجة يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 لقطات عشوائية قص مناسب, DECISION-012 المدة 2-60s + auto-reject + modal + Reaction Criterion هل هي رياكشن, P-04 Bumper REJECTED أول إطار=بداية, P-20 Rubric 6 نظافة فنية, P-02 Video+Image equal, B-04 Qussasa + B-07 العلامة المائية LOCKED concept, CONFLICT-019 العلامة المائية 11% vs 14% remains, CONFLICT-021 Video الأبعاد
 
 ---
 
-## Topic 8 — PD-08 — CLOSED — DECISION-013 ACCEPTED — Stage 3 — CONFLICT-021 CLOSED
+## الموضوع 8 — PD-08 — CLOSED — DECISION-013 ACCEPTED — المرحلة 3 — CONFLICT-021 CLOSED
 
-- Aspect Ratio: أي مقاس مسموح — 9:16, 1:1, 16:9, 4:5, 3:4, أي مقاس آخر — لا حد تقني — لا رفض تلقائي — MediaService.validate لا يضيف فحص مقاس
+- نسبة أبعاد العرض: أي مقاس مسموح — 9:16, 1:1, 16:9, 4:5, 3:4, أي مقاس آخر — لا حد تقني — لا رفض تلقائي — MediaService.validate لا يضيف فحص مقاس
 - القيد الوحيد — بدون فراغ أسود: الفيديو يملأ الإطار — لا letterboxing (أشرطة سوداء أفقية) — لا pillarboxing (أشرطة سوداء عمودية) — إذا كان 16:9 في بطاقة 9:16 يجب أن يملأها (crop أو scale) — توجيه ليس رفض تقني — Rubric 6 يقرر — نظافة فنية تشمل "بدون فراغ أسود"
 - المصدر: لا يهم — يوتيوب 16:9 + تيك توك 9:16 + إنستغرام 1:1 و 4:5 — نأخذ الرياكشن بأي مقاس — لا نقص حسب المقاس — لا نقص 16:9 لـ 9:16 يفقد محتوى
-- Watermark + Qussasa: تطبيق ديناميكي على أي مقاس — Watermark نسبة من عرض الفيديو 14% تقنيًا — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — يعملان على 9:16,1:1,16:9,4:5 — لا حاجة Overlays جديدة لكل مقاس — Overlays الحالية 9:16+1:1 تبقى مرجع بصري ليست حد
-- حد صارم أم توجيه: توجيه فقط — Rubric 6 يقرر — لا رفض تلقائي على المقاس بخلاف Duration 2-60s — القاعدة "هل هي رياكشن؟" وليس "ما مقاسها؟" — P-30
+- العلامة المائية + Qussasa: تطبيق ديناميكي على أي مقاس — العلامة المائية نسبة من عرض الفيديو 14% تقنيًا — Qussasa في الزاوية دائمًا — قاعدة قلب الكتلة Default/Mirrored — يعملان على 9:16,1:1,16:9,4:5 — لا حاجة Overlays جديدة لكل مقاس — Overlays الحالية 9:16+1:1 تبقى مرجع بصري ليست حد
+- حد صارم أم توجيه: توجيه فقط — Rubric 6 يقرر — لا رفض تلقائي على المقاس بخلاف المدة 2-60s — القاعدة "هل هي رياكشن؟" وليس "ما مقاسها؟" — P-30
 - الصور: قواعد مختلفة أكثر مرونة — أي مقاس للصور — لا قيد فراغ أسود — Rubric 6 صورة نقية
-- التفاصيل المؤجلة Stage 4/7: كيفية تطبيق "بدون فراغ أسود" — Option A Crop مركز + Option B Scale+Pad + Option C Masonry يتكيف مع المقاس الأصلي — Qussasa مراجعة لـ 16:9 — Safe Area Guides لكل مقاس — Overlays جديدة إذا احتجنا — ffmpeg watermark مراجعة aspect fill vs fit
-- التوافق: P-04 Bumper REJECTED متوافق أول إطار=بداية — P-20 Rubric 6 UPDATED نظافة فنية تشمل بدون فراغ أسود — P-27 Duration متوافق لا تعارض — P-25 Pipeline متوافق — P-13 300-500 لا يمنع — B-04+B-07 LOCKED متوافق ديناميكي
-- CONFLICT-019 Watermark 11% vs 14% لم يُحل بعد — يبقى Stage 4/7 — VD-09 OPEN
-- CONFLICT-021 Video Aspect يُغلق الآن — DECISION-013 يحسمه — 60→62 facts
-- REJECTED: B 9:16+1:1+4:5 فقط مرونة جزئية — C 9:16+1:1 فقط قيد تنوع — D 9:16 فقط قيد صارم — B قص 16:9 لـ 9:16 يفقد محتوى — C نمط موحد — A رفض تقني مثل Duration توجيه فقط
-- P-29 Aspect Ratio + P-30 Aspect Criterion — 60 → 62 facts — Stage 3 PD-08 CLOSED — CONFLICT-021 CLOSED
+- التفاصيل المؤجلة المرحلة 4/7: كيفية تطبيق "بدون فراغ أسود" — Option A Crop مركز + Option B Scale+Pad + Option C Masonry يتكيف مع المقاس الأصلي — Qussasa مراجعة لـ 16:9 — Safe Area Guides لكل مقاس — Overlays جديدة إذا احتجنا — ffmpeg watermark مراجعة aspect fill vs fit
+- التوافق: P-04 Bumper REJECTED متوافق أول إطار=بداية — P-20 Rubric 6 UPDATED نظافة فنية تشمل بدون فراغ أسود — P-27 المدة متوافق لا تعارض — P-25 مسار المعالجة متوافق — P-13 300-500 لا يمنع — B-04+B-07 LOCKED متوافق ديناميكي
+- CONFLICT-019 العلامة المائية 11% vs 14% لم يُحل بعد — يبقى المرحلة 4/7 — VD-09 OPEN
+- CONFLICT-021 Video الأبعاد يُغلق الآن — DECISION-013 يحسمه — 60→62 facts
+- REJECTED: B 9:16+1:1+4:5 فقط مرونة جزئية — C 9:16+1:1 فقط قيد تنوع — D 9:16 فقط قيد صارم — B قص 16:9 لـ 9:16 يفقد محتوى — C نمط موحد — A رفض تقني مثل المدة توجيه فقط
+- P-29 نسبة أبعاد العرض + P-30 الأبعاد Criterion — 60 → 62 facts — المرحلة 3 PD-08 CLOSED — CONFLICT-021 CLOSED
 - NEXT: PD-09 Categories — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان — لا تعارض مع PD-08
 
 [النص الكامل للقرار التاريخي والتكرار التابع له نُقل إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`. المرجع الحالي لإزالة الفئات هو DECISION-4R01.]
 
-## DECISION-015 — Collections as Primary Taxonomy — ACCEPTED — Stage 3 — PD-10
+## DECISION-015 — المجموعات بوصفها التصنيف الأساسي — ACCEPTED — المرحلة 3 — PD-10
 
-- **Status:** ACCEPTED — CLOSED — PD-10 CLOSED — Stage 3 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-14 — Stage 3 — PD-10 Collections
-- **Topic:** المجموعات كتصنيف أساسي بعد إزالة الفئات
+- **الحالة:** ACCEPTED — CLOSED — PD-10 CLOSED — المرحلة 3 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-14 — المرحلة 3 — PD-10 المجموعات
+- **الموضوع:** المجموعات كتصنيف أساسي بعد إزالة الفئات
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - Collections كانت "أداة أدمن فقط" (S03 + Axis C) — تنظيم داخلي، ليست وجهة مستقلة
-  - الدور: تنظيم داخلي — 3 مجموعات موجودة (طلاب، قروبات، بلا سياق) — T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 — T-02 Routes /collections + /collections/[slug] — 6K Admin CRUD + CollectionItems يدوي
-  - P-32 (DECISION-014): Collections صارت Primary Taxonomy — 62→64 facts — PD-10 كان OPEN — HISTORY+EVIDENCE موسّع
-  - CONFLICT: Collections role rail vs page vs album — VERSION DRIFT — Stage 5 pending
+- **السابق:**
+  - المجموعات كانت "أداة أدمن فقط" (S03 + Axis C) — تنظيم داخلي، ليست وجهة مستقلة
+  - الدور: تنظيم داخلي — 3 مجموعات موجودة (طلاب، قروبات، بلا سياق) — T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 — T-02 المسارات /collections + /collections/[slug] — 6K المشرف CRUD + CollectionItems يدوي
+  - P-32 (DECISION-014): المجموعات صارت أساسي Taxonomy — 62→64 facts — PD-10 كان OPEN — HISTORY+EVIDENCE موسّع
+  - CONFLICT: المجموعات role rail vs page vs album — VERSION DRIFT — المرحلة 5 pending
 
-- **New:**
+- **الجديد:**
 
-  **Collections (المجموعات) = التصنيف الأساسي للمحتوى بعد إزالة الفئات.**
+  **المجموعات (المجموعات) = التصنيف الأساسي للمحتوى بعد إزالة الفئات.**
 
-  ```\n  1. من يُنشئ المجموعات؟\n  الأدمن فقط (Admin-Only Curated):\n  - المستخدم لا يستطيع إنشاء مجموعات\n  - المجموعات منتقاة يدويًا — كل مجموعة مدروسة\n  - الجودة أعلى — Curated = منسّق يدويًا\n  - Reason: جودة + بساطة — لا Boards معقدة — Flat Saves تبقى DECISION-003\n\n  2. كيف يدخل الرياكشن المجموعة؟\n  يدوي (Manual):\n  - الأدمن يضيف الرياكشن للمجموعة\n  - عند الرفع (Upload Form) — خيار إضافة لمجموعة\n  - عند المراجعة (Admin Review) — إضافة لمجموعة\n  - لا إضافة تلقائية — لا اقتراحات نظام — الأدمن يقرر\n  - Reason: تحكم تحريري — P-20 Rubric + P-05 human decision\n\n  3. كيف تظهر المجموعات في الواجهة؟\n  Rail في الرئيسية + صفحة مستقلة /collections:\n  - Rail في الرئيسية:\n    - صف أفقي تحت \"جديد المكتبة\" (أو حسب ترتيب Stage 4)\n    - يعرض 3-5 مجموعات (المختارة)\n    - عنوان + عدد + صورة غلاف\n    - عند الضغط → /collections/[slug]\n  - صفحة /collections:\n    - قائمة كل المجموعات النشطة\n    - عرض كبطاقات (عنوان + عدد + غلاف)\n    - عند الضغط → /collections/[slug]\n  - صفحة /collections/[slug]:\n    - عنوان المجموعة + وصف\n    - شبكة رياكشنات (Pinterest-like Masonry)\n    - زر \"متابعة المجموعة\" (للمستخدم المسجل) — Follow\n  - Reason: حضر متوازن — Rail للاكتشاف السريع + Page للتصفح الكامل\n\n  4. Multi-membership (العضوية المتعددة):\n  نعم — الرياكشن يمكن أن يكون في أكثر من مجموعة:\n  - مثال: \"رياكشن للجامعة\" → في \"طلاب\" + \"قروبات\" + \"بلا سياق\"\n  - Schema الحالي يدعم (Foreign Key مركّب CollectionItem collectionId+reactionId)\n  - لا حد أقصى لعدد المجموعات للرياكشن الواحد\n  - Reason: مرونة — رياكشن يخدم أكثر من سياق — لا تقييد\n\n  5. المستخدم يحفظ المجموعة؟\n  نعم — المتابعة (Follow):\n  - المستخدم المسجل يمكنه متابعة مجموعة\n  - المجموعة المتابعة تظهر في /saved (قسم منفصل)\n  - ليس Board (لوحة) — هي متابعة فقط — Flat Saves تبقى كما هي DECISION-003\n  - Follow منفصل عن Save — Save = حفظ رياكشن فردي — Follow = متابعة مجموعة كاملة\n  - Reason: تفاعل بدون تعقيد — المستخدم يتابع دون Boards معقدة — P-06 Save core CTA يبقى\n\n  6. كم مجموعة عند الإطلاق؟\n  3 الموجودة فقط:\n  - \"طلاب\" (students)\n  - \"قروبات\" (group-chat)\n  - \"بلا سياق\" (no-context)\n  - تُبقى كما هي — التوسع لاحقًا حسب النمو — لا إضافة جديدة قبل الإطلاق\n  - Reason: بساطة — لا تعقيد قبل الإطلاق — 3 كافية للاختبار\n\n  7. SEO:\n  نعم — قابلة للفهرسة:\n  - /collections — Meta title \"المجموعات | يمن رياكت\"\n  - /collections/[slug] — Title: \"[اسم المجموعة] | يمن رياكت\"\n  - Meta description لكل مجموعة\n  - OpenGraph image (صورة الغلاف)\n  - Canonical URL — الرابط الأصلي لتفادي التكرار\n  - Sitemap يتضمنها — خريطة الموقع\n  - Reason: اكتشاف — صفحات موضوعية تجلب زوار من Google — Acquisition DECISION-008 من بحث\n\n  تفاصيل مؤجلة — Stage 4/5/6/7:\n  1. ترتيب Rail في الرئيسية: قبل/بعد \"جديد المكتبة\"؟ كم مجموعة في Rail؟ 3؟ 5؟ 10؟ → Stage 4 Experience\n  2. تصميم بطاقة المجموعة: عنوان+عدد+غلاف — الغلاف صورة أول رياكشن؟ صورة مختارة؟ → Stage 4\n  3. Follow في /saved: قسم منفصل داخل الصفحة؟ تبويب \"رياكشنات\" + \"مجموعات\"؟ → Stage 5 IA + Stage 6 Flows\n  4. Collections في Bottom Nav: هل للمجموعات وجهة في Bottom Nav؟ كان مقترحًا سابقًا SUPERSEDED → Stage 5 IA\n  5. علاقة Collections بـSubmissions: هل الأدمن يضيف مجموعة عند قبول مساهمة؟ → Stage 6 Flows\n\n  Revisable — مرن:\n  - القرار مرن — يمكن تعديل أي بند لاحقًا\n  - Multi-membership قد يُقيَّد إذا احتجنا\n  - Follow قد يُوسَّع أو يُقيَّد\n  - SEO قد يُخفَّف لمجموعات معينة\n\n  Terminology — المصطلحات:\n  - Collections → المجموعات (تصنيف موضوعي: طلاب، قروبات، بلا سياق) — التصنيف الأساسي الجديد\n  - Curated → منسّق (يُختار يدويًا)\n  - Multi-membership → العضوية المتعددة\n  - Follow → المتابعة — زر \"متابعة المجموعة\"\n  - Rail → شريط أفقي (صف من البطاقات)\n  - Page → صفحة مستقلة /collections + /collections/[slug]\n  - SEO → تحسين محركات البحث — قابلية الفهرسة\n  - OpenGraph → وسوم المشاركة الاجتماعية — og:image غلاف\n  - Sitemap → خريطة الموقع — sitemap.xml يتضمن collections\n  - Canonical URL → الرابط الأصلي لتفادي التكرار\n  - Board → لوحة (مفهوم Pinterest — مرفوض per DECISION-003 Flat Saves)\n  ```\n
+  ```\n  1. من يُنشئ المجموعات؟\n  الأدمن فقط (المشرف-فقط Curated):\n  - المستخدم لا يستطيع إنشاء مجموعات\n  - المجموعات منتقاة يدويًا — كل مجموعة مدروسة\n  - الجودة أعلى — Curated = منسّق يدويًا\n  - السبب: جودة + بساطة — لا Boards معقدة — Flat المحفوظات تبقى DECISION-003\n\n  2. كيف يدخل الرياكشن المجموعة؟\n  يدوي (Manual):\n  - الأدمن يضيف الرياكشن للمجموعة\n  - عند الرفع (Upload Form) — خيار إضافة لمجموعة\n  - عند المراجعة (المشرف المراجعة) — إضافة لمجموعة\n  - لا إضافة تلقائية — لا اقتراحات نظام — الأدمن يقرر\n  - السبب: تحكم تحريري — P-20 Rubric + P-05 human decision\n\n  3. كيف تظهر المجموعات في الواجهة؟\n  Rail في الرئيسية + صفحة مستقلة /collections:\n  - Rail في الرئيسية:\n    - صف أفقي تحت \"جديد المكتبة\" (أو حسب ترتيب المرحلة 4)\n    - يعرض 3-5 مجموعات (المختارة)\n    - عنوان + عدد + صورة غلاف\n    - عند الضغط → /collections/[slug]\n  - صفحة /collections:\n    - قائمة كل المجموعات النشطة\n    - عرض كبطاقات (عنوان + عدد + غلاف)\n    - عند الضغط → /collections/[slug]\n  - صفحة /collections/[slug]:\n    - عنوان المجموعة + وصف\n    - شبكة رياكشنات (Pinterest-like Masonry)\n    - زر \"متابعة المجموعة\" (للمستخدم المسجل) — Follow\n  - السبب: حضر متوازن — Rail للاكتشاف السريع + الصفحة للتصفح الكامل\n\n  4. Multi-membership (العضوية المتعددة):\n  نعم — الرياكشن يمكن أن يكون في أكثر من مجموعة:\n  - مثال: \"رياكشن للجامعة\" → في \"طلاب\" + \"قروبات\" + \"بلا سياق\"\n  - Schema الحالي يدعم (Foreign Key مركّب CollectionItem collectionId+reactionId)\n  - لا حد أقصى لعدد المجموعات للرياكشن الواحد\n  - السبب: مرونة — رياكشن يخدم أكثر من سياق — لا تقييد\n\n  5. المستخدم يحفظ المجموعة؟\n  نعم — المتابعة (Follow):\n  - المستخدم المسجل يمكنه متابعة مجموعة\n  - المجموعة المتابعة تظهر في /saved (قسم منفصل)\n  - ليس Board (لوحة) — هي متابعة فقط — Flat المحفوظات تبقى كما هي DECISION-003\n  - Follow منفصل عن Save — Save = حفظ رياكشن فردي — Follow = متابعة مجموعة كاملة\n  - السبب: تفاعل بدون تعقيد — المستخدم يتابع دون Boards معقدة — P-06 Save core CTA يبقى\n\n  6. كم مجموعة عند الإطلاق؟\n  3 الموجودة فقط:\n  - \"طلاب\" (students)\n  - \"قروبات\" (group-chat)\n  - \"بلا سياق\" (no-context)\n  - تُبقى كما هي — التوسع لاحقًا حسب النمو — لا إضافة جديدة قبل الإطلاق\n  - السبب: بساطة — لا تعقيد قبل الإطلاق — 3 كافية للاختبار\n\n  7. SEO:\n  نعم — قابلة للفهرسة:\n  - /collections — Meta title \"المجموعات | يمن رياكت\"\n  - /collections/[slug] — Title: \"[اسم المجموعة] | يمن رياكت\"\n  - Meta description لكل مجموعة\n  - OpenGraph image (صورة الغلاف)\n  - Canonical URL — الرابط الأصلي لتفادي التكرار\n  - Sitemap يتضمنها — خريطة الموقع\n  - السبب: اكتشاف — صفحات موضوعية تجلب زوار من Google — Acquisition DECISION-008 من بحث\n\n  تفاصيل مؤجلة — المرحلة 4/5/6/7:\n  1. ترتيب Rail في الرئيسية: قبل/بعد \"جديد المكتبة\"؟ كم مجموعة في Rail؟ 3؟ 5؟ 10؟ → المرحلة 4 Experience\n  2. تصميم بطاقة المجموعة: عنوان+عدد+غلاف — الغلاف صورة أول رياكشن؟ صورة مختارة؟ → المرحلة 4\n  3. Follow في /saved: قسم منفصل داخل الصفحة؟ تبويب \"رياكشنات\" + \"مجموعات\"؟ → المرحلة 5 IA + المرحلة 6 Flows\n  4. المجموعات في Bottom Nav: هل للمجموعات وجهة في Bottom Nav؟ كان مقترحًا سابقًا SUPERSEDED → المرحلة 5 IA\n  5. علاقة المجموعات بـSubmissions: هل الأدمن يضيف مجموعة عند قبول مساهمة؟ → المرحلة 6 Flows\n\n  Revisable — مرن:\n  - القرار مرن — يمكن تعديل أي بند لاحقًا\n  - Multi-membership قد يُقيَّد إذا احتجنا\n  - Follow قد يُوسَّع أو يُقيَّد\n  - SEO قد يُخفَّف لمجموعات معينة\n\n  Terminology — المصطلحات:\n  - المجموعات → المجموعات (تصنيف موضوعي: طلاب، قروبات، بلا سياق) — التصنيف الأساسي الجديد\n  - Curated → منسّق (يُختار يدويًا)\n  - Multi-membership → العضوية المتعددة\n  - Follow → المتابعة — زر \"متابعة المجموعة\"\n  - Rail → شريط أفقي (صف من البطاقات)\n  - الصفحة → صفحة مستقلة /collections + /collections/[slug]\n  - SEO → تحسين محركات البحث — قابلية الفهرسة\n  - OpenGraph → وسوم المشاركة الاجتماعية — og:image غلاف\n  - Sitemap → خريطة الموقع — sitemap.xml يتضمن collections\n  - Canonical URL → الرابط الأصلي لتفادي التكرار\n  - Board → لوحة (مفهوم Pinterest — مرفوض per DECISION-003 Flat المحفوظات)\n  ```\n
 
-**Reason:**
+**السبب:**
 
-1) DECISION-014 (Categories Removed): Collections تصبح التصنيف الأساسي (P-32) — 62→64 — P-31 + P-32 + P-33 + P-34 متكاملان — لا تعارض
-2) السياق أقوى من العاطفة: "طلاب" أوضح من "سخرية" — P-32 Collections as Primary Taxonomy موضوعي طلاب قروبات بلا سياق أقوى للسياق من الفئات العاطفية ضحك صدمة غضب — DECISION-014 Reason 3 — P-15 Audience أي شخص في موقف — Collections تغطي السياق الاجتماعي
-3) Curated = جودة: الأدمن وحده يضمن جودة المجموعات — P-20 Rubric 6 + P-05 human decision + P-18 Modified Arena-Agent يبني حمدان يرفع — تحكم تحريري
+1) DECISION-014 (Categories Removed): المجموعات تصبح التصنيف الأساسي (P-32) — 62→64 — P-31 + P-32 + P-33 + P-34 متكاملان — لا تعارض
+2) السياق أقوى من العاطفة: "طلاب" أوضح من "سخرية" — P-32 المجموعات بوصفها التصنيف الأساسي موضوعي طلاب قروبات بلا سياق أقوى للسياق من الفئات العاطفية ضحك صدمة غضب — DECISION-014 السبب 3 — P-15 Audience أي شخص في موقف — المجموعات تغطي السياق الاجتماعي
+3) Curated = جودة: الأدمن وحده يضمن جودة المجموعات — P-20 Rubric 6 + P-05 قرار بشري + P-18 Modified Arena-Agent يبني حمدان يرفع — تحكم تحريري
 4) Multi-membership = مرونة: رياكشن يخدم أكثر من سياق — Schema الحالي يدعم CollectionItem مركّب — لا حد أقصى — مرونة بدون تعقيد
-5) Follow = التفاعل: المستخدم يتابع دون Boards معقدة — P-06 Save is core CTA + P-07 Flat Saves + DECISION-003 — Follow منفصل عن Save — Save فردي + Follow مجموعة — ليس Board — Flat Saves تبقى
-6) SEO = اكتشاف: صفحات موضوعية تجلب زوار من Google — DECISION-008 Acquisition من بحث — OpenGraph + Sitemap + Canonical — Discovery
+5) Follow = التفاعل: المستخدم يتابع دون Boards معقدة — P-06 Save is core CTA + P-07 قائمة المحفوظات الموحدة + DECISION-003 — Follow منفصل عن Save — Save فردي + Follow مجموعة — ليس Board — قائمة المحفوظات الموحدة تبقى
+6) SEO = اكتشاف: صفحات موضوعية تجلب زوار من Google — DECISION-008 Acquisition من بحث — OpenGraph + Sitemap + Canonical — الاكتشاف
 7) 3 مجموعات = بسيط: لا تعقيد قبل الإطلاق — T-03 DB Collection=3 + CollectionItem=8 موجودة — تُبقى كما هي — التوسع لاحقًا حسب النمو — 300-500 Target P-13
-8) Rail + Page = حضر متوازن: لا تكرار مفرط — Rail في الرئيسية للاكتشاف السريع + Page /collections للتصفح الكامل — P-09 Core Loop Discover limited + P-11 + IA-01 Home=Library
+8) Rail + الصفحة = حضر متوازن: لا تكرار مفرط — Rail في الرئيسية للاكتشاف السريع + الصفحة /collections للتصفح الكامل — P-09 الحلقة الأساسية Discover limited + P-11 + IA-01 Home=المكتبة
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - من ينشئ (ب) المستخدمون فقط: رُفض — جودة منخفضة — لا تحكم تحريري — Boards معقدة
-- من ينشئ (ج) الاثنان (أدمن + مستخدمون): رُفض — تعقيد + Boards مؤجلة per DECISION-003 Flat Saves — لا Boards الآن
+- من ينشئ (ج) الاثنان (أدمن + مستخدمون): رُفض — تعقيد + Boards مؤجلة per DECISION-003 قائمة المحفوظات الموحدة — لا Boards الآن
 - من ينشئ (د) تلقائي: رُفض — لا يحترم السياق — يحتاج خوارزمية — OPEN-Q-08 Keyword Tool مؤجل — لا تلقائي الآن
-- كيف يدخل (ب) تلقائي: رُفض — الأدمن يقرر — تحكم تحريري — P-05 human decision
+- كيف يدخل (ب) تلقائي: رُفض — الأدمن يقرر — تحكم تحريري — P-05 قرار بشري
 - كيف يدخل (ج) تلقائي + موافقة: رُفض — تعقيد الآن — يدوي أبسط — Manual الآن
-- أين تظهر (أ) Rail فقط: رُفض — تحتاج صفحة للاكتشاف — /collections صفحة مستقلة مهمة — Discovery + SEO
-- أين تظهر (ب) Page فقط: رُفض — Rail في الرئيسية حيوي — اكتشاف سريع — Home=Library + Rail
+- أين تظهر (أ) Rail فقط: رُفض — تحتاج صفحة للاكتشاف — /collections صفحة مستقلة مهمة — الاكتشاف + SEO
+- أين تظهر (ب) الصفحة فقط: رُفض — Rail في الرئيسية حيوي — اكتشاف سريع — Home=المكتبة + Rail
 - Multi-membership (ب) لا: رُفض — يقيد المرونة — رياكشن يخدم أكثر من سياق — مثال جامعة → طلاب+قروبات+بلا سياق
 - حفظ (أ) لا: رُفض — Follow قيمة للمستخدم — تفاعل بدون Boards — متابعة مجموعة مفيدة
-- حفظ (ج) Group + Flat مختلط: رُفض — Flat Saves تبقى DECISION-003 — Follow منفصل — لا خلط — Group+Flat مختلط يعقد
+- حفظ (ج) Group + Flat مختلط: رُفض — قائمة المحفوظات الموحدة تبقى DECISION-003 — Follow منفصل — لا خلط — Group+Flat مختلط يعقد
 - كم (ب) 3+5-10 مجموعات جديدة قبل الإطلاق: رُفض — لا حاجة الآن — 3 الموجودة كافية — بساطة
-- SEO (ب) لا: رُفض — نريد Discovery — صفحات موضوعية تجلب زوار — Acquisition من بحث — DECISION-008
+- SEO (ب) لا: رُفض — نريد الاكتشاف — صفحات موضوعية تجلب زوار — Acquisition من بحث — DECISION-008
 
-**Impact:**
+**الأثر:**
 
-- PD-10 CLOSED — Stage 3 CLOSED — Stage 3 Content & Editorial System مكتمل الآن (PD-04 + PD-05 + PD-06 SKIPPED + PD-07 + PD-08 + PD-09 + PD-10) — 64 → 66 facts
-- P-33 NEW: Collections Admin-Only Curated — من يُنشئ الأدمن فقط — لا يستطيع المستخدم إنشاء مجموعات — منتقاة يدويًا — جودة أعلى — Curated منسّق — لا Boards — Flat Saves تبقى DECISION-003 — يدوي Manual عند الرفع + عند المراجعة — لا تلقائي — لا اقتراحات — الأدمن يقرر — P-05 human decision
-- P-34 NEW: Collections Multi-Membership + Follow + SEO — Multi-membership نعم — الرياكشن في أكثر من مجموعة — لا حد أقصى — Schema يدعم FK مركّب — Follow نعم — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — Flat Saves تبقى — SEO نعم — قابلة للفهرسة — /collections Meta title + /collections/[slug] Title + Meta description + OpenGraph image غلاف + Canonical URL + Sitemap — 3 مجموعات عند الإطلاق طلاب قروبات بلا سياق تُبقى كما هي — Rail في الرئيسية صف أفقي 3-5 مجموعات عنوان+عدد+غلاف → /collections/[slug] + Page /collections قائمة بطاقات + /collections/[slug] عنوان+وصف+Masonry + زر متابعة — Revisable مرن
-- P-32 UPDATED: Collections as Primary Taxonomy — يُعزَّز بتفاصيل DECISION-015 — الآن Admin-Only Curated + Manual + Rail+Page + Multi-membership + Follow + SEO + 3 مجموعات — 64→66 — PD-10 موسّع CLOSED
-- Canonical Facts: 64 → 66 (8 brand + 34 product + 6 IA + 10 technical + 8 security)
-- PD-09 (DECISION-014) — Categories Removed: لا تعارض — Collections الآن Primary Taxonomy — P-31 + P-32 + P-33 + P-34 متكاملان — P-31 Categories Removed Staged A/B + P-32 Collections Primary + P-33 Admin-Only Curated + P-34 Multi+Follow+SEO — متوافق
-- P-06 (Save is core CTA): Follow منفصل عن Save — Flat Saves تبقى DECISION-003 — Save = حفظ رياكشن فردي — Follow = متابعة مجموعة كاملة — ليس Board — هو زر "متابعة" — P-07 Flat Saves يبقى — متوافق
+- PD-10 CLOSED — المرحلة 3 CLOSED — المرحلة 3 نظام المحتوى والتحرير مكتمل الآن (PD-04 + PD-05 + PD-06 SKIPPED + PD-07 + PD-08 + PD-09 + PD-10) — 64 → 66 facts
+- P-33 NEW: المجموعات المشرف-فقط Curated — من يُنشئ الأدمن فقط — لا يستطيع المستخدم إنشاء مجموعات — منتقاة يدويًا — جودة أعلى — Curated منسّق — لا Boards — قائمة المحفوظات الموحدة تبقى DECISION-003 — يدوي Manual عند الرفع + عند المراجعة — لا تلقائي — لا اقتراحات — الأدمن يقرر — P-05 قرار بشري
+- P-34 NEW: المجموعات Multi-Membership + Follow + SEO — Multi-membership نعم — الرياكشن في أكثر من مجموعة — لا حد أقصى — Schema يدعم FK مركّب — Follow نعم — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — قائمة المحفوظات الموحدة تبقى — SEO نعم — قابلة للفهرسة — /collections Meta title + /collections/[slug] Title + Meta description + OpenGraph image غلاف + Canonical URL + Sitemap — 3 مجموعات عند الإطلاق طلاب قروبات بلا سياق تُبقى كما هي — Rail في الرئيسية صف أفقي 3-5 مجموعات عنوان+عدد+غلاف → /collections/[slug] + الصفحة /collections قائمة بطاقات + /collections/[slug] عنوان+وصف+Masonry + زر متابعة — Revisable مرن
+- P-32 UPDATED: المجموعات بوصفها التصنيف الأساسي — يُعزَّز بتفاصيل DECISION-015 — الآن المشرف-فقط Curated + Manual + Rail+الصفحة + Multi-membership + Follow + SEO + 3 مجموعات — 64→66 — PD-10 موسّع CLOSED
+- الحقائق الكانونية: 64 → 66 (8 brand + 34 product + 6 IA + 10 technical + 8 security)
+- PD-09 (DECISION-014) — Categories Removed: لا تعارض — المجموعات الآن أساسي Taxonomy — P-31 + P-32 + P-33 + P-34 متكاملان — P-31 Categories Removed Staged A/B + P-32 المجموعات أساسي + P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — متوافق
+- P-06 (Save is core CTA): Follow منفصل عن Save — قائمة المحفوظات الموحدة تبقى DECISION-003 — Save = حفظ رياكشن فردي — Follow = متابعة مجموعة كاملة — ليس Board — هو زر "متابعة" — P-07 قائمة المحفوظات الموحدة يبقى — متوافق
 - P-20 (Rubric 6): "بياناته جاهزة" — هل تشمل "ينتمي لمجموعة"؟ — لا — Rubric يبقى كما هو (اسم لو معروف + اسم شخص + جملة/كلام مضمن + وصف مشهد + كلمات مفتاحية أساسية + استخراج تلقائي OPEN-Q-09) — لا يُضاف "ينتمي لمجموعة" — المجموعة تحريرية منفصلة — متوافق — لا تعديل Rubric
-- 6K (Admin CRUD Collections): يبقى — لكن يُوسَّع في Stage 7 — إضافة Follow Schema إذا احتجنا جدول جديد — لكن Foreign Key موجود — CollectionItem يدعم Multi-membership — لا Migration الآن
-- Schema: لا Migration — يبقى كما هو — Collection=3 + CollectionItem=8 + Reaction=12 — Multi-membership مدعوم — Follow قد يحتاج جدول جديد FollowedCollection userId+collectionId — مؤجل Stage 7
-- T-02: /collections + /collections/[slug] موجودان — يُحسَّنان — Rail + Page + SEO Metadata
-- Stage 4 (Experience): ترتيب Rail في الرئيسية + تصميم البطاقات + دراسة 9 ألوان الفئات من DECISION-014 + Safe Area Guides + Overlays جديدة + Qussasa مراجعة لـ 16:9
-- Stage 5 (IA): Collections في Bottom Nav؟ — كان مقترحًا SUPERSEDED — يُحسم الآن — Follow في /saved — تبويب رياكشنات + مجموعات؟ — قسم منفصل؟
-- Stage 6 (Flows): تدفق Follow + Saved + إضافة لمجموعة عند قبول مساهمة — Submissions → Collections
-- Stage 7 (Technical): SEO Metadata + Sitemap + OpenGraph + Canonical + Follow Schema إذا احتجنا + تحسين /collections + /collections/[slug]
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: Collections role rail vs page vs album VERSION DRIFT → RESOLVED — Rail + Page — DECISION-015 — PD-10 CLOSED — Stage 3 CLOSED
-- NEXT: Stage 4 — Experience & Identity — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان
+- 6K (المشرف CRUD المجموعات): يبقى — لكن يُوسَّع في المرحلة 7 — إضافة Follow Schema إذا احتجنا جدول جديد — لكن Foreign Key موجود — CollectionItem يدعم Multi-membership — لا Migration الآن
+- Schema: لا Migration — يبقى كما هو — Collection=3 + CollectionItem=8 + Reaction=12 — Multi-membership مدعوم — Follow قد يحتاج جدول جديد FollowedCollection userId+collectionId — مؤجل المرحلة 7
+- T-02: /collections + /collections/[slug] موجودان — يُحسَّنان — Rail + الصفحة + SEO Metadata
+- المرحلة 4 (Experience): ترتيب Rail في الرئيسية + تصميم البطاقات + دراسة 9 ألوان الفئات من DECISION-014 + Safe Area Guides + Overlays جديدة + Qussasa مراجعة لـ 16:9
+- المرحلة 5 (IA): المجموعات في Bottom Nav؟ — كان مقترحًا SUPERSEDED — يُحسم الآن — Follow في /saved — تبويب رياكشنات + مجموعات؟ — قسم منفصل؟
+- المرحلة 6 (Flows): تدفق Follow + Saved + إضافة لمجموعة عند قبول مساهمة — Submissions → المجموعات
+- المرحلة 7 (التقني): SEO Metadata + Sitemap + OpenGraph + Canonical + Follow Schema إذا احتجنا + تحسين /collections + /collections/[slug]
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: المجموعات role rail vs page vs album VERSION DRIFT → RESOLVED — Rail + الصفحة — DECISION-015 — PD-10 CLOSED — المرحلة 3 CLOSED
+- NEXT: المرحلة 4 — التجربة والهوية — HISTORY + EVIDENCE فقط — بانتظار أمر حمدان
 
-**Stage:** Stage 3 — PD-10 — CLOSED — DECISION-015 ACCEPTED 2026-09-14 — Stage 3 CLOSED — 64 → 66 facts — NEXT Stage 4 Experience & Identity
+**المرحلة:** المرحلة 3 — PD-10 — CLOSED — DECISION-015 ACCEPTED 2026-09-14 — المرحلة 3 CLOSED — 64 → 66 facts — NEXT المرحلة 4 التجربة والهوية
 
-**Evidence:** S10 Brand v1.0, S03 Collections tool admin-only + Axis C Rail vs Page, T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 + Reaction=12, T-02 Routes /collections + /collections/[slug] existing, IA-01 Home=Library + Collections كألبومات, P-31 Categories Removed Staged A/B + P-32 Collections as Primary Taxonomy, P-06 Save core CTA + P-07 Flat Saves DECISION-003, P-05 human decision + P-20 Rubric 6 بياناته جاهزة, P-13 Library Size 300-500, DECISION-014 Categories Full Removal, DECISION-008 Acquisition من بحث SEO, CONFLICT-009 CLOSED, Collections role VERSION DRIFT, 6K Admin CRUD Collections existing
+**الأدلة:** S10 العلامة v1.0, S03 المجموعات tool admin-only + Axis C Rail vs الصفحة, T-03 DB Collection=3 students 3 group-chat 3 no-context 2 CollectionItem=8 + Reaction=12, T-02 المسارات /collections + /collections/[slug] existing, IA-01 Home=المكتبة + المجموعات كألبومات, P-31 Categories Removed Staged A/B + P-32 المجموعات بوصفها التصنيف الأساسي, P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة DECISION-003, P-05 قرار بشري + P-20 Rubric 6 بياناته جاهزة, P-13 المكتبة Size 300-500, DECISION-014 Categories كامل Removal, DECISION-008 Acquisition من بحث SEO, CONFLICT-009 CLOSED, المجموعات role VERSION DRIFT, 6K المشرف CRUD المجموعات existing
 
 ---
 
-## Topic 10 — PD-10 — CLOSED — DECISION-015 ACCEPTED — Stage 3 CLOSED
+## الموضوع 10 — PD-10 — CLOSED — DECISION-015 ACCEPTED — المرحلة 3 CLOSED
 
-- Collections = التصنيف الأساسي بعد إزالة الفئات — P-32 UPDATED + P-33 + P-34 — 64→66 facts
-- من يُنشئ: الأدمن فقط (Admin-Only Curated) — المستخدم لا ينشئ — منتقاة يدويًا — جودة أعلى — Curated منسّق — لا Boards — Flat Saves تبقى — يدوي Manual عند الرفع + عند المراجعة — لا تلقائي
+- المجموعات = التصنيف الأساسي بعد إزالة الفئات — P-32 UPDATED + P-33 + P-34 — 64→66 facts
+- من يُنشئ: الأدمن فقط (المشرف-فقط Curated) — المستخدم لا ينشئ — منتقاة يدويًا — جودة أعلى — Curated منسّق — لا Boards — قائمة المحفوظات الموحدة تبقى — يدوي Manual عند الرفع + عند المراجعة — لا تلقائي
 - كيف يدخل: يدوي Manual — الأدمن يضيف — عند الرفع خيار إضافة لمجموعة + عند المراجعة إضافة لمجموعة — لا تلقائي — لا اقتراحات — تحكم تحريري
-- أين تظهر: Rail في الرئيسية (صف أفقي 3-5 مجموعات عنوان+عدد+غلاف تحت جديد المكتبة أو حسب Stage4) → /collections/[slug] + Page /collections قائمة بطاقات + /collections/[slug] عنوان+وصف+Masonry + زر متابعة Follow
+- أين تظهر: Rail في الرئيسية (صف أفقي 3-5 مجموعات عنوان+عدد+غلاف تحت جديد المكتبة أو حسب المرحلة4) → /collections/[slug] + الصفحة /collections قائمة بطاقات + /collections/[slug] عنوان+وصف+Masonry + زر متابعة Follow
 - Multi-membership: نعم — الرياكشن في أكثر من مجموعة — مثال جامعة → طلاب+قروبات+بلا سياق — Schema يدعم FK مركّب — لا حد أقصى
-- حفظ المجموعة: نعم — Follow — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — Flat Saves تبقى — Save فردي + Follow مجموعة — P-06 + P-07 متوافق
+- حفظ المجموعة: نعم — Follow — متابعة مجموعة — المستخدم المسجل يتابع — تظهر في /saved قسم منفصل — ليس Board — قائمة المحفوظات الموحدة تبقى — Save فردي + Follow مجموعة — P-06 + P-07 متوافق
 - كم عند الإطلاق: 3 الموجودة فقط طلاب قروبات بلا سياق تُبقى كما هي — لا إضافة جديدة — التوسع لاحقًا حسب النمو — بساطة
 - SEO: نعم — قابلة للفهرسة — /collections Meta title "المجموعات | يمن رياكت" + /collections/[slug] Title "[اسم] | يمن رياكت" + Meta description + OpenGraph image غلاف + Canonical URL + Sitemap يتضمنها — اكتشاف من بحث
-- Reason: DECISION-014 Collections تصبح أساسية P-32 + السياق أقوى من العاطفة طلاب أوضح من سخرية + Curated جودة الأدمن وحده + Multi-membership مرونة + Follow تفاعل بدون Boards + SEO اكتشاف صفحات موضوعية + 3 مجموعات بسيط + Rail+Page حضر متوازن
-- REJECTED: من ينشئ ب المستخدمون فقط جودة منخفضة + ج الاثنان تعقيد Boards مؤجلة + د تلقائي لا يحترم السياق + كيف يدخل ب تلقائي الأدمن يقرر + ج تلقائي+موافقة تعقيد + أين تظهر أ Rail فقط تحتاج صفحة + ب Page فقط Rail حيوي + Multi ب لا يقيد المرونة + حفظ أ لا Follow قيمة + ج Group+Flat مختلط Flat تبقى + كم ب 3+5-10 لا حاجة + SEO ب لا نريد Discovery
-- Impact: P-33 Admin-Only Curated + P-34 Multi+Follow+SEO — 64→66 — P-32 UPDATED يُعزَّز — PD-09 Categories Removed لا تعارض متكامل P-31+P-32+P-33+P-34 — P-06 Save core CTA Follow منفصل Flat Saves تبقى ليس Board — P-20 Rubric لا يشمل ينتمي لمجموعة يبقى كما هو — 6K يبقى يُوسَّع Stage7 — Schema لا Migration Multi يدعم Follow قد يحتاج جدول جديد — T-02 /collections + /collections/[slug] يُحسَّنان — Stage4 ترتيب Rail+تصميم بطاقة+دراسة 9 ألوان+Safe Area+Overlays+Qussasa — Stage5 Collections في Bottom Nav؟ Follow في /saved — Stage6 تدفق Follow+Saved+إضافة عند قبول مساهمة — Stage7 SEO Metadata+Sitemap+OpenGraph+Canonical+Follow Schema
-- تفاصيل مؤجلة: ترتيب Rail قبل/بعد جديد المكتبة؟ كم 3/5/10؟ → Stage4 + تصميم بطاقة عنوان+عدد+غلاف صورة أول رياكشن؟ → Stage4 + Follow في /saved قسم منفصل؟ تبويب؟ → Stage5+6 + Collections في Bottom Nav؟ → Stage5 + علاقة Collections بـSubmissions → Stage6
+- السبب: DECISION-014 المجموعات تصبح أساسية P-32 + السياق أقوى من العاطفة طلاب أوضح من سخرية + Curated جودة الأدمن وحده + Multi-membership مرونة + Follow تفاعل بدون Boards + SEO اكتشاف صفحات موضوعية + 3 مجموعات بسيط + Rail+الصفحة حضر متوازن
+- REJECTED: من ينشئ ب المستخدمون فقط جودة منخفضة + ج الاثنان تعقيد Boards مؤجلة + د تلقائي لا يحترم السياق + كيف يدخل ب تلقائي الأدمن يقرر + ج تلقائي+موافقة تعقيد + أين تظهر أ Rail فقط تحتاج صفحة + ب الصفحة فقط Rail حيوي + Multi ب لا يقيد المرونة + حفظ أ لا Follow قيمة + ج Group+Flat مختلط Flat تبقى + كم ب 3+5-10 لا حاجة + SEO ب لا نريد الاكتشاف
+- الأثر: P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — 64→66 — P-32 UPDATED يُعزَّز — PD-09 Categories Removed لا تعارض متكامل P-31+P-32+P-33+P-34 — P-06 Save core CTA Follow منفصل قائمة المحفوظات الموحدة تبقى ليس Board — P-20 Rubric لا يشمل ينتمي لمجموعة يبقى كما هو — 6K يبقى يُوسَّع المرحلة7 — Schema لا Migration Multi يدعم Follow قد يحتاج جدول جديد — T-02 /collections + /collections/[slug] يُحسَّنان — المرحلة4 ترتيب Rail+تصميم بطاقة+دراسة 9 ألوان+Safe Area+Overlays+Qussasa — المرحلة5 المجموعات في Bottom Nav؟ Follow في /saved — المرحلة6 تدفق Follow+Saved+إضافة عند قبول مساهمة — المرحلة7 SEO Metadata+Sitemap+OpenGraph+Canonical+Follow Schema
+- تفاصيل مؤجلة: ترتيب Rail قبل/بعد جديد المكتبة؟ كم 3/5/10؟ → المرحلة4 + تصميم بطاقة عنوان+عدد+غلاف صورة أول رياكشن؟ → المرحلة4 + Follow في /saved قسم منفصل؟ تبويب؟ → المرحلة5+6 + المجموعات في Bottom Nav؟ → المرحلة5 + علاقة المجموعات بـSubmissions → المرحلة6
 - Revisable مرن: يمكن تعديل أي بند لاحقًا — Multi قد يُقيَّد — Follow قد يُوسَّع/يُقيَّد — SEO قد يُخفَّف
-- Stage 3 CLOSED — Content & Editorial System مكتمل الآن PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10 — NEXT Stage 4 Experience & Identity — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — لا Migration — لا تنفيذ — لا تعديل Brand
+- المرحلة 3 CLOSED — نظام المحتوى والتحرير مكتمل الآن PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10 — NEXT المرحلة 4 التجربة والهوية — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — لا Migration — لا تنفيذ — لا تعديل العلامة
 
-## DECISION-I01 — Brand Direction — الختم (Al-Khatm) — ACCEPTED — Stage 4 — PD-I01
+## DECISION-I01 — العلامة Direction — الختم (Al-Khatm) — ACCEPTED — المرحلة 4 — PD-I01
 
-- **Status:** ACCEPTED — CLOSED — PD-I01 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-21 — Stage 4 — Identity Re-Foundation — PD-I01 Brand Direction
-- **Topic:** اتجاه الهوية العامة — Modern Product First, Yemeni Character Second — الختم
+- **الحالة:** ACCEPTED — CLOSED — PD-I01 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-21 — المرحلة 4 — إعادة تأسيس الهوية — PD-I01 العلامة Direction
+- **الموضوع:** اتجاه الهوية العامة — Modern المنتج First, Yemeni Character Second — الختم
 - **Chosen:** Direction C — الختم (Al-Khatm)
 
 **Context — رحلة الاختيار:**
 
 1. Claude 4.5 أنتج 4 اتجاهات أولى (الترانزستور، قمرية، السوق، المثل) → مرفوضة — كلها "متحف" (ثقافة تسيطر على الموقع)
-2. DeepSeek أعاد صياغة الفلسفة: "Modern Product First, Yemeni Character Second" — ChatGPT راجع الاستراتيجية واعتمد الصياغة + أضاف طبقة Content Art Direction
+2. DeepSeek أعاد صياغة الفلسفة: "Modern المنتج First, Yemeni Character Second" — ChatGPT راجع الاستراتيجية واعتمد الصياغة + أضاف طبقة المحتوى Art Direction
 3. Claude 4.5 أنتج 4 اتجاهات ثانية (الزاوية، الحرف، الختم، الإيقاع) → كلها حديثة + بصمة خفيفة
 4. Claude 4.5 أنتج 4 Artifacts بصرية فعلية (HTML mockups) → حمدان رأى الأربعة بصريًا
 5. حمدان اختار: Direction C — الختم
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - Brand v1.0 LOCKED (YemReact-Brand-v1.0-LOCKED.html) — Qussasa Mark + Peel + Watermark 9-15% أعلى + ظل مزدوج + Safe Area 6% top 20% bottom 14% right 6% left + قلب الكتلة — كان LOCKED لكنه تاريخي بعد رحلة Brand Direction الجديدة
-  - B-01 to B-08 — Brand Truth — LOCKED — Ink, Qishr Amber, Paper, Coral — Qussasa + Watermark concept — CONFIRMED but CONFLICTED spec 11% vs 14% — CONFLICT-019 OPEN
-  - PD-14 Watermark Spec — OPEN — HISTORY+EVIDENCE done — 9-15% أعلى بظل مزدوج vs 14% أسفل-يمين بلا ظل — يحتاج قرار PD-I05
-  - S10 Brand v1.0 LOCKED — Persona مثل شعبي رقمي — "خذها. حطها. يمنية." — B-02 + B-03
-  - Stage 3 CLOSED — 66 facts — NEXT Stage 4 Experience & Identity — ترتيب Rail + تصميم بطاقة + دراسة 9 ألوان + Safe Area + Overlays + Qussasa + Watermark 11% vs 14% — كان NEXT
+- **السابق:**
+  - العلامة v1.0 LOCKED (YemReact-العلامة-v1.0-LOCKED.html) — Qussasa Mark + Peel + العلامة المائية 9-15% أعلى + ظل مزدوج + Safe Area 6% top 20% bottom 14% right 6% left + قلب الكتلة — كان LOCKED لكنه تاريخي بعد رحلة العلامة Direction الجديدة
+  - B-01 to B-08 — العلامة Truth — LOCKED — Ink, Qishr Amber, Paper, Coral — Qussasa + العلامة المائية concept — CONFIRMED but CONFLICTED spec 11% vs 14% — CONFLICT-019 OPEN
+  - PD-14 العلامة المائية Spec — OPEN — HISTORY+EVIDENCE done — 9-15% أعلى بظل مزدوج vs 14% أسفل-يمين بلا ظل — يحتاج قرار PD-I05
+  - S10 العلامة v1.0 LOCKED — Persona مثل شعبي رقمي — "خذها. حطها. يمنية." — B-02 + B-03
+  - المرحلة 3 CLOSED — 66 facts — NEXT المرحلة 4 التجربة والهوية — ترتيب Rail + تصميم بطاقة + دراسة 9 ألوان + Safe Area + Overlays + Qussasa + العلامة المائية 11% vs 14% — كان NEXT
 
-- **New:**
+- **الجديد:**
 
-  **Direction C — الختم (Al-Khatm) — Brand Direction الجديد — ACCEPTED**
+  **Direction C — الختم (Al-Khatm) — العلامة Direction الجديد — ACCEPTED**
 
-  ```\n  Persona: منهجي، واثق، الشخصيات هي البطل — Systematic, Confident, Characters are Hero\n  Mood: منتج له نظام هوية صغير يتكرر بثقة — يشبه بصمة استوديو لا زخرفة — Product has small identity system repeating confidently — like studio stamp not decoration\n\n  الفلسفة:\n  - البصمة تُبنى حول نظام العلامة + الحركة — Identity built around Mark System + Motion\n  - الشخصية اليمنية تتحول إلى بنية تصنيف (chips) بدل زخرفة سطحية — Yemeni character becomes taxonomy structure not surface decoration\n  - يستغل حقيقة بنيوية: المحتوى فيه شخصيات يمنية بالاسم (ميزة لا يملكها Giphy/Pinterest) — Leverages structural truth: content has Yemeni characters by name (advantage Giphy/Pinterest don't have)\n  - Modern Product First, Yemeni Character Second — منتج حديث أولًا، طابع يمني ثانيًا — DeepSeek philosophy — ChatGPT approved\n\n  الـ 3 Signature Anchors — المراسي الثلاثة المميزة:\n\n  1. Watermark موحد:\n  - شكل هندسي مجرد صغير جدًا (ليس رمزًا ثقافيًا) — Very small abstract geometric shape (not cultural symbol)\n  - زاوية ثابتة من كل وسائط — Fixed corner of all media\n  - يظهر في كل رياكشن (فيديو + صور) — Appears in all reactions\n  - مكان محدد: يُحدد في PD-I05 — Location TBD in PD-I05\n  - يخلف B-07 القديم (تقشّر ورقي بزاوية + Qussasa) — B-07 الآن HISTORICAL — الجديد هندسي مجرد\n  - CONFLICT-019 يحل جزئيًا: Watermark الجديد ليس 11% أعلى-يمين بظل مزدوج ولا 14% أسفل-يمين بلا ظل — هو شكل هندسي مجرد صغير جدًا — التفاصيل في PD-I05\n\n  2. Motion Signature:\n  - حركة \"ختم/قلب\" صغيرة (150-200ms) عند الحفظ/الإضافة لـCollection — Small stamp/flip motion 150-200ms on Save/Add to Collection\n  - توقيع حركي فريد لا يوجد في منافسين — Unique motion signature competitors don't have\n  - يظهر فقط عند الفعل الإيجابي (Save / Add to Collection) — Only on positive action\n  - يُحدد في PD-I09 — منحنى، توقيت، trigger — Details in PD-I09\n  - يتوافق مع P-06 Save is core CTA + P-07 Flat Saves + P-09 Core Loop Save/Share/Use + P-34 Follow\n\n  3. chips اسم الشخصية:\n  - تحت بعض البطاقات (اختياري) — Under some cards (optional)\n  - تحمل اسم الشخصية (مثال: مصطفى المومري، هديل مانع) — Character name chip (e.g. Mustafa Al-Momri)\n  - تصنيف موازٍ للـCollections — Parallel taxonomy to Collections\n  - لا يظهر في كل بطاقة — فقط في الشخصيات المعروفة — Only known characters\n  - يُحدد في PD-I06 (Reaction Card) + PD-I07 (Filters?) — Details in PD-I06 + PD-I07\n  - يستغل P-14 Search Nature + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07 اسم الشخص — Search by person name\n  - لا يظهر في كل بطاقة — optional — يحترم P-20 تنوع + P-15 Audience أي شخص في موقف\n\n  Modern UI Foundation — الأساس الحديث:\n  - Pinterest-like Masonry Grid — P-08 CONFIRMED — Presentation visual only\n  - Search فوري بلا احتكاك — P-01 Search equal to browsing + P-14 Search Nature + DECISION-007 Value قابل للبحث\n  - Spacing واسع (Linear-style) — Linear-style spacing — حديث\n  - كل الأزرار/التنقل/الحالات نظام واحد صارم — All buttons/navigation/states one strict system\n  - Account flows قياسية بالكامل — Standard account flows — لا تراث في الـUI\n  - لا \"تراث\" في الـUI — No heritage in UI — يرفض المتحف\n  - يتوافق مع P-08 Pinterest-like + IA-01 Home=Library + IA-04 Account Menu/Sheet + P-03 No social feed REJECTED\n\n  Content Art Direction — توجيه فن المحتوى:\n  - الـthumbnails تُقص لإطار موحد — Thumbnails cropped to unified frame — يتوافق مع DECISION-013 بدون فراغ أسود no black bars — يملأ الإطار\n  - الـCaptions قصيرة بلهجة يمنية — Short captions in Yemeni dialect — يتوافق مع B-02 مثل شعبي رقمي + P-15 لهجة يمنية + P-20 هوية يمنية\n  - التصنيف يعتمد على الشخصيات كطبقة اكتشاف — Taxonomy based on characters as discovery layer — chips + Collections + Search\n  - التركيز على \"مين قالها\" أكثر من \"شو قالها\" — Focus on who said it more than what was said — Character-driven discovery\n  - يتوافق مع P-12 Value منتقاة + بجودة عالية + هوية يمنية + P-13 Library Size 300-500 + P-20 بياناته جاهزة اسم الشخص\n\n  الاختبارات التي اجتازها:\n  1. اختبار الإخفاء/الإظهار: أخفِ chips + motion + watermark → Pinterest عادي — أضفها → YemReact واضح — Hide/Show test passed\n  2. اختبار المتحف: لا رموز ثقافية مباشرة (لا كاسيت، لا قمرية، لا خنجر) — لا تكثيف ثقافي — لا خط يد غير رسمي — Museum test passed — No direct cultural symbols\n  3. اختبار الحداثة: Pinterest + Linear + Superhuman — حديث 100% — Modernity test passed — Modern Product First\n\n  Revisable — مرن:\n  - القرار يحدد الشخصية العامة — لا التفاصيل — General personality not details\n  - التفاصيل في PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 Typography + PD-I05 Watermark + PD-I06 Reaction Card + PD-I09 Motion\n  - يمكن تعديل أي Anchor لاحقًا — Watermark شكل/حجم/مكان PD-I05 — Motion منحنى/توقيت PD-I09 — chips متى/حجم/لون PD-I06+PD-I07\n\n  Terminology:\n  - Brand Direction → اتجاه الهوية — الشخصية العامة\n  - Al-Khatm → الختم — بصمة استوديو — Studio stamp\n  - Signature Anchors → المراسي المميزة — Watermark + Motion + chips\n  - Watermark → العلامة المائية — شكل هندسي مجرد صغير\n  - Motion Signature → التوقيع الحركي — حركة ختم/قلب 150-200ms\n  - chips → شرائح اسم الشخصية — تصنيف موازٍ\n  - Modern Product First, Yemeni Character Second → منتج حديث أولًا، طابع يمني ثانيًا\n  - Museum → متحف — ثقافة تسيطر على الموقع — مرفوض\n  ```\n
+  ```\n  Persona: منهجي، واثق، الشخصيات هي البطل — Systematic, Confident, Characters are Hero\n  Mood: منتج له نظام هوية صغير يتكرر بثقة — يشبه بصمة استوديو لا زخرفة — المنتج has small identity system repeating confidently — like studio stamp not decoration\n\n  الفلسفة:\n  - البصمة تُبنى حول نظام العلامة + الحركة — الهوية built around Mark النظام + الحركة\n  - الشخصية اليمنية تتحول إلى بنية تصنيف (chips) بدل زخرفة سطحية — Yemeni character becomes taxonomy structure not surface decoration\n  - يستغل حقيقة بنيوية: المحتوى فيه شخصيات يمنية بالاسم (ميزة لا يملكها Giphy/Pinterest) — Leverages structural truth: content has Yemeni characters by name (advantage Giphy/Pinterest don't have)\n  - Modern المنتج First, Yemeni Character Second — منتج حديث أولًا، طابع يمني ثانيًا — DeepSeek philosophy — ChatGPT approved\n\n  الـ 3 Signature Anchors — المراسي الثلاثة المميزة:\n\n  1. العلامة المائية موحد:\n  - شكل هندسي مجرد صغير جدًا (ليس رمزًا ثقافيًا) — Very small abstract geometric shape (not cultural symbol)\n  - زاوية ثابتة من كل وسائط — Fixed corner of all media\n  - يظهر في كل رياكشن (فيديو + صور) — Appears in all reactions\n  - مكان محدد: يُحدد في PD-I05 — Location TBD in PD-I05\n  - يخلف B-07 القديم (تقشّر ورقي بزاوية + Qussasa) — B-07 الآن HISTORICAL — الجديد هندسي مجرد\n  - CONFLICT-019 يحل جزئيًا: العلامة المائية الجديد ليس 11% أعلى-يمين بظل مزدوج ولا 14% أسفل-يمين بلا ظل — هو شكل هندسي مجرد صغير جدًا — التفاصيل في PD-I05\n\n  2. الحركة Signature:\n  - حركة \"ختم/قلب\" صغيرة (150-200ms) عند الحفظ/الإضافة لـCollection — Small stamp/flip motion 150-200ms on Save/Add to Collection\n  - توقيع حركي فريد لا يوجد في منافسين — Unique motion signature competitors don't have\n  - يظهر فقط عند الفعل الإيجابي (Save / Add to Collection) — فقط on positive action\n  - يُحدد في PD-I09 — منحنى، توقيت، trigger — التفاصيل in PD-I09\n  - يتوافق مع P-06 Save is core CTA + P-07 Flat المحفوظات + P-09 Core Loop Save/Share/Use + P-34 Follow\n\n  3. chips اسم الشخصية:\n  - تحت بعض البطاقات (اختياري) — Under some cards (optional)\n  - تحمل اسم الشخصية (مثال: مصطفى المومري، هديل مانع) — Character name chip (e.g. Mustafa Al-Momri)\n  - تصنيف موازٍ للـالمجموعات — Parallel taxonomy to المجموعات\n  - لا يظهر في كل بطاقة — فقط في الشخصيات المعروفة — فقط known characters\n  - يُحدد في PD-I06 (Reaction البطاقة) + PD-I07 (Filters?) — التفاصيل in PD-I06 + PD-I07\n  - يستغل P-14 البحث Nature + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07 اسم الشخص — البحث by person name\n  - لا يظهر في كل بطاقة — optional — يحترم P-20 تنوع + P-15 Audience أي شخص في موقف\n\n  Modern UI Foundation — الأساس الحديث:\n  - Pinterest-like Masonry Grid — P-08 CONFIRMED — طريقة العرض visual only\n  - البحث فوري بلا احتكاك — P-01 البحث equal to browsing + P-14 البحث Nature + DECISION-007 Value قابل للبحث\n  - Spacing واسع (Linear-style) — Linear-style spacing — حديث\n  - كل الأزرار/التنقل/الحالات نظام واحد صارم — All buttons/navigation/states one strict system\n  - الحساب flows قياسية بالكامل — Standard account flows — لا تراث في الـUI\n  - لا \"تراث\" في الـUI — No heritage in UI — يرفض المتحف\n  - يتوافق مع P-08 Pinterest-like + IA-01 Home=المكتبة + IA-04 الحساب Menu/Sheet + P-03 No social feed REJECTED\n\n  المحتوى Art Direction — توجيه فن المحتوى:\n  - الـthumbnails تُقص لإطار موحد — Thumbnails cropped to unified frame — يتوافق مع DECISION-013 بدون فراغ أسود no black bars — يملأ الإطار\n  - الـCaptions قصيرة بلهجة يمنية — Short captions in Yemeni dialect — يتوافق مع B-02 مثل شعبي رقمي + P-15 لهجة يمنية + P-20 هوية يمنية\n  - التصنيف يعتمد على الشخصيات كطبقة اكتشاف — Taxonomy based on characters as discovery layer — chips + المجموعات + البحث\n  - التركيز على \"مين قالها\" أكثر من \"شو قالها\" — Focus on who said it more than what was said — Character-driven discovery\n  - يتوافق مع P-12 Value منتقاة + بجودة عالية + هوية يمنية + P-13 المكتبة Size 300-500 + P-20 بياناته جاهزة اسم الشخص\n\n  الاختبارات التي اجتازها:\n  1. اختبار الإخفاء/الإظهار: أخفِ chips + motion + watermark → Pinterest عادي — أضفها → YemReact واضح — Hide/Show test passed\n  2. اختبار المتحف: لا رموز ثقافية مباشرة (لا كاسيت، لا قمرية، لا خنجر) — لا تكثيف ثقافي — لا خط يد غير رسمي — Museum test passed — No direct cultural symbols\n  3. اختبار الحداثة: Pinterest + Linear + Superhuman — حديث 100% — Modernity test passed — Modern المنتج First\n\n  Revisable — مرن:\n  - القرار يحدد الشخصية العامة — لا التفاصيل — General personality not details\n  - التفاصيل في PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 Reaction البطاقة + PD-I09 الحركة\n  - يمكن تعديل أي Anchor لاحقًا — العلامة المائية شكل/حجم/مكان PD-I05 — الحركة منحنى/توقيت PD-I09 — chips متى/حجم/لون PD-I06+PD-I07\n\n  Terminology:\n  - العلامة Direction → اتجاه الهوية — الشخصية العامة\n  - Al-Khatm → الختم — بصمة استوديو — Studio stamp\n  - Signature Anchors → المراسي المميزة — العلامة المائية + الحركة + chips\n  - العلامة المائية → العلامة المائية — شكل هندسي مجرد صغير\n  - الحركة Signature → التوقيع الحركي — حركة ختم/قلب 150-200ms\n  - chips → شرائح اسم الشخصية — تصنيف موازٍ\n  - Modern المنتج First, Yemeni Character Second → منتج حديث أولًا، طابع يمني ثانيًا\n  - Museum → متحف — ثقافة تسيطر على الموقع — مرفوض\n  ```\n
 
-**Reason:**
+**السبب:**
 
-1) يحل PD-I01 Brand Direction — Stage 4 Identity Re-Foundation — رحلة اختيار منهجية: Claude 4.5 4 اتجاهات أولى متحف مرفوضة → DeepSeek فلسفة Modern Product First, Yemeni Character Second → ChatGPT مراجعة + Content Art Direction → Claude 4.5 4 اتجاهات ثانية حديثة + بصمة خفيفة → 4 Artifacts بصرية HTML mockups → حمدان اختار Direction C الختم — قرار مؤسس
-2) يتوافق مع DECISION-001 Product Definition Hybrid مكتبة مصنفة مسبقًا قابلة للبحث جاهزة للاستخدام الفوري — Modern UI Foundation Pinterest-like Masonry + Search فوري + Spacing واسع Linear-style — حديث 100% — لا متحف
-3) يستغل حقيقة بنيوية لا يملكها المنافسون: المحتوى فيه شخصيات يمنية بالاسم (مصطفى المومري، هديل مانع) — ميزة Giphy/Pinterest لا يملكانها — chips اسم الشخصية تصنيف موازٍ للـCollections — P-32 Collections as Primary Taxonomy + P-33 Admin-Only Curated + P-34 Multi+Follow+SEO — الآن chips طبقة اكتشاف ثانية — P-14 Search Nature اسم الشخص + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07
-4) يحل CONFLICT-019 جزئيًا: Watermark القديم 11% vs 14% — الآن Watermark الجديد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — مكان محدد يُحدد في PD-I05 — ليس 11% أعلى-يمين بظل مزدوج ولا 14% أسفل-يمين بلا ظل — تفاصيل PD-I05 — B-07 القديم يصبح HISTORICAL — الجديد هندسي مجرد
-5) يتوافق مع P-06 Save is core CTA + P-07 Flat Saves + P-09 Core Loop Save/Share/Use + P-34 Follow — Motion Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة لـCollection — توقيع حركي فريد — يظهر فقط عند الفعل الإيجابي — يعزز Save CTA
-6) يرفض المتحف كفلسفة — لا رموز ثقافية مباشرة (لا كاسيت، لا قمرية، لا خنجر، لا خنجر يمني، لا زخارف) — لا تكثيف ثقافي — لا خط يد غير رسمي — اختبار المتحف — Modern Product First — يتوافق مع B-02 مثل شعبي رقمي + B-03 خذها حطها يمنية + P-15 Audience أي شخص في موقف + P-20 هوية يمنية لهجة/سياق/شخص معروف بدون رموز مباشرة
-7) يتوافق مع DECISION-013 Aspect Ratio أي مقاس مسموح + لا فراغ أسود + Watermark+Qussasa ديناميكي — الآن Watermark موحد شكل هندسي مجرد صغير جدًا زاوية ثابتة — يعمل على أي مقاس — Thumbnails تُقص لإطار موحد — بدون فراغ أسود
-8) يتوافق مع Stage 3 CLOSED — P-12 Value منتقاة + قابلة للبحث + جاهزة + P-13 300-500 + P-20 Rubric 6 + P-25 Pipeline لقطات قصيرة من مواقع التواصل + P-27 Duration 2-60s + P-29 Aspect أي مقاس — لا تعارض — Brand Direction يبني فوق Content & Editorial System — لا يلغيه
-9) يفتح Stage 4 — PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 Typography + PD-I05 Watermark + PD-I06 Reaction Card + PD-I09 Motion — تفاصيل لاحقة — هذا القرار يحدد الشخصية العامة لا التفاصيل
+1) يحل PD-I01 العلامة Direction — المرحلة 4 إعادة تأسيس الهوية — رحلة اختيار منهجية: Claude 4.5 4 اتجاهات أولى متحف مرفوضة → DeepSeek فلسفة Modern المنتج First, Yemeni Character Second → ChatGPT مراجعة + المحتوى Art Direction → Claude 4.5 4 اتجاهات ثانية حديثة + بصمة خفيفة → 4 Artifacts بصرية HTML mockups → حمدان اختار Direction C الختم — قرار مؤسس
+2) يتوافق مع DECISION-001 تعريف المنتج Hybrid مكتبة مصنفة مسبقًا قابلة للبحث جاهزة للاستخدام الفوري — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing واسع Linear-style — حديث 100% — لا متحف
+3) يستغل حقيقة بنيوية لا يملكها المنافسون: المحتوى فيه شخصيات يمنية بالاسم (مصطفى المومري، هديل مانع) — ميزة Giphy/Pinterest لا يملكانها — chips اسم الشخصية تصنيف موازٍ للـالمجموعات — P-32 المجموعات بوصفها التصنيف الأساسي + P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — الآن chips طبقة اكتشاف ثانية — P-14 طبيعة البحث اسم الشخص + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07
+4) يحل CONFLICT-019 جزئيًا: العلامة المائية القديم 11% vs 14% — الآن العلامة المائية الجديد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — مكان محدد يُحدد في PD-I05 — ليس 11% أعلى-يمين بظل مزدوج ولا 14% أسفل-يمين بلا ظل — تفاصيل PD-I05 — B-07 القديم يصبح HISTORICAL — الجديد هندسي مجرد
+5) يتوافق مع P-06 Save is core CTA + P-07 قائمة المحفوظات الموحدة + P-09 الحلقة الأساسية Save/Share/Use + P-34 Follow — الحركة Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة لـCollection — توقيع حركي فريد — يظهر فقط عند الفعل الإيجابي — يعزز Save CTA
+6) يرفض المتحف كفلسفة — لا رموز ثقافية مباشرة (لا كاسيت، لا قمرية، لا خنجر، لا خنجر يمني، لا زخارف) — لا تكثيف ثقافي — لا خط يد غير رسمي — اختبار المتحف — Modern المنتج First — يتوافق مع B-02 مثل شعبي رقمي + B-03 خذها حطها يمنية + P-15 Audience أي شخص في موقف + P-20 هوية يمنية لهجة/سياق/شخص معروف بدون رموز مباشرة
+7) يتوافق مع DECISION-013 نسبة أبعاد العرض أي مقاس مسموح + لا فراغ أسود + العلامة المائية+Qussasa ديناميكي — الآن العلامة المائية موحد شكل هندسي مجرد صغير جدًا زاوية ثابتة — يعمل على أي مقاس — Thumbnails تُقص لإطار موحد — بدون فراغ أسود
+8) يتوافق مع المرحلة 3 CLOSED — P-12 Value منتقاة + قابلة للبحث + جاهزة + P-13 300-500 + P-20 Rubric 6 + P-25 مسار المعالجة لقطات قصيرة من مواقع التواصل + P-27 المدة 2-60s + P-29 الأبعاد أي مقاس — لا تعارض — العلامة Direction يبني فوق نظام المحتوى والتحرير — لا يلغيه
+9) يفتح المرحلة 4 — PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 بطاقة الرياكشن + PD-I09 الحركة — تفاصيل لاحقة — هذا القرار يحدد الشخصية العامة لا التفاصيل
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - Direction A — الزاوية (آمنة جدًا، بصمة 2-3px ضئيلة) — REJECTED per DECISION-I01 — بصمة ضئيلة جدًا — لا تكفي كهوية — آمنة جدًا
 - Direction B — الحرف (خط عربي فقط — لا يكفي كهوية) — REJECTED per DECISION-I01 — خط عربي فقط لا يكفي — يحتاج نظام علامة + حركة
 - Direction D — الإيقاع (بصمة ضعيفة جدًا) — REJECTED per DECISION-I01 — بصمة ضعيفة — لا توقيع واضح
-- الاتجاهات الأربعة الأولى (الترانزستور، قمرية، السوق، المثل) — REJECTED per DECISION-I01 — كلها متحف — ثقافة تسيطر على الموقع — مرفوضة — Modern Product First, Yemeni Character Second تفوق عليها
+- الاتجاهات الأربعة الأولى (الترانزستور، قمرية، السوق، المثل) — REJECTED per DECISION-I01 — كلها متحف — ثقافة تسيطر على الموقع — مرفوضة — Modern المنتج First, Yemeni Character Second تفوق عليها
 - كل الرموز اليمنية المباشرة (كاسيت، قمرية، خنجر، زخارف) — REJECTED per DECISION-I01 — متحف — لا رموز مباشرة — اختبار المتحف
 - "المتحف" كفلسفة — REJECTED per DECISION-I01 — ثقافة تسيطر — نريد منتج حديث أولًا — DeepSeek philosophy
 
-**Impact:**
+**الأثر:**
 
-- PD-I01 CLOSED — Stage 4 Identity Re-Foundation OPEN — PD-I01 Brand Direction — Direction C الختم — ACCEPTED 2026-09-21 — 66 → 68 facts
-- P-35 NEW: Brand Direction — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood منتج له نظام هوية صغير يتكرر بثقة بصمة استوديو لا زخرفة — فلسفة Modern Product First, Yemeni Character Second — البصمة حول نظام العلامة+الحركة — الشخصية اليمنية بنية تصنيف chips بدل زخرفة — يستغل حقيقة بنيوية شخصيات يمنية بالاسم ميزة لا يملكها Giphy/Pinterest — 3 Signature Anchors Watermark موحد شكل هندسي مجرد صغير جدًا زاوية ثابتة كل رياكشن + Motion Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة + chips اسم الشخصية تحت بعض البطاقات اختياري تصنيف موازٍ للـCollections — Modern UI Foundation Pinterest-like Masonry + Search فوري + Spacing واسع Linear-style + نظام واحد صارم + Account flows قياسية + لا تراث في UI — Content Art Direction thumbnails تُقص لإطار موحد + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — اختبارات اجتازها إخفاء/إظهار + متحف + حداثة — Revisable مرن — تفاصيل PD-I02+I03+I04+I05+I06+I09
-- Canonical Facts: 66 → 67 (9 brand + 34 product? actually 9 brand + 35 product + 6 IA + 10 technical + 8 security = 68? but 66→67 per count — P-35)
-- B-01 to B-08 — Brand v1.0 LOCKED — الآن HISTORICAL / SUPERSEDED partially — B-07 Watermark تقشّر ورقي + Qussasa يصبح HISTORICAL — الجديد Watermark هندسي مجرد — B-04 Qussasa Mark يصبح HISTORICAL — الجديد chips اسم الشخصية — B-06 9 category colors محفوظة للدراسة Stage4 → الآن قد تُدرس في PD-I03 Colors لكن Direction C لا رموز ثقافية مباشرة — لا تكثيف — B-01 Brand v1.0 LOCKED exists يبقى كمرجع تاريخي لكن Direction الجديد يتفوق — يحتاج مراجعة Stage 4
-- CONFLICT-019 Watermark Spec 11% vs 14% — يحل جزئيًا — Watermark الجديد شكل هندسي مجرد صغير — ليس 11% ولا 14% — تفاصيل PD-I05 — CONFLICT-019 يبقى OPEN حتى PD-I05 يحدد مكان/حجم/شكل نهائي — لكن المبدأ تغير من تقشّر+Qussasa إلى هندسي مجرد
-- P-06 Save core CTA + P-07 Flat Saves + P-09 Core Loop + P-34 Follow — متوافق — Motion Signature يعزز Save
-- P-14 Search Nature + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07 — متوافق — chips اسم الشخصية تصنيف موازٍ يعزز Search by person
-- P-32 Collections as Primary Taxonomy + P-33 Admin-Only Curated + P-34 Multi+Follow+SEO — متوافق — chips طبقة اكتشاف ثانية موازية للـCollections — لا تعارض
-- P-29 Aspect Ratio أي مقاس مسموح + لا فراغ أسود — متوافق — Watermark موحد + thumbnails تُقص لإطار موحد — بدون فراغ أسود
-- Stage 3 CLOSED — 66 facts — لا تعارض مع Stage 4 Brand Direction — Brand Direction يبني فوق Content & Editorial System — لا يلغيه — P-12 Value + P-13 300-500 + P-20 Rubric + P-25 Pipeline + P-27 Duration + P-29 Aspect كلها تبقى
-- Stage 4 — Experience & Identity — الآن OPEN — PD-I01 CLOSED — يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 Typography + PD-I05 Watermark + PD-I06 Reaction Card + PD-I09 Motion — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-07 Watermark تقشّر+Qussasa → HISTORICAL SUPERSEDED by DECISION-I01 Watermark هندسي مجرد — B-04 Qussasa Mark → HISTORICAL — Brand v1.0 LOCKED → HISTORICAL reference — CONFLICT-019 partially resolved — PD-14 Watermark Spec OLD → SUPERSEDED by PD-I05 NEW
-- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — Brand Direction الختم — Stage 4 OPEN
-- NEXT: Stage 4 — PD-I02 Logo/Mark — HISTORY+EVIDENCE فقط — ما هي العلامة الجديدة؟ هل Qussasa تبقى أم شكل هندسي مجرد؟ — بانتظار أمر حمدان
+- PD-I01 CLOSED — المرحلة 4 إعادة تأسيس الهوية OPEN — PD-I01 العلامة Direction — Direction C الختم — ACCEPTED 2026-09-21 — 66 → 68 facts
+- P-35 NEW: العلامة Direction — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood منتج له نظام هوية صغير يتكرر بثقة بصمة استوديو لا زخرفة — فلسفة Modern المنتج First, Yemeni Character Second — البصمة حول نظام العلامة+الحركة — الشخصية اليمنية بنية تصنيف chips بدل زخرفة — يستغل حقيقة بنيوية شخصيات يمنية بالاسم ميزة لا يملكها Giphy/Pinterest — 3 Signature Anchors العلامة المائية موحد شكل هندسي مجرد صغير جدًا زاوية ثابتة كل رياكشن + الحركة Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة + chips اسم الشخصية تحت بعض البطاقات اختياري تصنيف موازٍ للـالمجموعات — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing واسع Linear-style + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — المحتوى Art Direction thumbnails تُقص لإطار موحد + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — اختبارات اجتازها إخفاء/إظهار + متحف + حداثة — Revisable مرن — تفاصيل PD-I02+I03+I04+I05+I06+I09
+- الحقائق الكانونية: 66 → 67 (9 brand + 34 product? actually 9 brand + 35 product + 6 IA + 10 technical + 8 security = 68? but 66→67 per count — P-35)
+- B-01 to B-08 — العلامة v1.0 LOCKED — الآن HISTORICAL / SUPERSEDED partially — B-07 العلامة المائية تقشّر ورقي + Qussasa يصبح HISTORICAL — الجديد العلامة المائية هندسي مجرد — B-04 Qussasa Mark يصبح HISTORICAL — الجديد chips اسم الشخصية — B-06 9 category colors محفوظة للدراسة المرحلة4 → الآن قد تُدرس في PD-I03 Colors لكن Direction C لا رموز ثقافية مباشرة — لا تكثيف — B-01 العلامة v1.0 LOCKED exists يبقى كمرجع تاريخي لكن Direction الجديد يتفوق — يحتاج مراجعة المرحلة 4
+- CONFLICT-019 العلامة المائية Spec 11% vs 14% — يحل جزئيًا — العلامة المائية الجديد شكل هندسي مجرد صغير — ليس 11% ولا 14% — تفاصيل PD-I05 — CONFLICT-019 يبقى OPEN حتى PD-I05 يحدد مكان/حجم/شكل نهائي — لكن المبدأ تغير من تقشّر+Qussasa إلى هندسي مجرد
+- P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة + P-09 الحلقة الأساسية + P-34 Follow — متوافق — الحركة Signature يعزز Save
+- P-14 طبيعة البحث + P-20 بياناته جاهزة اسم الشخص + OPEN-Q-07 — متوافق — chips اسم الشخصية تصنيف موازٍ يعزز البحث by person
+- P-32 المجموعات بوصفها التصنيف الأساسي + P-33 المشرف-فقط Curated + P-34 Multi+Follow+SEO — متوافق — chips طبقة اكتشاف ثانية موازية للـالمجموعات — لا تعارض
+- P-29 نسبة أبعاد العرض أي مقاس مسموح + لا فراغ أسود — متوافق — العلامة المائية موحد + thumbnails تُقص لإطار موحد — بدون فراغ أسود
+- المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 العلامة Direction — العلامة Direction يبني فوق نظام المحتوى والتحرير — لا يلغيه — P-12 Value + P-13 300-500 + P-20 Rubric + P-25 مسار المعالجة + P-27 المدة + P-29 الأبعاد كلها تبقى
+- المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED — يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 بطاقة الرياكشن + PD-I09 الحركة — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-07 العلامة المائية تقشّر+Qussasa → HISTORICAL SUPERSEDED by DECISION-I01 العلامة المائية هندسي مجرد — B-04 Qussasa Mark → HISTORICAL — العلامة v1.0 LOCKED → HISTORICAL reference — CONFLICT-019 partially resolved — PD-14 العلامة المائية Spec OLD → SUPERSEDED by PD-I05 NEW
+- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — العلامة Direction الختم — المرحلة 4 OPEN
+- NEXT: المرحلة 4 — PD-I02 Logo/Mark — HISTORY+EVIDENCE فقط — ما هي العلامة الجديدة؟ هل Qussasa تبقى أم شكل هندسي مجرد؟ — بانتظار أمر حمدان
 
-**Stage:** Stage 4 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED 2026-09-21 — Brand Direction الختم — NEXT PD-I02 + PD-I05 + PD-I09 + PD-I06
+**المرحلة:** المرحلة 4 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED 2026-09-21 — العلامة Direction الختم — NEXT PD-I02 + PD-I05 + PD-I09 + PD-I06
 
-**Evidence:** Claude 4.5 4 directions first (Transistor, Qamaria, Souq, Mathal) → Rejected Museum — DeepSeek philosophy Modern Product First, Yemeni Character Second — ChatGPT review + Content Art Direction — Claude 4.5 4 directions second (Angle, Letter, Khatm, Rhythm) — 4 Artifacts HTML mockups visual — Hamdan chose Direction C Al-Khatm — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو — 3 Signature Anchors Watermark+Motion+chips — Modern UI Pinterest-like Masonry + Search instant + Spacing Linear + No heritage in UI — Content Art Direction thumbnails cropped unified + Captions Yemeni dialect + Character taxonomy — Tests Hide/Show + Museum + Modernity passed — S10 Brand v1.0 LOCKED historical — B-02 B-03 — P-01 to P-34 — DECISION-013 Aspect + CONFLICT-019 — Stage 3 CLOSED 66 facts
+**الأدلة:** Claude 4.5 4 directions first (Transistor, Qamaria, Souq, Mathal) → Rejected Museum — DeepSeek philosophy Modern المنتج First, Yemeni Character Second — ChatGPT review + المحتوى Art Direction — Claude 4.5 4 directions second (Angle, Letter, Khatm, Rhythm) — 4 Artifacts HTML mockups visual — Hamdan chose Direction C Al-Khatm — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو — 3 Signature Anchors العلامة المائية+الحركة+chips — Modern UI شبكة Masonry على نمط Pinterest + البحث instant + Spacing Linear + No heritage in UI — المحتوى Art Direction thumbnails cropped unified + Captions Yemeni dialect + Character taxonomy — Tests Hide/Show + Museum + Modernity passed — S10 العلامة v1.0 LOCKED historical — B-02 B-03 — P-01 to P-34 — DECISION-013 الأبعاد + CONFLICT-019 — المرحلة 3 CLOSED 66 facts
 
 ---
 
-## Topic 11 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED — Stage 4 — Brand Direction الختم
+## الموضوع 11 — PD-I01 — CLOSED — DECISION-I01 ACCEPTED — المرحلة 4 — العلامة Direction الختم
 
-- Brand Direction: Direction C — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو لا زخرفة — Modern Product First, Yemeni Character Second — DeepSeek + ChatGPT
-- رحلة: Claude 4.5 4 أولى متحف مرفوضة (ترانزستور، قمرية، السوق، المثل) → DeepSeek فلسفة حديث أولًا يمني ثانيًا → ChatGPT مراجعة + Content Art Direction → Claude 4.5 4 ثانية (الزاوية، الحرف، الختم، الإيقاع) حديثة بصمة خفيفة → 4 Artifacts HTML mockups → حمدان اختار C الختم
-- 3 Signature Anchors: 1) Watermark موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي زاوية ثابتة كل رياكشن مكان يُحدد PD-I05 — 2) Motion Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة لـCollection توقيع فريد — 3) chips اسم الشخصية تحت بعض البطاقات اختياري مثال مصطفى المومري هديل مانع تصنيف موازٍ للـCollections لا يظهر في كل بطاقة فقط المعروفة
-- Modern UI Foundation: Pinterest-like Masonry Grid + Search فوري بلا احتكاك + Spacing واسع Linear-style + نظام واحد صارم + Account flows قياسية + لا تراث في UI — P-08 + IA-01 + IA-04 + P-03 متوافق
-- Content Art Direction: thumbnails تُقص لإطار موحد بدون فراغ أسود + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — P-12 + P-20 + P-15 متوافق
+- العلامة Direction: Direction C — الختم (Al-Khatm) — Persona منهجي واثق الشخصيات هي البطل — Mood بصمة استوديو لا زخرفة — Modern المنتج First, Yemeni Character Second — DeepSeek + ChatGPT
+- رحلة: Claude 4.5 4 أولى متحف مرفوضة (ترانزستور، قمرية، السوق، المثل) → DeepSeek فلسفة حديث أولًا يمني ثانيًا → ChatGPT مراجعة + المحتوى Art Direction → Claude 4.5 4 ثانية (الزاوية، الحرف، الختم، الإيقاع) حديثة بصمة خفيفة → 4 Artifacts HTML mockups → حمدان اختار C الختم
+- 3 Signature Anchors: 1) العلامة المائية موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي زاوية ثابتة كل رياكشن مكان يُحدد PD-I05 — 2) الحركة Signature حركة ختم/قلب 150-200ms عند الحفظ/الإضافة لـCollection توقيع فريد — 3) chips اسم الشخصية تحت بعض البطاقات اختياري مثال مصطفى المومري هديل مانع تصنيف موازٍ للـالمجموعات لا يظهر في كل بطاقة فقط المعروفة
+- Modern UI Foundation: شبكة Masonry على نمط Pinterest + البحث فوري بلا احتكاك + Spacing واسع Linear-style + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — P-08 + IA-01 + IA-04 + P-03 متوافق
+- المحتوى Art Direction: thumbnails تُقص لإطار موحد بدون فراغ أسود + Captions قصيرة لهجة يمنية + تصنيف يعتمد على الشخصيات كطبقة اكتشاف + تركيز مين قالها أكثر من شو قالها — P-12 + P-20 + P-15 متوافق
 - اختبارات: إخفاء/إظهار Pinterest عادي → YemReact واضح + متحف لا رموز مباشرة + حداثة Pinterest+Linear+Superhuman حديث 100%
 - REJECTED: Direction A الزاوية آمنة جدًا بصمة 2-3px + Direction B الحرف خط عربي فقط + Direction D الإيقاع بصمة ضعيفة + 4 الأولى متحف + كل الرموز اليمنية المباشرة + المتحف كفلسفة
-- Impact: P-35 Brand Direction الختم — 66→68 facts — B-01 to B-08 Brand v1.0 LOCKED الآن HISTORICAL partially B-07 تقشّر+Qussasa → هندسي مجرد B-04 Qussasa → chips CONFLICT-019 partially resolved Watermark جديد هندسي مجرد ليس 11% ولا 14% تفاصيل PD-I05 — P-06 Save+Motion متوافق — P-14 Search+chips متوافق — P-32 Collections+chips طبقة ثانية موازية — P-29 Aspect+Watermark موحد+thumbnails مقصوصة — Stage3 CLOSED لا تعارض — Stage4 OPEN PD-I01 CLOSED يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 Typography + PD-I05 Watermark + PD-I06 Reaction Card + PD-I09 Motion — لا كود/Git/DB توثيق فقط
-- NEXT: Stage 4 — PD-I02 Logo/Mark + PD-I05 Watermark + PD-I09 Motion + PD-I06 Reaction Card — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — تفاصيل PD-I02+I03+I04+I05+I06+I09 تحدد التفاصيل — هذا القرار شخصية عامة لا تفاصيل
+- الأثر: P-35 العلامة Direction الختم — 66→68 facts — B-01 to B-08 العلامة v1.0 LOCKED الآن HISTORICAL partially B-07 تقشّر+Qussasa → هندسي مجرد B-04 Qussasa → chips CONFLICT-019 partially resolved العلامة المائية جديد هندسي مجرد ليس 11% ولا 14% تفاصيل PD-I05 — P-06 Save+الحركة متوافق — P-14 البحث+chips متوافق — P-32 المجموعات+chips طبقة ثانية موازية — P-29 الأبعاد+العلامة المائية موحد+thumbnails مقصوصة — المرحلة3 CLOSED لا تعارض — المرحلة4 OPEN PD-I01 CLOSED يفتح PD-I02 Logo/Mark + PD-I03 Colors + PD-I04 الطباعة + PD-I05 العلامة المائية + PD-I06 بطاقة الرياكشن + PD-I09 الحركة — لا كود/Git/DB توثيق فقط
+- NEXT: المرحلة 4 — PD-I02 Logo/Mark + PD-I05 العلامة المائية + PD-I09 الحركة + PD-I06 بطاقة الرياكشن — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — تفاصيل PD-I02+I03+I04+I05+I06+I09 تحدد التفاصيل — هذا القرار شخصية عامة لا تفاصيل
 
 
-## DECISION-I02 — Qussasa Mark v1.0 Adopted As-Is — ACCEPTED — Stage 4 — PD-I02
+## DECISION-I02 — اعتماد علامة Qussasa v1.0 كما هي — ACCEPTED — المرحلة 4 — PD-I02
 
-- **Status:** ACCEPTED — CLOSED — PD-I02 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-23 — Stage 4 — Identity Re-Foundation — PD-I02 Logo/Mark
-- **Topic:** اعتماد Qussasa Mark v1.0 كما هو — بدون تحسين
+- **الحالة:** ACCEPTED — CLOSED — PD-I02 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-23 — المرحلة 4 — إعادة تأسيس الهوية — PD-I02 Logo/Mark
+- **الموضوع:** اعتماد Qussasa Mark v1.0 كما هو — بدون تحسين
 
 **Context — رحلة الاختيار:**
 
-1. DECISION-I01 Brand Direction الختم Direction C ACCEPTED 2026-09-21 — Persona منهجي واثق الشخصيات هي البطل — 3 Anchors Watermark موحد هندسي مجرد + Motion ختم/قلب + chips اسم الشخصية
+1. DECISION-I01 العلامة Direction الختم Direction C ACCEPTED 2026-09-21 — Persona منهجي واثق الشخصيات هي البطل — 3 Anchors العلامة المائية موحد هندسي مجرد + الحركة ختم/قلب + chips اسم الشخصية
 2. Claude 4.5 أنتج 4 اتجاهات جديدة للـLogo/Mark في H1-R2: Direction A الزاوية + Direction B الحرف + Direction C الختم الجديد + Direction D الإيقاع — كلها مع نسخ محسّنة مقترحة
 3. Claude اقترح Qussasa Mark Improvement في H1-R3 — تحسين Qussasa الحالي
-4. حمدان راجع: Qussasa Mark v1.0 اجتاز اختبار 8 سيناريوهات فعلية في Brand v1.0 LOCKED — يعمل 16-512px — متوافق مع Direction C الختم (التقشير = بصمة بصرية) — يوفر وقت Stage 4
+4. حمدان راجع: Qussasa Mark v1.0 اجتاز اختبار 8 سيناريوهات فعلية في العلامة v1.0 LOCKED — يعمل 16-512px — متوافق مع Direction C الختم (التقشير = بصمة بصرية) — يوفر وقت المرحلة 4
 5. القرار: اعتماد Qussasa Mark v1.0 كما هو — بدون تحسين — لا نسخ جديدة — لا Improvement
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - B-04 Qussasa Mark: مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — CONFIRMED in Brand v1.0 LOCKED — ثم في DECISION-I01 تم وضع B-04 كـ HISTORICAL جزئيًا مع B-07 Watermark peel+Qussasa → هندسي مجرد — الآن يُعاد اعتماده
-  - B-01 Brand v1.0 LOCKED exists as YemReact-Brand-v1.0-LOCKED.html — CONFIRMED — S10 says built after test on 8 real scenarios — Qussasa اجتاز 8 سيناريوهات
-  - B-07 Watermark: تقشّر ورقي بزاوية + شعار بداخله + نسخة مقواة بظل مزدوج — HISTORICAL SUPERSEDED by DECISION-I01 — الآن Watermark سيُبنى على Qussasa Mark per DECISION-I02 — يفتح PD-I05
-  - DECISION-I01 Brand Direction الختم — Direction C — 3 Anchors — Watermark موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — الآن Qussasa Mark v1.0 هو الـMark نفسه — التقشير = بصمة بصرية — متوافق مع Direction C — الختم
+- **السابق:**
+  - B-04 Qussasa Mark: مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — CONFIRMED in العلامة v1.0 LOCKED — ثم في DECISION-I01 تم وضع B-04 كـ HISTORICAL جزئيًا مع B-07 العلامة المائية peel+Qussasa → هندسي مجرد — الآن يُعاد اعتماده
+  - B-01 العلامة v1.0 LOCKED exists as YemReact-العلامة-v1.0-LOCKED.html — CONFIRMED — S10 says built after test on 8 real scenarios — Qussasa اجتاز 8 سيناريوهات
+  - B-07 العلامة المائية: تقشّر ورقي بزاوية + شعار بداخله + نسخة مقواة بظل مزدوج — HISTORICAL SUPERSEDED by DECISION-I01 — الآن العلامة المائية سيُبنى على Qussasa Mark per DECISION-I02 — يفتح PD-I05
+  - DECISION-I01 العلامة Direction الختم — Direction C — 3 Anchors — العلامة المائية موحد شكل هندسي مجرد صغير جدًا ليس رمز ثقافي — الآن Qussasa Mark v1.0 هو الـMark نفسه — التقشير = بصمة بصرية — متوافق مع Direction C — الختم
   - PD-I02 Logo/Mark كان OPEN — HISTORY+EVIDENCE done — يحتاج قرار
-  - CONFLICT-019 Watermark Spec 11% vs 14% — partially resolved by DECISION-I01 — الآن Watermark سيُبنى على Qussasa Mark — تفاصيل PD-I05
+  - CONFLICT-019 العلامة المائية Spec 11% vs 14% — partially resolved by DECISION-I01 — الآن العلامة المائية سيُبنى على Qussasa Mark — تفاصيل PD-I05
 
-- **New:**
+- **الجديد:**
 
-  **Qussasa Mark v1.0 Adopted As-Is — ACCEPTED**
+  **اعتماد علامة Qussasa v1.0 كما هي — ACCEPTED**
 
   ```
   القرار: اعتماد Qussasa Mark v1.0 كما هو — بدون تحسين
@@ -1375,15 +1375,15 @@
   Qussasa Mark v1.0:
   - مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين
   - ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd
-  - اجتاز اختبار 8 سيناريوهات فعلية في Brand v1.0 LOCKED
+  - اجتاز اختبار 8 سيناريوهات فعلية في العلامة v1.0 LOCKED
   - يعمل في كل الأحجام 16-512px
   - مفهوم: التقشير = بصمة بصرية = متوافق مع Direction C الختم
 
   السبب:
-  1. Qussasa اجتاز اختبار 8 سيناريوهات فعلية — Brand v1.0 LOCKED — S10
+  1. Qussasa اجتاز اختبار 8 سيناريوهات فعلية — العلامة v1.0 LOCKED — S10
   2. متوافق مع Direction C — الختم (التقشير = بصمة بصرية) — Direction C الختم بصمة استوديو — Qussasa تقشير = بصمة
   3. يعمل في كل الأحجام (16-512px) — لا حاجة لإعادة رسم — يوفر وقت
-  4. يوفر وقت Stage 4 للمواضيع الأكثر تأثيرًا — PD-I03 Colors + PD-I05 Watermark أكثر تأثيرًا من إعادة رسم Mark اجتاز الاختبار
+  4. يوفر وقت المرحلة 4 للمواضيع الأكثر تأثيرًا — PD-I03 Colors + PD-I05 العلامة المائية أكثر تأثيرًا من إعادة رسم Mark اجتاز الاختبار
 
   ما تم رفضه:
   - Direction A (الزاوية) — Claude — REJECTED per DECISION-I02
@@ -1393,24 +1393,24 @@
   - كل النسخ المحسّنة المقترحة من Claude في H1-R2 — REJECTED per DECISION-I02
   - Qussasa Mark Improvement (H1-R3) — لم يُنفذ — REJECTED per DECISION-I02 — لا تحسين الآن
 
-  Impact:
-  - P-36 NEW: Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة — يوفر وقت Stage 4
+  الأثر:
+  - P-36 NEW: Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة — يوفر وقت المرحلة 4
   - B-04 UPDATED: Qussasa Mark — من HISTORICAL → ACCEPTED — DECISION-I02 — Qussasa Mark v1.0 adopted as-is — مربع بزاوية مشطوفة + مثلث سالب — 16-512px — اجتاز 8 سيناريوهات
-  - PD-I02 CLOSED — Stage 4 — 2026-09-23
-  - يفتح: PD-I03 Color System + PD-I05 Watermark — Watermark سيُبنى على Qussasa Mark — PD-I05 سيحدد كيف يُبنى Watermark على Qussasa
-  - B-07 Watermark: الآن — Watermark سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05
+  - PD-I02 CLOSED — المرحلة 4 — 2026-09-23
+  - يفتح: PD-I03 اللون النظام + PD-I05 العلامة المائية — العلامة المائية سيُبنى على Qussasa Mark — PD-I05 سيحدد كيف يُبنى العلامة المائية على Qussasa
+  - B-07 العلامة المائية: الآن — العلامة المائية سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05
   - Revisable: إذا احتجنا تحسين Qussasa لاحقًا → PD جديد — لا يمنع التطوير المستقبلي — مرن
-  - No conflict Stage 3 — P-12 to P-34 + P-35 Brand Direction الختم كلها تبقى — Qussasa Mark v1.0 يبني فوقها
+  - No conflict المرحلة 3 — P-12 to P-34 + P-35 العلامة Direction الختم كلها تبقى — Qussasa Mark v1.0 يبني فوقها
   ```
 
-**Reason:**
+**السبب:**
 
-1) Qussasa اجتاز اختبار 8 سيناريوهات فعلية — Brand v1.0 LOCKED — S10 says built after test on 8 real scenarios — لا حاجة لإعادة اختراع Mark اجتاز اختبار فعلي — يوفر وقت
+1) Qussasa اجتاز اختبار 8 سيناريوهات فعلية — العلامة v1.0 LOCKED — S10 says built after test on 8 real scenarios — لا حاجة لإعادة اختراع Mark اجتاز اختبار فعلي — يوفر وقت
 2) متوافق مع Direction C — الختم (التقشير = بصمة بصرية) — DECISION-I01 Direction C الختم — Persona منهجي واثق — Mood بصمة استوديو — Qussasa تقشير ورقي بزاوية = بصمة بصرية = يطابق الختم — ليس متحف — هو بصمة — اختبار المتحف + الحداثة
-3) يعمل في كل الأحجام (16-512px) — S10 + Brand v1.0 LOCKED — لا تشويه — scalable — 16px favicon حتى 512px cover — لا حاجة لتحسين
-4) يوفر وقت Stage 4 للمواضيع الأكثر تأثيرًا — PD-I03 Colors + PD-I05 Watermark + PD-I06 Card + PD-I09 Motion أكثر تأثيرًا على تجربة المستخدم من إعادة رسم Mark اجتاز 8 سيناريوهات — Stage 4 OPEN — تركيز على الأكثر تأثيرًا
+3) يعمل في كل الأحجام (16-512px) — S10 + العلامة v1.0 LOCKED — لا تشويه — scalable — 16px favicon حتى 512px cover — لا حاجة لتحسين
+4) يوفر وقت المرحلة 4 للمواضيع الأكثر تأثيرًا — PD-I03 Colors + PD-I05 العلامة المائية + PD-I06 البطاقة + PD-I09 الحركة أكثر تأثيرًا على تجربة المستخدم من إعادة رسم Mark اجتاز 8 سيناريوهات — المرحلة 4 OPEN — تركيز على الأكثر تأثيرًا
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - Direction A — الزاوية (آمنة جدًا، بصمة 2-3px ضئيلة) — Claude — REJECTED per DECISION-I02 — آمنة جدًا — لا تكفي كهوية — Qussasa الحالي أوضح
 - Direction B — الحرف (خط عربي فقط — لا يكفي كهوية) — Claude — REJECTED per DECISION-I02 — خط عربي فقط لا يكفي — Qussasa أقوى
@@ -1419,92 +1419,92 @@
 - كل النسخ المحسّنة المقترحة من Claude في H1-R2 — REJECTED per DECISION-I02 — كلها محاولات تحسين لمطلوب اجتاز اختبار — لا حاجة
 - Qussasa Mark Improvement (H1-R3) — لم يُنفذ — REJECTED per DECISION-I02 — اقتراح تحسين Qussasa — لم يُنفذ — Qussasa v1.0 adopted as-is — Improvement مؤجل لـ PD جديد إذا احتجنا
 
-**Impact:**
+**الأثر:**
 
-- PD-I02 CLOSED — Stage 4 Identity Re-Foundation — PD-I02 Logo/Mark — ACCEPTED 2026-09-23 — 68 → 69 facts
-- P-36 NEW: Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة — يوفر وقت Stage 4 — يفتح PD-I03+PD-I05
-- B-04 UPDATED: Qussasa Mark — من HISTORICAL SUPERSEDED by DECISION-I01 → ACCEPTED — DECISION-I02 — Qussasa Mark v1.0 adopted as-is — مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — 16-512px — اجتاز 8 سيناريوهات — B-01 Brand v1.0 LOCKED reference — B-07 Watermark سيُبنى على Qussasa Mark
-- B-07 Watermark: UPDATE — Watermark سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 partially resolved remains حتى PD-I05 — Old 11% vs 14% → New Qussasa-based
-- Canonical Facts: 68 → 69 (10 brand? Actually 9 brand + 35 product + 6 IA +10 tech +8 sec =68 → 9 brand? Let's recalc: B-04 UPDATED not new count + P-36 NEW = 69) — B-04 UPDATED — P-36 NEW
-- B-01 to B-09 — Brand v1.0 LOCKED — الآن B-04 ACCEPTED — B-07 Watermark Qussasa-based — B-09 Brand Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark v1.0
-- CONFLICT-019 Watermark Spec 11% vs 14% — partially resolved by DECISION-I01 abstract geometric — الآن update: Watermark سيُبنى على Qussasa Mark — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05 يحدد مكان/حجم/شكل نهائي Qussasa-based
-- P-35 Brand Direction الختم + P-36 Qussasa Mark v1.0 — متوافق — Brand Direction + Mark — Direction C الختم + Qussasa تقشير=بصمة
-- P-06 Save core CTA + P-07 Flat Saves + P-34 Follow — متوافق — Qussasa Mark لا يؤثر على Save — Motion PD-I09 سيُبنى لاحقًا
-- P-29 Aspect Ratio أي مقاس + لا فراغ أسود — متوافق — Qussasa Mark يعمل على أي مقاس — Watermark Qussasa-based ديناميكي
-- Stage 3 CLOSED — 66 facts — لا تعارض مع Stage 4 PD-I02 — Qussasa Mark v1.0 يبني فوق Content & Editorial System — لا يلغيه
-- Stage 4 — Experience & Identity — الآن OPEN — PD-I01 CLOSED Brand Direction الختم + PD-I02 CLOSED Qussasa Mark v1.0 adopted — يفتح PD-I03 Color System + PD-I05 Watermark (Qussasa-based) + PD-I04 Typography + PD-I06 Reaction Card + PD-I09 Motion
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-04 Qussasa Mark → من HISTORICAL → ACCEPTED — DECISION-I02 — B-07 Watermark → UPDATE Qussasa-based — CONFLICT-019 partially resolved → Qussasa-based — PD-I02 CLOSED
+- PD-I02 CLOSED — المرحلة 4 إعادة تأسيس الهوية — PD-I02 Logo/Mark — ACCEPTED 2026-09-23 — 68 → 69 facts
+- P-36 NEW: Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة — يوفر وقت المرحلة 4 — يفتح PD-I03+PD-I05
+- B-04 UPDATED: Qussasa Mark — من HISTORICAL SUPERSEDED by DECISION-I01 → ACCEPTED — DECISION-I02 — Qussasa Mark v1.0 adopted as-is — مربع بزاوية علوية يمنى مشطوفة/ممزقة بتسنين + ثقب تشغيل مثلث كفراغ سالب fill-rule evenodd — 16-512px — اجتاز 8 سيناريوهات — B-01 العلامة v1.0 LOCKED reference — B-07 العلامة المائية سيُبنى على Qussasa Mark
+- B-07 العلامة المائية: UPDATE — العلامة المائية سيُبنى على Qussasa Mark — ليس abstract geometric منفصل تمامًا — هو Qussasa-based — تفاصيل PD-I05 — CONFLICT-019 partially resolved remains حتى PD-I05 — Old 11% vs 14% → الجديد Qussasa-based
+- الحقائق الكانونية: 68 → 69 (10 brand? Actually 9 brand + 35 product + 6 IA +10 tech +8 sec =68 → 9 brand? Let's recalc: B-04 UPDATED not new count + P-36 NEW = 69) — B-04 UPDATED — P-36 NEW
+- B-01 to B-09 — العلامة v1.0 LOCKED — الآن B-04 ACCEPTED — B-07 العلامة المائية Qussasa-based — B-09 العلامة Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark v1.0
+- CONFLICT-019 العلامة المائية Spec 11% vs 14% — partially resolved by DECISION-I01 abstract geometric — الآن update: العلامة المائية سيُبنى على Qussasa Mark — تفاصيل PD-I05 — CONFLICT-019 remains partially resolved حتى PD-I05 يحدد مكان/حجم/شكل نهائي Qussasa-based
+- P-35 العلامة Direction الختم + P-36 Qussasa Mark v1.0 — متوافق — العلامة Direction + Mark — Direction C الختم + Qussasa تقشير=بصمة
+- P-06 Save core CTA + P-07 قائمة المحفوظات الموحدة + P-34 Follow — متوافق — Qussasa Mark لا يؤثر على Save — الحركة PD-I09 سيُبنى لاحقًا
+- P-29 نسبة أبعاد العرض أي مقاس + لا فراغ أسود — متوافق — Qussasa Mark يعمل على أي مقاس — العلامة المائية Qussasa-based ديناميكي
+- المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 PD-I02 — Qussasa Mark v1.0 يبني فوق نظام المحتوى والتحرير — لا يلغيه
+- المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED العلامة Direction الختم + PD-I02 CLOSED Qussasa Mark v1.0 adopted — يفتح PD-I03 اللون النظام + PD-I05 العلامة المائية (Qussasa-based) + PD-I04 الطباعة + PD-I06 بطاقة الرياكشن + PD-I09 الحركة
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-04 Qussasa Mark → من HISTORICAL → ACCEPTED — DECISION-I02 — B-07 العلامة المائية → UPDATE Qussasa-based — CONFLICT-019 partially resolved → Qussasa-based — PD-I02 CLOSED
 - YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — PD-I02 مغلق — Qussasa Mark v1.0 adopted — يفتح PD-I03+PD-I05
-- NEXT: Stage 4 — PD-I03 Color System + PD-I05 Watermark Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
+- NEXT: المرحلة 4 — PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
 
-**Stage:** Stage 4 — PD-I02 — CLOSED — DECISION-I02 ACCEPTED 2026-09-23 — Qussasa Mark v1.0 Adopted As-Is — NEXT PD-I03 + PD-I05
+**المرحلة:** المرحلة 4 — PD-I02 — CLOSED — DECISION-I02 ACCEPTED 2026-09-23 — اعتماد علامة Qussasa v1.0 كما هي — NEXT PD-I03 + PD-I05
 
-**Evidence:** Brand v1.0 LOCKED YemReact-Brand-v1.0-LOCKED.html S10 says built after test on 8 real scenarios, B-04 Qussasa Mark مربع بزاوية مشطوفة + مثلث سالب fill-rule evenodd, S01 Asset Inventory overlay PNGs watermark/qs.png 200, DECISION-I01 Brand Direction الختم Direction C Persona منهجي واثق 3 Anchors Watermark+Motion+chips Modern UI Pinterest-like+Search فوري, Claude H1-R2 4 directions A B C D + H1-R3 Qussasa Improvement proposed, Hamdan chose Qussasa v1.0 as-is — اجتاز 8 سيناريوهات — متوافق Direction C تقشير=بصمة — يعمل 16-512px — يوفر وقت Stage 4, Stage 4 OPEN PD-I01 CLOSED 68 facts
+**الأدلة:** العلامة v1.0 LOCKED YemReact-العلامة-v1.0-LOCKED.html S10 says built after test on 8 real scenarios, B-04 Qussasa Mark مربع بزاوية مشطوفة + مثلث سالب fill-rule evenodd, S01 Asset Inventory overlay PNGs watermark/qs.png 200, DECISION-I01 العلامة Direction الختم Direction C Persona منهجي واثق 3 Anchors العلامة المائية+الحركة+chips Modern UI على نمط Pinterest+البحث فوري, Claude H1-R2 4 directions A B C D + H1-R3 Qussasa Improvement proposed, Hamdan chose Qussasa v1.0 as-is — اجتاز 8 سيناريوهات — متوافق Direction C تقشير=بصمة — يعمل 16-512px — يوفر وقت المرحلة 4, المرحلة 4 OPEN PD-I01 CLOSED 68 facts
 
 ---
 
-## Topic 12 — PD-I02 — CLOSED — DECISION-I02 ACCEPTED — Stage 4 — Qussasa Mark v1.0 Adopted As-Is
+## الموضوع 12 — PD-I02 — CLOSED — DECISION-I02 ACCEPTED — المرحلة 4 — اعتماد علامة Qussasa v1.0 كما هي
 
-- Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات فعلية — Brand v1.0 LOCKED — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة بصرية
-- Reason: 1) اجتاز 8 سيناريوهات 2) متوافق Direction C الختم 3) يعمل 16-512px 4) يوفر وقت Stage 4 للمواضيع الأكثر تأثيرًا PD-I03+PD-I05
+- Qussasa Mark v1.0 adopted as-is — بدون تحسين — اجتاز 8 سيناريوهات فعلية — العلامة v1.0 LOCKED — يعمل 16-512px — متوافق Direction C الختم تقشير=بصمة بصرية
+- السبب: 1) اجتاز 8 سيناريوهات 2) متوافق Direction C الختم 3) يعمل 16-512px 4) يوفر وقت المرحلة 4 للمواضيع الأكثر تأثيرًا PD-I03+PD-I05
 - Rejected: Direction A الزاوية + Direction B الحرف + Direction C الختم الجديد + Direction D الإيقاع + كل النسخ المحسّنة H1-R2 + Qussasa Improvement H1-R3 لم يُنفذ
-- Impact: P-36 Qussasa Mark v1.0 adopted — B-04 UPDATED HISTORICAL→ACCEPTED — B-07 Watermark سيُبنى على Qussasa Mark — PD-I02 CLOSED — يفتح PD-I03 Color System + PD-I05 Watermark Qussasa-based — 68→69 facts — Revisable إذا احتجنا تحسين Qussasa → PD جديد — لا يمنع التطوير المستقبلي
-- NEXT: PD-I03 Color System + PD-I05 Watermark Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- الأثر: P-36 Qussasa Mark v1.0 adopted — B-04 UPDATED HISTORICAL→ACCEPTED — B-07 العلامة المائية سيُبنى على Qussasa Mark — PD-I02 CLOSED — يفتح PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — 68→69 facts — Revisable إذا احتجنا تحسين Qussasa → PD جديد — لا يمنع التطوير المستقبلي
+- NEXT: PD-I03 اللون النظام + PD-I05 العلامة المائية Qussasa-based — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 
-## DECISION-I03 — Multi-Accent Color System — ACCEPTED — Stage 4 — PD-I03
+## DECISION-I03 — نظام الألوان متعدد اللمسات — ACCEPTED — المرحلة 4 — PD-I03
 
-- **Status:** ACCEPTED — CLOSED — PD-I03 CLOSED
-- **Decided by:** حمدان (Founder)
-- **Date:** 2026-09-23 — Stage 4 — Identity Re-Foundation — PD-I03 Color System
-- **Topic:** نظام ألوان متعدد + إعدادات المستخدم
+- **الحالة:** ACCEPTED — CLOSED — PD-I03 CLOSED
+- **صاحب القرار:** حمدان (Founder)
+- **التاريخ:** 2026-09-23 — المرحلة 4 — إعادة تأسيس الهوية — PD-I03 اللون النظام
+- **الموضوع:** نظام ألوان متعدد + إعدادات المستخدم
 
 **Context — رحلة الاختيار:**
 
-1. DECISION-I01 Brand Direction الختم Direction C ACCEPTED 2026-09-21 — Modern Product First — 3 Anchors — Modern UI Pinterest-like
-2. DECISION-I02 Qussasa Mark v1.0 Adopted As-Is ACCEPTED 2026-09-23 — مربع بزاوية مشطوفة + مثلث سالب — 16-512px — اجتاز 8 سيناريوهات
+1. DECISION-I01 العلامة Direction الختم Direction C ACCEPTED 2026-09-21 — Modern المنتج First — 3 Anchors — Modern UI على نمط Pinterest
+2. DECISION-I02 اعتماد علامة Qussasa v1.0 كما هي ACCEPTED 2026-09-23 — مربع بزاوية مشطوفة + مثلث سالب — 16-512px — اجتاز 8 سيناريوهات
 3. Claude أنتج 4 أنظمة ألوان في H1-R2/H1-R3: النظام 1 كهرماني فقط + النظام 2 نيلي + النظام 3 متعدد Accents + النظام 4 رمادي فقط — مع 3 Accents ثابتة مقترحة
-4. Prototype موقع تجريبي يُظهر: Home Pinterest-like Masonry + Settings Modal (3 accents + theme + motion) + Qussasa Mark في Header + Captions بلهجة يمنية + Flat Saves Bookmark + Duration badge — المرجع البصري
-5. حمدان اختار: نظام ألوان متعدد + إعدادات المستخدم — Multi-Accent Color System
+4. Prototype موقع تجريبي يُظهر: Home شبكة Masonry على نمط Pinterest + نافذة الإعدادات (3 accents + theme + motion) + Qussasa Mark في الترويسة + Captions بلهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — المرجع البصري
+5. حمدان اختار: نظام ألوان متعدد + إعدادات المستخدم — نظام الألوان متعدد اللمسات
 
-**Previous → New:**
+**السابق → الجديد:**
 
-- **Previous:**
-  - B-05 Brand colors foundation: Ink, Qishr Amber, Paper, Coral, Warm Grey etc. — Qishr from Yemeni coffee, not flag — CONFIRMED as foundation intent — S10 explicit list + rationale avoiding cliché — S09 tokens.css matches LOCKED — High for intent, Medium for exact hex (conflict S05 #006633 vs S10 #121214)
-  - B-06 9 category colors: ضحك #F4C430, صدمة #7C5CFF, غضب #C81E3A, استغراب #2CB6C4, إحراج/صمت #F17FB2, موافقة #4CAF6D, رفض #6E8296, سخرية #D98E04, حماس #E8712E — انبهار merged into استغراب — CONFIRMED — S10 explicit list — محفوظة للدراسة Stage4 per DECISION-014 — الآن لا تُستخدم كفلتر — Categories Removed — تبقى للدراسة Visual Accents/Mood Tags
-  - B-01 Brand v1.0 LOCKED — Ink #121214 + Qishr Amber + Paper — S10 — 8 scenarios test
-  - P-08 Presentation Pinterest-like Masonry Grid visual only — P-35 Brand Direction الختم Modern UI Foundation — P-36 Qussasa Mark v1.0 Header
-  - PD-I03 Color System كان OPEN — HISTORY+EVIDENCE done — يحتاج قرار
-  - [وصف واجهة Settings Modal السابقة مؤرشف؛ راجع قسم DECISION-I03 في ملف النصوص المنقولة.]
+- **السابق:**
+  - B-05 العلامة colors foundation: Ink, Qishr Amber, Paper, Coral, Warm Grey etc. — Qishr from Yemeni coffee, not flag — CONFIRMED as foundation intent — S10 explicit list + rationale avoiding cliché — S09 tokens.css matches LOCKED — مرتفع for intent, متوسط for exact hex (conflict S05 #006633 vs S10 #121214)
+  - B-06 9 category colors: ضحك #F4C430, صدمة #7C5CFF, غضب #C81E3A, استغراب #2CB6C4, إحراج/صمت #F17FB2, موافقة #4CAF6D, رفض #6E8296, سخرية #D98E04, حماس #E8712E — انبهار merged into استغراب — CONFIRMED — S10 explicit list — محفوظة للدراسة المرحلة4 per DECISION-014 — الآن لا تُستخدم كفلتر — Categories Removed — تبقى للدراسة مرئي Accents/Mood Tags
+  - B-01 العلامة v1.0 LOCKED — Ink #121214 + Qishr Amber + Paper — S10 — 8 scenarios test
+  - P-08 طريقة العرض شبكة Masonry على نمط Pinterest بصري فقط — P-35 العلامة Direction الختم Modern UI Foundation — P-36 Qussasa Mark v1.0 الترويسة
+  - PD-I03 اللون النظام كان OPEN — HISTORY+EVIDENCE done — يحتاج قرار
+  - [وصف واجهة نافذة الإعدادات السابقة مؤرشف؛ راجع قسم DECISION-I03 في ملف النصوص المنقولة.]
 
-- **New:**
+- **الجديد:**
 
-  **Multi-Accent Color System — ACCEPTED**
+  **نظام الألوان متعدد اللمسات — ACCEPTED**
 
   ```
   Palette الأساسي:
 
   1. Base: Ink / Paper / Grey (Monochrome)
-     - Ink: الأساس الداكن — Qussasa Mark — Header — Text
+     - Ink: الأساس الداكن — Qussasa Mark — الترويسة — Text
      - Paper: الخلفية الفاتحة — Masonry background — Cards
-     - Grey: المحايد — Borders — Secondary text —  Warm Grey
+     - Grey: المحايد — Borders — ثانوي text —  Warm Grey
 
   2. Accent الافتراضي: قهري/كهرماني (Qussasa-derived)
-     - مستمد من Qussasa Mark — Qishr Amber — Brand v1.0 LOCKED
+     - مستمد من Qussasa Mark — Qishr Amber — العلامة v1.0 LOCKED
      - يمثل الدفء اليمني بدون ألوان علم مباشرة
      - افتراضي — Default accent
 
-  3. Success / Warning / Error (قياسية)
+  3. نجاح / Warning / خطأ (قياسية)
      - ألوان نظام قياسية — لا يمنية — وظيفية
-     - Success: حفظ/متابعة
+     - نجاح: حفظ/متابعة
      - Warning: تنبيه
-     - Error: خطأ/حذف
+     - خطأ: خطأ/حذف
 
   Accents اختيارية (من إعدادات المستخدم):
 
   - كهرماني (Amber) — افتراضي — Default
     - دافئ — Qussasa-derived — Qishr — يمني بدون علم
-    - يمثل القهوة اليمنية — Qishr — Brand v1.0
+    - يمثل القهوة اليمنية — Qishr — العلامة v1.0
 
   - بنفسجي (Purple)
     - حديث — مميز — يمثل الإبداع
@@ -1523,30 +1523,30 @@
     - يحترم تفضيل المستخدم الليلي
 
   - تلقائي (Auto — يتبع النظام)
-    - يتبع prefers-color-scheme — System preference
+    - يتبع prefers-color-scheme — النظام preference
     - تلقائي — لا يحتاج تدخل
 
-  Reduce Motion:
+  Reduce الحركة:
 
   - خيار (On/Off) — من إعدادات المستخدم.
     - On: تقليل الحركة — يحترم prefers-reduced-motion
-    - Off: حركة كاملة — Motion Signature 150-200ms ختم/قلب
-    - تفاصيل الحركة → PD-I09 Motion
+    - Off: حركة كاملة — الحركة Signature 150-200ms ختم/قلب
+    - تفاصيل الحركة → PD-I09 الحركة
 
-  [وصف واجهة Settings Modal السابقة نُقل حرفيًا إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md` — قسم DECISION-I03؛ المرجع الحالي صفحة إعدادات مستقلة.]
+  [وصف واجهة نافذة الإعدادات السابقة نُقل حرفيًا إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md` — قسم DECISION-I03؛ المرجع الحالي صفحة إعدادات مستقلة.]
 
   المرجع البصري — Prototype موقع تجريبي:
 
-  - Home: Pinterest-like Masonry — P-08 — Masonry Grid visual only
+  - Home: شبكة Masonry على نمط Pinterest — P-08 — شبكة Masonry بصري فقط
   - وصف واجهة الإعدادات السابقة مؤرشف؛ المرجع الحالي صفحة إعدادات مستقلة.
-  - Qussasa Mark في Header — B-04 ACCEPTED — 16-512px
-  - Captions بلهجة يمنية — P-35 Content Art Direction — قصيرة بلهجة يمنية
-  - Flat Saves (Bookmark) — P-07 Flat Saves — Bookmark icon
-  - Duration badge — P-27 Duration 2-60s — badge على البطاقة
-  - البحث سيُضاف لاحقًا — OPEN — Search
-  - "الاستوديو" = اسم مؤقت لصفحة الأدمن — Admin page temporary name
+  - Qussasa Mark في الترويسة — B-04 ACCEPTED — 16-512px
+  - Captions بلهجة يمنية — P-35 المحتوى Art Direction — قصيرة بلهجة يمنية
+  - قائمة المحفوظات الموحدة (Bookmark) — P-07 قائمة المحفوظات الموحدة — Bookmark icon
+  - المدة badge — P-27 المدة 2-60s — badge على البطاقة
+  - البحث سيُضاف لاحقًا — OPEN — البحث
+  - "الاستوديو" = اسم مؤقت لصفحة الأدمن — المشرف page temporary name
   - الموقع المُعروض = نموذج تجريبي، ليس نهائيًا — Prototype not final
-  - التفاصيل النهائية تأتي مع بناء الموقع الفعلي — Final details with actual build
+  - التفاصيل النهائية تأتي مع بناء الموقع الفعلي — نهائي details with actual build
 
   ملاحظة:
   - الموقع المُعروض = نموذج تجريبي، ليس نهائيًا
@@ -1555,88 +1555,88 @@
   - التفاصيل النهائية تأتي مع بناء الموقع الفعلي
   ```
 
-**Reason:**
+**السبب:**
 
-1) يحل PD-I03 Color System — Stage 4 Identity Re-Foundation — رحلة: Claude 4 أنظمة ألوان — Prototype تجريبي يُظهر Home+Masonry+Settings Modal+Qussasa Mark+Captions+Flat Saves+Duration badge — حمدان اختار Multi-Accent — قرار مؤسس
-2) يتوافق مع DECISION-I01 Brand Direction الختم — Modern Product First, Yemeni Character Second — Modern UI Foundation Pinterest-like Masonry + Search فوري + Spacing Linear + نظام واحد صارم + Account flows قياسية + لا تراث في UI — Multi-Accent يعطي شخصية بدون تراث — حديث 100%
-3) يتوافق مع DECISION-I02 Qussasa Mark v1.0 Adopted As-Is — Qussasa Mark في Header — Accent الافتراضي قهري/كهرماني Qussasa-derived — مستمد من Qussasa — Qishr Amber — Brand v1.0 LOCKED — B-05 + B-04 — Ink/Paper/Grey Monochrome + Qussasa Amber
-4) يعطي تحكم للمستخدم — Settings Modal "على ذوقك" — 3 Accents اختيارية + Theme نهاري/ليلي/تلقائي + Reduce Motion On/Off + زر استعادة الإعدادات — يحترم تفضيلات — P-15 Audience أي شخص في موقف — Device جوال متوسط 30% قوي 10% ضعيف — Theme ليلي/تلقائي يحسن تجربة — Reduce Motion يحترم Accessibility
+1) يحل PD-I03 اللون النظام — المرحلة 4 إعادة تأسيس الهوية — رحلة: Claude 4 أنظمة ألوان — Prototype تجريبي يُظهر Home+Masonry+نافذة الإعدادات+Qussasa Mark+Captions+قائمة المحفوظات الموحدة+المدة badge — حمدان اختار Multi-Accent — قرار مؤسس
+2) يتوافق مع DECISION-I01 العلامة Direction الختم — Modern المنتج First, Yemeni Character Second — Modern UI Foundation شبكة Masonry على نمط Pinterest + البحث فوري + Spacing Linear + نظام واحد صارم + الحساب flows قياسية + لا تراث في UI — Multi-Accent يعطي شخصية بدون تراث — حديث 100%
+3) يتوافق مع DECISION-I02 اعتماد علامة Qussasa v1.0 كما هي — Qussasa Mark في الترويسة — Accent الافتراضي قهري/كهرماني Qussasa-derived — مستمد من Qussasa — Qishr Amber — العلامة v1.0 LOCKED — B-05 + B-04 — Ink/Paper/Grey Monochrome + Qussasa Amber
+4) يعطي تحكم للمستخدم — نافذة الإعدادات "على ذوقك" — 3 Accents اختيارية + Theme نهاري/ليلي/تلقائي + Reduce الحركة On/Off + زر استعادة الإعدادات — يحترم تفضيلات — P-15 Audience أي شخص في موقف — Device جوال متوسط 30% قوي 10% ضعيف — Theme ليلي/تلقائي يحسن تجربة — Reduce الحركة يحترم Accessibility
 5) يرفض الأنظمة المحدودة — النظام 1 كهرماني فقط محدود — النظام 2 نيلي يفقد الدفء اليمني — النظام 4 رمادي فقط بلا شخصية — 3 Accents ثابتة نستخدم متعدد — Multi-Accent مرن — Base Monochrome + Accent افتراضي Qussasa + Accents اختيارية Amber/Purple/Teal — يعطي دفء + شخصية + مرونة
-6) يفتح Stage 4 — PD-I04 Typography + PD-I05 Watermark Qussasa-based + PD-I06 Reaction Card + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic جديد — تفاصيل لاحقة — هذا القرار يحدد Palette العامة لا التفاصيل الدقيقة hex
-7) يتوافق مع Stage 3 CLOSED — P-12 Value منتقاة + قابلة للبحث + جاهزة + P-13 300-500 + P-20 Rubric 6 + P-25 Pipeline + P-27 Duration 2-60s badge + P-29 Aspect أي مقاس + P-31 Categories Removed + P-32 Collections Primary — لا تعارض — Color System يبني فوق Content & Editorial System
+6) يفتح المرحلة 4 — PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد — تفاصيل لاحقة — هذا القرار يحدد Palette العامة لا التفاصيل الدقيقة hex
+7) يتوافق مع المرحلة 3 CLOSED — P-12 Value منتقاة + قابلة للبحث + جاهزة + P-13 300-500 + P-20 Rubric 6 + P-25 مسار المعالجة + P-27 المدة 2-60s badge + P-29 الأبعاد أي مقاس + P-31 Categories Removed + P-32 المجموعات أساسي — لا تعارض — اللون النظام يبني فوق نظام المحتوى والتحرير
 
-**Alternative rejected:**
+**البديل المرفوض:**
 
 - النظام 1 (الكهرماني فقط) — محدود — REJECTED per DECISION-I03 — كهرماني فقط محدود — لا يعطي خيارات للمستخدم — يفقد مرونة
 - النظام 2 (النيلي) — يفقد الدفء — REJECTED per DECISION-I03 — نيلي يفقد الدفء اليمني — Qishr Amber دافئ يمني — نيلي بارد لا يمثل
 - النظام 4 (رمادي فقط) — بلا شخصية — REJECTED per DECISION-I03 — رمادي فقط بلا شخصية — Monochrome Base موجود لكن يحتاج Accent — رمادي فقط ممل
-- 3 Accents ثابتة — نستخدم متعدد — REJECTED per DECISION-I03 — 3 Accents ثابتة = لا اختيار للمستخدم — Multi-Accent = Base + Default Qussasa + Optional Amber/Purple/Teal + Theme + Motion + Settings Modal "على ذوقك" — مرن
+- 3 Accents ثابتة — نستخدم متعدد — REJECTED per DECISION-I03 — 3 Accents ثابتة = لا اختيار للمستخدم — Multi-Accent = Base + Default Qussasa + اختياري Amber/Purple/Teal + Theme + الحركة + نافذة الإعدادات "على ذوقك" — مرن
 
-**Impact:**
+**الأثر:**
 
-- PD-I03 CLOSED — Stage 4 Identity Re-Foundation — PD-I03 Color System — ACCEPTED 2026-09-23 — 69 → 70 facts
-- P-37 NEW: Multi-Accent Color System — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + Success/Warning/Error قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce Motion On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف — Prototype مرجع بصري Home Masonry + وصف واجهة الإعدادات السابقة مؤرشف + Qussasa Mark Header + Captions لهجة يمنية + Flat Saves Bookmark + Duration badge — ملاحظة موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
-- B-05 UPDATED: Brand colors foundation — من CONFIRMED as foundation intent → ACCEPTED — DECISION-I03 — Base Ink/Paper/Grey Monochrome + Accent Qussasa-derived Qishr Amber + Success/Warning/Error قياسية + Optional Amber/Purple/Teal + Theme Day/Night/Auto + Reduce Motion — Settings Modal "على ذوقك" — B-04 Qussasa Mark Header — B-09 Brand Direction الختم
-- B-06 9 category colors: يبقى محفوظ للدراسة — لا يُستخدم كفلتر — Categories Removed per DECISION-014 — يبقى للدراسة Visual Accents/Mood Tags — لا علاقة مباشرة بـ Multi-Accent — لكن Purple/Teal/Amber قد تُستلهم منه مستقبلًا — للدراسة Stage4
-- Canonical Facts: 69 → 70 (9 brand + 37 product? Actually 9 brand + 37 product? Let's recalc: 9 brand + 36 product =45+24=69 → 9+37=46+24=70) — B-05 UPDATED — P-37 NEW
-- B-01 to B-09 — Brand v1.0 LOCKED — الآن B-04 Qussasa Mark v1.0 ACCEPTED — B-05 Multi-Accent ACCEPTED — B-07 Watermark Qussasa-based — B-09 Brand Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark + Multi-Accent Qussasa-derived
-- P-35 Brand Direction الختم + P-36 Qussasa Mark v1.0 + P-37 Multi-Accent Color System — متوافق — Brand Direction + Mark + Colors — Direction C + Qussasa + Qussasa-derived Amber
-- P-07 Flat Saves Bookmark + P-27 Duration badge — متوافق — Prototype يُظهر Flat Saves + Duration badge — P-07 + P-27
-- P-08 Pinterest-like Masonry — متوافق — Prototype Home Masonry — P-08
-- P-15 Audience أي شخص في موقف — متوافق — Settings Modal "على ذوقك" + Theme Day/Night/Auto + Reduce Motion — يحترم تفضيلات
-- Stage 3 CLOSED — 66 facts — لا تعارض مع Stage 4 PD-I03 — Multi-Accent Color System يبني فوق Content & Editorial System — لا يلغيه
-- Stage 4 — Experience & Identity — الآن OPEN — PD-I01 CLOSED Brand Direction + PD-I02 CLOSED Qussasa Mark + PD-I03 CLOSED Multi-Accent — يفتح PD-I04 Typography + PD-I05 Watermark Qussasa-based + PD-I06 Reaction Card + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic جديد
-- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-05 Brand colors foundation → UPDATED ACCEPTED — DECISION-I03 Multi-Accent — B-06 9 category colors → يبقى محفوظ للدراسة — لا يُستخدم كفلتر — PD-I03 CLOSED
-- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — PD-I03 مغلق — Multi-Accent Color System — يفتح PD-I04+PD-I05+PD-I06+PD-I08+PD-I09+Settings Modal
-- NEXT: Stage 4 — PD-I04 Typography + PD-I05 Watermark Qussasa-based + PD-I06 Reaction Card + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
+- PD-I03 CLOSED — المرحلة 4 إعادة تأسيس الهوية — PD-I03 اللون النظام — ACCEPTED 2026-09-23 — 69 → 70 facts
+- P-37 NEW: نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + نجاح/Warning/خطأ قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce الحركة On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف — Prototype مرجع بصري Home Masonry + وصف واجهة الإعدادات السابقة مؤرشف + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — ملاحظة موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
+- B-05 UPDATED: العلامة colors foundation — من CONFIRMED as foundation intent → ACCEPTED — DECISION-I03 — Base Ink/Paper/Grey Monochrome + Accent Qussasa-derived Qishr Amber + نجاح/Warning/خطأ قياسية + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة — نافذة الإعدادات "على ذوقك" — B-04 Qussasa Mark الترويسة — B-09 العلامة Direction الختم
+- B-06 9 category colors: يبقى محفوظ للدراسة — لا يُستخدم كفلتر — Categories Removed per DECISION-014 — يبقى للدراسة مرئي Accents/Mood Tags — لا علاقة مباشرة بـ Multi-Accent — لكن Purple/Teal/Amber قد تُستلهم منه مستقبلًا — للدراسة المرحلة4
+- الحقائق الكانونية: 69 → 70 (9 brand + 37 product? Actually 9 brand + 37 product? Let's recalc: 9 brand + 36 product =45+24=69 → 9+37=46+24=70) — B-05 UPDATED — P-37 NEW
+- B-01 to B-09 — العلامة v1.0 LOCKED — الآن B-04 Qussasa Mark v1.0 ACCEPTED — B-05 Multi-Accent ACCEPTED — B-07 العلامة المائية Qussasa-based — B-09 العلامة Direction الختم — كلها متوافقة — Direction C الختم + Qussasa Mark + Multi-Accent Qussasa-derived
+- P-35 العلامة Direction الختم + P-36 Qussasa Mark v1.0 + P-37 نظام الألوان متعدد اللمسات — متوافق — العلامة Direction + Mark + Colors — Direction C + Qussasa + Qussasa-derived Amber
+- P-07 قائمة المحفوظات الموحدة Bookmark + P-27 المدة badge — متوافق — Prototype يُظهر قائمة المحفوظات الموحدة + المدة badge — P-07 + P-27
+- P-08 شبكة Masonry على نمط Pinterest — متوافق — Prototype Home Masonry — P-08
+- P-15 Audience أي شخص في موقف — متوافق — نافذة الإعدادات "على ذوقك" + Theme Day/Night/Auto + Reduce الحركة — يحترم تفضيلات
+- المرحلة 3 CLOSED — 66 facts — لا تعارض مع المرحلة 4 PD-I03 — نظام الألوان متعدد اللمسات يبني فوق نظام المحتوى والتحرير — لا يلغيه
+- المرحلة 4 — التجربة والهوية — الآن OPEN — PD-I01 CLOSED العلامة Direction + PD-I02 CLOSED Qussasa Mark + PD-I03 CLOSED Multi-Accent — يفتح PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد
+- YEMREACT-HISTORICAL-NOT-CURRENT.md: B-05 العلامة colors foundation → UPDATED ACCEPTED — DECISION-I03 Multi-Accent — B-06 9 category colors → يبقى محفوظ للدراسة — لا يُستخدم كفلتر — PD-I03 CLOSED
+- YEMREACT-REFORMATION-MASTER-PLAN.md + PROJECT_CONTEXT_AND_DECISIONS.md + Roadmap — يحتاج تحديث — PD-I03 مغلق — نظام الألوان متعدد اللمسات — يفتح PD-I04+PD-I05+PD-I06+PD-I08+PD-I09+نافذة الإعدادات
+- NEXT: المرحلة 4 — PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان
 
-**Stage:** Stage 4 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED 2026-09-23 — Multi-Accent Color System — NEXT PD-I04 + PD-I05 + PD-I06 + PD-I08 + PD-I09 + Settings Modal
+**المرحلة:** المرحلة 4 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED 2026-09-23 — نظام الألوان متعدد اللمسات — NEXT PD-I04 + PD-I05 + PD-I06 + PD-I08 + PD-I09 + نافذة الإعدادات
 
-**Evidence:** B-05 Brand colors foundation Ink/Qishr Amber/Paper/Coral/Warm Grey Qishr from Yemeni coffee not flag, B-06 9 category colors #F4C430 #7C5CFF #C81E3A #2CB6C4 #F17FB2 #4CAF6D #6E8296 #D98E04 #E8712E, B-01 Brand v1.0 LOCKED, B-04 Qussasa Mark v1.0 Adopted As-Is, B-09 Brand Direction الختم Direction C, P-08 Pinterest-like Masonry, P-07 Flat Saves Bookmark, P-27 Duration 2-60s badge, P-35 Brand Direction + P-36 Qussasa Mark, Claude 4 color systems 1 Amber only + 2 Indigo + 3 Multi-Accent + 4 Grey only + 3 Accents fixed, Prototype موقع تجريبي Home Masonry + Settings Modal 3 accents + theme + motion + Qussasa Mark Header + Captions لهجة يمنية + Flat Saves + Duration badge, Hamdan chose Multi-Accent Color System — Base Ink/Paper/Grey + Accent Qussasa-derived Amber + Success/Warning/Error + Optional Amber/Purple/Teal + Theme Day/Night/Auto + Reduce Motion + Settings Modal "على ذوقك" + Reset, Stage 4 OPEN PD-I01 CLOSED PD-I02 CLOSED 69 facts
+**الأدلة:** B-05 العلامة colors foundation Ink/Qishr Amber/Paper/Coral/Warm Grey Qishr from Yemeni coffee not flag, B-06 9 category colors #F4C430 #7C5CFF #C81E3A #2CB6C4 #F17FB2 #4CAF6D #6E8296 #D98E04 #E8712E, B-01 العلامة v1.0 LOCKED, B-04 اعتماد علامة Qussasa v1.0 كما هي, B-09 العلامة Direction الختم Direction C, P-08 شبكة Masonry على نمط Pinterest, P-07 قائمة المحفوظات الموحدة Bookmark, P-27 المدة 2-60s badge, P-35 العلامة Direction + P-36 Qussasa Mark, Claude 4 color systems 1 Amber only + 2 Indigo + 3 Multi-Accent + 4 Grey only + 3 Accents fixed, Prototype موقع تجريبي Home Masonry + نافذة الإعدادات 3 accents + theme + motion + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة + المدة badge, Hamdan chose نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey + Accent Qussasa-derived Amber + نجاح/Warning/خطأ + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + نافذة الإعدادات "على ذوقك" + إعادة الضبط, المرحلة 4 OPEN PD-I01 CLOSED PD-I02 CLOSED 69 facts
 
 ---
 
-## Topic 13 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED — Stage 4 — Multi-Accent Color System
+## الموضوع 13 — PD-I03 — CLOSED — DECISION-I03 ACCEPTED — المرحلة 4 — نظام الألوان متعدد اللمسات
 
-- Multi-Accent Color System — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + Success/Warning/Error قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce Motion On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف
-- Palette: Base Ink/Paper/Grey + Accent Qussasa-derived + Success/Warning/Error — Accents اختيارية Amber/Purple/Teal — Theme Day/Night/Auto — Reduce Motion On/Off — Settings Modal "على ذوقك"
-- Prototype مرجع بصري: Home Pinterest-like Masonry + Settings Modal 3 accents + theme + motion + Qussasa Mark Header + Captions لهجة يمنية + Flat Saves Bookmark + Duration badge — موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
-- Reason: 1) يحل PD-I03 2) متوافق Direction C الختم Modern Product First 3) متوافق Qussasa Mark v1.0 Qussasa-derived 4) تحكم للمستخدم Settings Modal 5) يرفض أنظمة محدودة 1/2/4 + 3 Accents ثابتة 6) يفتح PD-I04+I05+I06+I08+I09+Settings Modal 7) لا تعارض Stage3
+- نظام الألوان متعدد اللمسات — Base Ink/Paper/Grey Monochrome + Accent افتراضي قهري/كهرماني Qussasa-derived + نجاح/Warning/خطأ قياسية + Accents اختيارية Amber افتراضي + Purple + Teal + Theme Day/Night/Auto — Auto الافتراضي الحالي وفق DECISION-5B.20 + Reduce الحركة On/Off + واجهة إعدادات مستقلة؛ وصف الواجهة السابقة مؤرشف
+- Palette: Base Ink/Paper/Grey + Accent Qussasa-derived + نجاح/Warning/خطأ — Accents اختيارية Amber/Purple/Teal — Theme Day/Night/Auto — Reduce الحركة On/Off — نافذة الإعدادات "على ذوقك"
+- Prototype مرجع بصري: Home شبكة Masonry على نمط Pinterest + نافذة الإعدادات 3 accents + theme + motion + Qussasa Mark الترويسة + Captions لهجة يمنية + قائمة المحفوظات الموحدة Bookmark + المدة badge — موقع تجريبي ليس نهائي — "الاستوديو" اسم مؤقت أدمن — البحث لاحقًا — تفاصيل نهائية مع بناء فعلي
+- السبب: 1) يحل PD-I03 2) متوافق Direction C الختم Modern المنتج First 3) متوافق Qussasa Mark v1.0 Qussasa-derived 4) تحكم للمستخدم نافذة الإعدادات 5) يرفض أنظمة محدودة 1/2/4 + 3 Accents ثابتة 6) يفتح PD-I04+I05+I06+I08+I09+نافذة الإعدادات 7) لا تعارض المرحلة3
 - Rejected: النظام 1 كهرماني فقط محدود + النظام 2 نيلي يفقد الدفء + النظام 4 رمادي فقط بلا شخصية + 3 Accents ثابتة نستخدم متعدد
-- Impact: P-37 Multi-Accent — B-05 UPDATED — B-06 محفوظ للدراسة — 69→70 facts — PD-I03 CLOSED يفتح PD-I04 Typography + PD-I05 Watermark Qussasa-based + PD-I06 Reaction Card + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic جديد — Prototype مرجع بصري
-- NEXT: PD-I04 + PD-I05 + PD-I06 + PD-I08 + PD-I09 + Settings Modal — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- الأثر: P-37 Multi-Accent — B-05 UPDATED — B-06 محفوظ للدراسة — 69→70 facts — PD-I03 CLOSED يفتح PD-I04 الطباعة + PD-I05 العلامة المائية Qussasa-based + PD-I06 بطاقة الرياكشن + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد — Prototype مرجع بصري
+- NEXT: PD-I04 + PD-I05 + PD-I06 + PD-I08 + PD-I09 + نافذة الإعدادات — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
-## DECISION-I05 — Watermark Deferred — DEFERRED — Stage 4 — PD-I05
+## DECISION-I05 — العلامة المائية مؤجلة — DEFERRED — المرحلة 4 — PD-I05
 
-**Date:** 2026-09-24
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** DEFERRED — مُجمّد مؤقتًا — ليس CLOSED — قابل لإعادة الفتح
-**Topic:** PD-I05 — Watermark
+**التاريخ:** 2026-09-24
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** DEFERRED — مُجمّد مؤقتًا — ليس CLOSED — قابل لإعادة الفتح
+**الموضوع:** PD-I05 — العلامة المائية
 
 ── القرار ──
 
-تجميد Watermark مؤقتًا — لا يُنفّذ الآن.
+تجميد العلامة المائية مؤقتًا — لا يُنفّذ الآن.
 
 ── السبب ──
 
 1. يحتاج دراسة أعمق — تأثير على صناع المحتوى + التكاليف + الجانب القانوني
 2. يمكن إضافته بعد الإطلاق — ليس حرجًا للنسخة الأولى
-3. Direction C — الختم — يبقى صالحًا مع 2 Anchors فعّالين: Motion Signature + chips الشخصية
+3. Direction C — الختم — يبقى صالحًا مع 2 Anchors فعّالين: الحركة Signature + chips الشخصية
 4. صفر مخاطرة تقنية — قرار قابل للتراجع
 
 ── ما تم تجميده ──
 
-- Watermark على الفيديو
-- Watermark على الصور
-- Watermark على البطاقات
-- Watermark في صفحة التفاصيل
-- معالجة FFmpeg للـWatermark
+- العلامة المائية على الفيديو
+- العلامة المائية على الصور
+- العلامة المائية على البطاقات
+- العلامة المائية في صفحة التفاصيل
+- معالجة FFmpeg للـالعلامة المائية
 
 ── ما يبقى فعّالًا ──
 
 - Qussasa Mark (PD-I02) — كـLogo في الهيدر فقط — ليس كعلامة مائية على المحتوى
-- Motion Signature (PD-I09) — Anchor فعّال
+- الحركة Signature (PD-I09) — Anchor فعّال
 - chips الشخصية (PD-I06 + PD-I07) — Anchor فعّال
 
 ── إعادة الفتح ──
@@ -1647,41 +1647,41 @@
 
 ── الأثر ──
 
-- P-38 NEW — Watermark Deferred — مُجمّد — لا Watermark في النسخة الأولى — يُفتح PD-I05-R2 بعد الإطلاق ببيانات حقيقية
-- B-07 UPDATED: من ACCEPTED Qussasa-based → FROZEN/DEFERRED per DECISION-I05 — لا Watermark الآن — Qussasa Mark يبقى Logo في الهيدر فقط — B-04 Qussasa Mark v1.0 يبقى ACCEPTED unaffected
-- B-09 UPDATED: Direction C الختم — Watermark Anchor مُجمّد — يبقى 2 Signature Anchors فعّالين فقط Motion Signature + chips الشخصية
-- P-35 UPDATED: Brand Direction الختم — Watermark Anchor مُجمّد — 2 Anchors فعّالين
-- 70→71 facts — PD-I05 DEFERRED وليس CLOSED — لا تعارض مع Stage 3
-- NEXT: PD-I04 Typography + PD-I06 Reaction Card + PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic جديد
+- P-38 NEW — العلامة المائية مؤجلة — مُجمّد — لا العلامة المائية في النسخة الأولى — يُفتح PD-I05-R2 بعد الإطلاق ببيانات حقيقية
+- B-07 UPDATED: من ACCEPTED Qussasa-based → FROZEN/DEFERRED per DECISION-I05 — لا العلامة المائية الآن — Qussasa Mark يبقى Logo في الهيدر فقط — B-04 Qussasa Mark v1.0 يبقى ACCEPTED unaffected
+- B-09 UPDATED: Direction C الختم — العلامة المائية Anchor مُجمّد — يبقى 2 Signature Anchors فعّالين فقط الحركة Signature + chips الشخصية
+- P-35 UPDATED: العلامة Direction الختم — العلامة المائية Anchor مُجمّد — 2 Anchors فعّالين
+- 70→71 facts — PD-I05 DEFERRED وليس CLOSED — لا تعارض مع المرحلة 3
+- NEXT: PD-I04 الطباعة + PD-I06 بطاقة الرياكشن + PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد
 
-**Stage:** Stage 4 — PD-I05 — DEFERRED — DECISION-I05 2026-09-24 — Watermark مُجمّد — NEXT PD-I04 + PD-I06 + PD-I07 + PD-I08 + PD-I09 + Settings Modal
+**المرحلة:** المرحلة 4 — PD-I05 — DEFERRED — DECISION-I05 2026-09-24 — العلامة المائية مُجمّد — NEXT PD-I04 + PD-I06 + PD-I07 + PD-I08 + PD-I09 + نافذة الإعدادات
 
 ---
 
-## Topic 14 — PD-I05 — DEFERRED — DECISION-I05 — Stage 4 — Watermark
+## الموضوع 14 — PD-I05 — DEFERRED — DECISION-I05 — المرحلة 4 — العلامة المائية
 
-- Watermark — مُجمّد مؤقتًا — لا يُنفّذ الآن — ليس مرفوضًا — ليس مغلقًا
-- المجمّد: Watermark على الفيديو + الصور + البطاقات + صفحة التفاصيل + معالجة FFmpeg
-- الفعّال: Qussasa Mark كـLogo في الهيدر فقط + Motion Signature PD-I09 + chips الشخصية PD-I06+PD-I07
-- Reason: 1) يحتاج دراسة أعمق صناع المحتوى+تكاليف+قانوني 2) يمكن إضافته بعد الإطلاق ليس حرجًا للنسخة الأولى 3) Direction C يبقى صالحًا مع 2 Anchors 4) صفر مخاطرة تقنية قابل للتراجع
+- العلامة المائية — مُجمّد مؤقتًا — لا يُنفّذ الآن — ليس مرفوضًا — ليس مغلقًا
+- المجمّد: العلامة المائية على الفيديو + الصور + البطاقات + صفحة التفاصيل + معالجة FFmpeg
+- الفعّال: Qussasa Mark كـLogo في الهيدر فقط + الحركة Signature PD-I09 + chips الشخصية PD-I06+PD-I07
+- السبب: 1) يحتاج دراسة أعمق صناع المحتوى+تكاليف+قانوني 2) يمكن إضافته بعد الإطلاق ليس حرجًا للنسخة الأولى 3) Direction C يبقى صالحًا مع 2 Anchors 4) صفر مخاطرة تقنية قابل للتراجع
 - إعادة الفتح: قابل للمراجعة بعد الإطلاق — يُفتح PD-I05-R2 عند الحاجة — يستند إلى بيانات حقيقية سلوك المستخدم
-- Impact: P-38 NEW — B-07 FROZEN — B-09 UPDATED 2 Anchors — P-35 UPDATED — 70→71 facts
-- NEXT: PD-I04 + PD-I06 + PD-I07 + PD-I08 + PD-I09 + Settings Modal — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- الأثر: P-38 NEW — B-07 FROZEN — B-09 UPDATED 2 Anchors — P-35 UPDATED — 70→71 facts
+- NEXT: PD-I04 + PD-I06 + PD-I07 + PD-I08 + PD-I09 + نافذة الإعدادات — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I06 — Reaction Card & Detail Page — ACCEPTED — Stage 4 — PD-I06
+## DECISION-I06 — بطاقة الرياكشن وصفحة التفاصيل — ACCEPTED — المرحلة 4 — PD-I06
 
-**Date:** 2026-09-24
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED
-**Topic:** PD-I06 — Reaction Card
+**التاريخ:** 2026-09-24
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED
+**الموضوع:** PD-I06 — بطاقة الرياكشن
 
-── القرار: البطاقة (Card) — النسخة النهائية ──
+── القرار: البطاقة (البطاقة) — النسخة النهائية ──
 
-- الوسائط: الفيديو/الصورة تملأ الإطار — بدون فراغ أسود — لا Watermark عليها per DECISION-I05
-- **Duration badge** — ✅ **في البطاقة فقط** — أعلى يمين الوسائط — **فيديو فقط** — الصور بلا شارة
+- الوسائط: الفيديو/الصورة تملأ الإطار — بدون فراغ أسود — لا العلامة المائية عليها per DECISION-I05
+- **المدة badge** — ✅ **في البطاقة فقط** — أعلى يمين الوسائط — **فيديو فقط** — الصور بلا شارة
 - **العنوان** — سطر أساسي تحت الوسائط
 - **⋮ ثلاث نقاط** — على يسار العنوان (جهة اليمين في RTL)
 - نقرة واحدة على البطاقة → /r/[code]
@@ -1689,7 +1689,7 @@
 ── القرار: صفحة التفاصيل /r/[code] — النسخة النهائية ──
 
 1. [← رجوع]
-2. [الفيديو/الصورة] — ❌ **بلا Duration** — CORRECTED 2026-09-25
+2. [الفيديو/الصورة] — ❌ **بلا المدة** — CORRECTED 2026-09-25
 3. العنوان (H1) + [حفظ] [تنزيل] [مشاركة] [...] — **نفس السطر** — الأزرار جهة **اليسار** في RTL — **ليست سطرًا منفصلًا** — CORRECTED 2026-09-25
 4. ● اسم الشخصية — الوصف الأساسي — يُحذف إذا فارغ
 5. [الوصف الثنائي المطوي ▼] — لا يظهر الزر إذا لا يوجد وصف ثنائي
@@ -1701,30 +1701,30 @@
 
 - **رئيسية:** حفظ — تنزيل — مشاركة
 - **⋮ ثلاث نقاط:** نسخ الرابط — إبلاغ
-- ❌ CORRECTED 2026-09-24 — «تعديل (Admin فقط)» **محذوف** من ⋮ — قرار حمدان السابق: «مثل المستخدم تمامًا + الصلاحيات في صفحة الأدمن فقط» — لا أزرار Admin في المكتبة — الأدمن يعدّل من /admin فقط
+- ❌ CORRECTED 2026-09-24 — «تعديل (المشرف فقط)» **محذوف** من ⋮ — قرار حمدان السابق: «مثل المستخدم تمامًا + الصلاحيات في صفحة الأدمن فقط» — لا أزرار المشرف في المكتبة — الأدمن يعدّل من /admin فقط
 - P-23 UPDATED — CORRECTED: القائمة النهائية نفس العناصر الخمسة — التوزيع: حفظ+تنزيل+مشاركة أزرار رئيسية ظاهرة — ⋮ = نسخ الرابط + إبلاغ فقط — عنصران لا ثلاثة
 
 ── ملاحظات ──
 
 - P-11 UPDATED: قسم الاكتشاف قسمان — ذات صلة 10 أولًا + تحميل المزيد حتى 50 حسب الصلة + عشوائية محدودة 10-20 — بدون Infinite Feed
 - P-40 NEW — CORRECTED 2026-09-24: رياكشنات عشوائية — قسم **محدود 10-20 رياكشن — تصحيح ثان 2026-09-25: كان 20-40 → أصبح 10-20** — ليس Infinite Scroll — لا Load More — يتوقف عند 10-20 — يتوافق P-03 No Infinite Feed + DECISION-006
-- لا Watermark في البطاقة ولا في صفحة التفاصيل per DECISION-I05
+- لا العلامة المائية في البطاقة ولا في صفحة التفاصيل per DECISION-I05
 - لا فئة ولا لون فئة per DECISION-014 — لا عدادات ولا تعليقات per P-03 — لا مصدر/حقوق per IA-05
 
 ── الأثر ──
 
-- P-39 NEW — Reaction Card & Detail Page Spec — البطاقة + صفحة التفاصيل + الأزرار
+- P-39 NEW — بطاقة الرياكشن وصفحة التفاصيل Spec — البطاقة + صفحة التفاصيل + الأزرار
 - P-40 NEW — رياكشنات ذات صلة + رياكشنات عشوائية محدودة 10-20 — P-11 UPDATED
-- P-23 UPDATED — CORRECTED — توزيع الأزرار: رئيسية 3 + ⋮ عنصران فقط نسخ الرابط + إبلاغ — لا تعديل Admin
+- P-23 UPDATED — CORRECTED — توزيع الأزرار: رئيسية 3 + ⋮ عنصران فقط نسخ الرابط + إبلاغ — لا تعديل المشرف
 
 ── التصحيح 2026-09-24 — تصحيح حمدان على DECISION-I06 ──
 
 **التصحيح 1 — رياكشنات عشوائية (P-40):** قسم محدود 10-20 رياكشن — تصحيح ثان 2026-09-25: كان 20-40 → أصبح 10-20 — ليس Infinite Scroll — لا Load More — يتوقف عند 10-20 — يتوافق مع P-03 No Infinite Feed + DECISION-006
 
-**التصحيح 2 — تعديل Admin فقط (P-23):** تُرجع القائمة إلى عنصرين فقط — نسخ الرابط + إبلاغ — حذف «تعديل (Admin فقط)» — السبب قرار حمدان السابق «مثل المستخدم تمامًا + الصلاحيات في صفحة الأدمن فقط» — لا أزرار Admin في المكتبة — الأدمن يعدّل من /admin فقط
+**التصحيح 2 — تعديل المشرف فقط (P-23):** تُرجع القائمة إلى عنصرين فقط — نسخ الرابط + إبلاغ — حذف «تعديل (المشرف فقط)» — السبب قرار حمدان السابق «مثل المستخدم تمامًا + الصلاحيات في صفحة الأدمن فقط» — لا أزرار المشرف في المكتبة — الأدمن يعدّل من /admin فقط
 
 **الأثر:** P-40 CORRECTED — P-23 CORRECTED — P-39 CORRECTED — لا تغيير في عدد الحقائق 73 — PD-I06 يبقى CLOSED
-── التصحيح 2026-09-25 — التصحيح الثالث: موضع الأزرار + إلغاء Empty States ──
+── التصحيح 2026-09-25 — التصحيح الثالث: موضع الأزرار + إلغاء فارغ States ──
 
 **التصحيح 1 — موضع الأزرار في صفحة التفاصيل:** الأزرار (حفظ + تنزيل + مشاركة + [...]) تظهر **بجانب العنوان — في اليسار (في RTL: يسار العنوان) — نفس السطر — ليست سطرًا منفصلًا**
 
@@ -1742,60 +1742,60 @@
 ...
 ```
 
-[نص سياسة منع Empty States السابقة نُقل إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md` — قسم DECISION-I06؛ المرجع الحالي `DECISION-5B.25` و`DECISION-5B.29`.]
+[نص سياسة منع فارغ States السابقة نُقل إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md` — قسم DECISION-I06؛ المرجع الحالي `DECISION-5B.25` و`DECISION-5B.29`.]
 
 **التوافق:** متوافق P-09 «وصف ثنائي مطوي **إن وجد**» + P-35 chips «اختياري تحت بعض البطاقات فقط» + P-34 المجموعات «إن وُجدت» + P-06 حفظ CTA أساسي يبقى ظاهرًا دائمًا — لا تعارض — لا حقائق جديدة — العدد ثابت 74
 
-── التصحيح 2026-09-25 — الرابع: Duration Position — توضيح PD-I07 ──
+── التصحيح 2026-09-25 — الرابع: المدة Position — توضيح PD-I07 ──
 
-**1. في البطاقة (Card):** ✅ Duration **أعلى يمين الوسائط** — كما في PD-I06 — فيديو فقط — الصور بلا شارة
+**1. في البطاقة (البطاقة):** ✅ المدة **أعلى يمين الوسائط** — كما في PD-I06 — فيديو فقط — الصور بلا شارة
 
-**2. في صفحة التفاصيل:** ❌ **يُحذف — لا يظهر Duration**
+**2. في صفحة التفاصيل:** ❌ **يُحذف — لا يظهر المدة**
 
 **السبب:**
 - مشغل الفيديو يعرض المدة — progress bar + time
 - التكرار = ازدحام
-- Pinterest-like لا يعرضها
+- على نمط Pinterest لا يعرضها
 
-**التوافق:** متوافق P-27 المدة 2s-60s تبقى حقيقة بيانات + P-39 البطاقة + لا تعارض مع Stage 3 — لا حقائق جديدة — العدد ثابت 74 — PD-I06 يبقى CLOSED
+**التوافق:** متوافق P-27 المدة 2s-60s تبقى حقيقة بيانات + P-39 البطاقة + لا تعارض مع المرحلة 3 — لا حقائق جديدة — العدد ثابت 74 — PD-I06 يبقى CLOSED
 
-- 71→73 facts — PD-I06 CLOSED — يفتح PD-I04 Typography + PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic جديد
+- 71→73 facts — PD-I06 CLOSED — يفتح PD-I04 الطباعة + PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع جديد
 - التفاصيل البصرية الدقيقة (الخطوط PD-I04 + الحركة PD-I09 + ألوان P-37) تُحسم في مواضيعها
 
-**Stage:** Stage 4 — PD-I06 — CLOSED — DECISION-I06 ACCEPTED 2026-09-24 — Reaction Card & Detail Page — NEXT PD-I04 + PD-I07 + PD-I08 + PD-I09 + Settings Modal
+**المرحلة:** المرحلة 4 — PD-I06 — CLOSED — DECISION-I06 ACCEPTED 2026-09-24 — بطاقة الرياكشن وصفحة التفاصيل — NEXT PD-I04 + PD-I07 + PD-I08 + PD-I09 + نافذة الإعدادات
 
 ---
 
-## Topic 15 — PD-I06 — CLOSED — DECISION-I06 ACCEPTED — Stage 4 — Reaction Card
+## الموضوع 15 — PD-I06 — CLOSED — DECISION-I06 ACCEPTED — المرحلة 4 — بطاقة الرياكشن
 
-- البطاقة: وسائط + ✅ Duration أعلى يمين الوسائط فيديو فقط + العنوان + ⋮ — بدون Watermark
-- صفحة التفاصيل: 8 كتل — رجوع / وسائط ❌ بلا Duration / **عنوان H1 + أزرار على نفس السطر جهة اليسار في RTL** / شخصية+وصف أساسي يُحذف إذا فارغ / وصف ثنائي مطوي لا زر ▼ إن لم يوجد / مجموعات لا قسم إن لم توجد / ذات صلة / عشوائية محدودة 10-20 — [سياسة Empty States السابقة مؤرشفة؛ راجع قسم DECISION-I06.]
-- الأزرار الرئيسية: حفظ + تنزيل + مشاركة — ⋮: نسخ الرابط + إبلاغ فقط — CORRECTED 2026-09-24 حذف تعديل Admin
+- البطاقة: وسائط + ✅ المدة أعلى يمين الوسائط فيديو فقط + العنوان + ⋮ — بدون العلامة المائية
+- صفحة التفاصيل: 8 كتل — رجوع / وسائط ❌ بلا المدة / **عنوان H1 + أزرار على نفس السطر جهة اليسار في RTL** / شخصية+وصف أساسي يُحذف إذا فارغ / وصف ثنائي مطوي لا زر ▼ إن لم يوجد / مجموعات لا قسم إن لم توجد / ذات صلة / عشوائية محدودة 10-20 — [سياسة فارغ States السابقة مؤرشفة؛ راجع قسم DECISION-I06.]
+- الأزرار الرئيسية: حفظ + تنزيل + مشاركة — ⋮: نسخ الرابط + إبلاغ فقط — CORRECTED 2026-09-24 حذف تعديل المشرف
 - عشوائية: قسم محدود 10-20 رياكشن — تصحيح ثان 2026-09-25: كان 20-40 → أصبح 10-20 — ليس Infinite Scroll — لا Load More — P-40 CORRECTED
-- Reason: 1) يحسم PD-I06 2) متوافق P-06 حفظ CTA أساسي 3) متوافق P-23 نفس العناصر الخمسة 4) متوافق DECISION-I05 لا Watermark 5) متوافق P-11 لا Infinite Feed 6) يفتح PD-I04+I07+I08+I09+Settings Modal
-- Impact: P-39 + P-40 NEW — P-23 UPDATED — P-11 UPDATED — 71→73 facts — PD-I06 CLOSED — CORRECTED 2026-09-24: P-40 محدود 10-20 + P-23 عنصران فقط بلا تعديل Admin
-- NEXT: PD-I04 + PD-I07 + PD-I08 + PD-I09 + Settings Modal — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- السبب: 1) يحسم PD-I06 2) متوافق P-06 حفظ CTA أساسي 3) متوافق P-23 نفس العناصر الخمسة 4) متوافق DECISION-I05 لا العلامة المائية 5) متوافق P-11 لا Infinite Feed 6) يفتح PD-I04+I07+I08+I09+نافذة الإعدادات
+- الأثر: P-39 + P-40 NEW — P-23 UPDATED — P-11 UPDATED — 71→73 facts — PD-I06 CLOSED — CORRECTED 2026-09-24: P-40 محدود 10-20 + P-23 عنصران فقط بلا تعديل المشرف
+- NEXT: PD-I04 + PD-I07 + PD-I08 + PD-I09 + نافذة الإعدادات — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I04 — Typography System — ACCEPTED — Stage 4 — PD-I04
+## DECISION-I04 — نظام الطباعة — ACCEPTED — المرحلة 4 — PD-I04
 
-**Date:** 2026-09-25
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED
-**Topic:** PD-I04 — Typography System
+**التاريخ:** 2026-09-25
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED
+**الموضوع:** PD-I04 — نظام الطباعة
 
 ── النظام المعتمد ──
 
 **1. الخطوط:**
 
 - **Display:** Lalezar — الـLogo فقط + عناوين التسويق
-- **Primary Arabic:** IBM Plex Sans Arabic — 400 / 500 / 600 / 700
+- **أساسي Arabic:** IBM Plex Sans Arabic — 400 / 500 / 600 / 700
 - **Latin:** Inter — 400 / 500 / 600 / 700
 - **Mono:** IBM Plex Mono — 400 / 500
 
-**2. Type Scale:**
+**2. النوع Scale:**
 
 - H1: 32px / 700 / 1.2
 - H2: 24px / 600 / 1.3
@@ -1816,8 +1816,8 @@
 
 ── ملاحظات مؤجلة ──
 
-- Micro 11px: يُختبر في Stage 7 — قد يُرفع لـ 12px
-- Settings Modal: Topic مستقبلي — لا يُعتبر قرار الآن
+- Micro 11px: يُختبر في المرحلة 7 — قد يُرفع لـ 12px
+- نافذة الإعدادات: الموضوع مستقبلي — لا يُعتبر قرار الآن
 
 ── ما تم رفضه ──
 
@@ -1828,88 +1828,88 @@
 
 ── الأثر ──
 
-- P-41 NEW: Typography System
+- P-41 NEW: نظام الطباعة
 - PD-I04 CLOSED
-- يفتح: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 Motion
+- يفتح: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة
 - 73→74 facts
 
-**Stage:** Stage 4 — PD-I04 — CLOSED — DECISION-I04 ACCEPTED 2026-09-25 — Typography System — NEXT PD-I07 + PD-I08 + PD-I09
+**المرحلة:** المرحلة 4 — PD-I04 — CLOSED — DECISION-I04 ACCEPTED 2026-09-25 — نظام الطباعة — NEXT PD-I07 + PD-I08 + PD-I09
 
 ---
 
-## Topic 16 — PD-I04 — CLOSED — DECISION-I04 ACCEPTED — Stage 4 — Typography System
+## الموضوع 16 — PD-I04 — CLOSED — DECISION-I04 ACCEPTED — المرحلة 4 — نظام الطباعة
 
-- الخطوط 4: Display Lalezar Logo فقط + عناوين التسويق — Primary Arabic IBM Plex Sans Arabic 400/500/600/700 — Latin Inter 400/500/600/700 — Mono IBM Plex Mono 400/500
-- Type Scale 8 مستويات: H1 32/700/1.2 — H2 24/600/1.3 — H3 20/600/1.3 — Body L 16/400/1.5 — Body 14/400/1.5 — Body S 13/400/1.5 — Caption 12/400/1.4 — Micro 11/500/1.4 Mono
+- الخطوط 4: Display Lalezar Logo فقط + عناوين التسويق — أساسي Arabic IBM Plex Sans Arabic 400/500/600/700 — Latin Inter 400/500/600/700 — Mono IBM Plex Mono 400/500
+- النوع Scale 8 مستويات: H1 32/700/1.2 — H2 24/600/1.3 — H3 20/600/1.3 — Body L 16/400/1.5 — Body 14/400/1.5 — Body S 13/400/1.5 — Caption 12/400/1.4 — Micro 11/500/1.4 Mono
 - RTL كامل + أرقام Western — Letter Spacing عربي 0 + لاتيني H1/H2 -0.01em + Mono 0
-- مؤجل: Micro 11px يُختبر Stage 7 قد يُرفع 12px — Settings Modal Topic مستقبلي ليس قرار الآن
+- مؤجل: Micro 11px يُختبر المرحلة 7 قد يُرفع 12px — نافذة الإعدادات الموضوع مستقبلي ليس قرار الآن
 - Rejected: خطوط عربية تقليدية Amiri+Reem Kufi+Aref Ruqaa + خط يد + Lalezar في UI + أكثر من 4 خطوط
-- Impact: P-41 NEW — PD-I04 CLOSED — 73→74 facts — يفتح PD-I07 + PD-I08 + PD-I09
-- NEXT: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 Motion — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- الأثر: P-41 NEW — PD-I04 CLOSED — 73→74 facts — يفتح PD-I07 + PD-I08 + PD-I09
+- NEXT: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I07 — PD-I07 Closed — ACCEPTED — Stage 4 — PD-I07
+## DECISION-I07 — PD-I07 Closed — ACCEPTED — المرحلة 4 — PD-I07
 
-**Date:** 2026-09-25
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED — CLOSED — بدون تصميم جديد
-**Topic:** PD-I07 — chips الشخصية
+**التاريخ:** 2026-09-25
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED — CLOSED — بدون تصميم جديد
+**الموضوع:** PD-I07 — chips الشخصية
 
 ── القرار ──
 
 1. **PD-I07 (chips) = مغلق** — المواصفة النهائية للـchip:
-   - **Chip = وسم بصري فقط** — Visual tag — ليس زرًا ولا رابطًا
+   - **Chip = وسم بصري فقط** — مرئي tag — ليس زرًا ولا رابطًا
    - **Inline قبل الوصف** — داخل سطر الوصف في صفحة التفاصيل — ليس سطرًا منفصلًا
-   - **غير قابل للنقر** — Not clickable — لا Navigation
+   - **غير قابل للنقر** — Not clickable — لا التنقل
    - **لا يظهر في البطاقة** — ❌ Chip في صفحة التفاصيل فقط — ⚠️ يُصحَّح ما كان مثبتًا في P-35/B-09 «chips تحت بعض البطاقات اختياري» → **CORRECTED: لا يظهر في البطاقة**
-2. **Duration في صفحة التفاصيل = يُحذف** — مُثبَّت بالتصحيح الرابع على DECISION-I06 — **P-39** — **في البطاقة: ✅ أعلى يمين الوسائط** / **في التفاصيل: ❌ يُحذف** — السبب: المشغل يعرضها progress bar + time
-3. **Related + More (تأكيد):**
-   - **Related (ذات صلة) = 10 رياكشن**
+2. **المدة في صفحة التفاصيل = يُحذف** — مُثبَّت بالتصحيح الرابع على DECISION-I06 — **P-39** — **في البطاقة: ✅ أعلى يمين الوسائط** / **في التفاصيل: ❌ يُحذف** — السبب: المشغل يعرضها progress bar + time
+3. **ذو صلة + More (تأكيد):**
+   - **ذو صلة (ذات صلة) = 10 رياكشن**
    - **More (عشوائية) = 10-20 رياكشن**
-   - **كلاهما = نفس بطاقة Reaction Card** — لا تصميم جديد — البطاقة المعتمدة في **P-39** تُستخدم كما هي — **لا تغيير في تصميم P-39**
+   - **كلاهما = نفس بطاقة بطاقة الرياكشن** — لا تصميم جديد — البطاقة المعتمدة في **P-39** تُستخدم كما هي — **لا تغيير في تصميم P-39**
 
 ── ملاحظات ──
 
 - لا حقائق جديدة — العدد ثابت **74 facts**
-- P-40 UPDATED: Related = 10 + More = 10-20 + كلاهما نفس بطاقة Reaction Card
+- P-40 UPDATED: ذو صلة = 10 + More = 10-20 + كلاهما نفس بطاقة بطاقة الرياكشن
 - P-35 UPDATED + B-09 UPDATED: chip **لا يظهر في البطاقة** — CORRECTED — يظهر inline قبل الوصف في صفحة التفاصيل فقط — وسم بصري غير قابل للنقر
-- P-39 UPDATED: الكتلة 4 chip inline قبل الوصف — غير قابل للنقر — وسم بصري فقط — و Duration ❌ في التفاصيل
+- P-39 UPDATED: الكتلة 4 chip inline قبل الوصف — غير قابل للنقر — وسم بصري فقط — و المدة ❌ في التفاصيل
 - ⚠️ OPEN للاستيضاح: P-11/P-09 يثبتان «ذات صلة 10 أولًا + تحميل المزيد حتى 50 حسب الصلة» — إن كان المقصود **10 ثابتة بلا Load More** يُعدَّل P-11 بقرار لاحق
 
 ── الأثر ──
 
 - لا P-XX جديد — 74 facts ثابتة
 - PD-I07 CLOSED
-- يفتح: PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic مستقبلي + PD-I05-R2 بعد الإطلاق
+- يفتح: PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق
 
-**Stage:** Stage 4 — PD-I07 — CLOSED — DECISION-I07 ACCEPTED 2026-09-25 — بدون تصميم جديد — NEXT PD-I08 + PD-I09 + Settings Modal
+**المرحلة:** المرحلة 4 — PD-I07 — CLOSED — DECISION-I07 ACCEPTED 2026-09-25 — بدون تصميم جديد — NEXT PD-I08 + PD-I09 + نافذة الإعدادات
 
 ---
 
-## Topic 17 — PD-I07 — CLOSED — DECISION-I07 ACCEPTED — Stage 4 — chips الشخصية
+## الموضوع 17 — PD-I07 — CLOSED — DECISION-I07 ACCEPTED — المرحلة 4 — chips الشخصية
 
 - PD-I07 مغلق — لا تصميم جديد — chips تُبنى على P-35 + P-39
 - Chip = وسم بصري فقط + inline قبل الوصف + غير قابل للنقر + ❌ لا يظهر في البطاقة — P-35/B-09 CORRECTED — P-39 UPDATED
-- Duration في التفاصيل = يُحذف — ✅ البطاقة أعلى يمين / ❌ التفاصيل — P-39 UPDATED — المشغل يعرضها
-- Related = 10 رياكشن + More (عشوائية) = 10-20 رياكشن — كلاهما نفس بطاقة Reaction Card — P-40 UPDATED
-- الأثر: لا حقائق جديدة — 74 facts — PD-I07 CLOSED — يفتح PD-I08 + PD-I09 + Settings Modal
-- NEXT: PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- المدة في التفاصيل = يُحذف — ✅ البطاقة أعلى يمين / ❌ التفاصيل — P-39 UPDATED — المشغل يعرضها
+- ذو صلة = 10 رياكشن + More (عشوائية) = 10-20 رياكشن — كلاهما نفس بطاقة بطاقة الرياكشن — P-40 UPDATED
+- الأثر: لا حقائق جديدة — 74 facts — PD-I07 CLOSED — يفتح PD-I08 + PD-I09 + نافذة الإعدادات
+- NEXT: PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I08 — Light/Dark + Soft Depth — ACCEPTED — Stage 4 — PD-I08
+## DECISION-I08 — النظام النهاري/الليلي مع عمق ناعم — ACCEPTED — المرحلة 4 — PD-I08
 
-**Date:** 2026-09-25
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED — CLOSED
-**Topic:** PD-I08 — Light / Dark System
+**التاريخ:** 2026-09-25
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED — CLOSED
+**الموضوع:** PD-I08 — Light / Dark النظام
 
 ── القرار ──
 
-**Color Tokens (من PD-I08 الأصلي):**
+**اللون Tokens (من PD-I08 الأصلي):**
 
 | الوضع | bg | surface | ink |
 |---|---|---|---|
@@ -1936,65 +1936,65 @@
 - **Auto = افتراضي** — `prefers-color-scheme`
 - **200ms transitions**
 
-── 3 تصحيحات مؤجلة — تُنفَّذ في Stage 7 ──
+── 3 تصحيحات مؤجلة — تُنفَّذ في المرحلة 7 ──
 
-1. **Duration في البطاقة:** `left → right` — الصحيح: **أعلى يمين الوسائط**
-2. **Duration في صفحة التفاصيل:** **يُحذف** — المشغل يعرضها
-3. **Settings Modal:** حذف **«الإشعارات»** — خارج النطاق
+1. **المدة في البطاقة:** `left → right` — الصحيح: **أعلى يمين الوسائط**
+2. **المدة في صفحة التفاصيل:** **يُحذف** — المشغل يعرضها
+3. **نافذة الإعدادات:** حذف **«الإشعارات»** — خارج النطاق
 
-── توضيح Related Count ──
+── توضيح ذو صلة Count ──
 
 - **P-11 يبقى كما هو** — **لا تعديل**
-- Related: **10 أولية** + **Load More حتى 50 max** + **ليس Infinite Feed**
+- ذو صلة: **10 أولية** + **Load More حتى 50 max** + **ليس Infinite Feed**
 - عبارة «10 رياكشن» = **10 أولية** — ليست 10 ثابتة
 
 ── الأثر ──
 
-- **P-42 NEW:** Light/Dark System + Soft Depth
+- **P-42 NEW:** Light/Dark النظام + Soft Depth
 - **P-11 CONFIRMED:** 10 أولية + Load More حتى 50 — لا تعديل
-- **3 تصحيحات مؤجلة إلى Stage 7** — مسجَّلة في سجل المؤجلات
+- **3 تصحيحات مؤجلة إلى المرحلة 7** — مسجَّلة في سجل المؤجلات
 - 74→75 facts — PD-I08 CLOSED
-- يفتح: PD-I09 Motion + Settings Modal Topic جديد
+- يفتح: PD-I09 الحركة + نافذة الإعدادات الموضوع جديد
 
-**Stage:** Stage 4 — PD-I08 — CLOSED — DECISION-I08 ACCEPTED 2026-09-25 — Light/Dark + Soft Depth — NEXT PD-I09 + Settings Modal
+**المرحلة:** المرحلة 4 — PD-I08 — CLOSED — DECISION-I08 ACCEPTED 2026-09-25 — النظام النهاري/الليلي مع عمق ناعم — NEXT PD-I09 + نافذة الإعدادات
 
 ---
 
-## Topic 18 — PD-I08 — CLOSED — DECISION-I08 ACCEPTED — Stage 4 — Light/Dark + Soft Depth
+## الموضوع 18 — PD-I08 — CLOSED — DECISION-I08 ACCEPTED — المرحلة 4 — النظام النهاري/الليلي مع عمق ناعم
 
-- Color Tokens: Light `#FAFAF8` / `#FFFFFF` / `#121214` — Dark `#18140F` / `#221C16` / `#F3ECE2` — Dark دافئ شخصية Qishr
+- اللون Tokens: Light `#FAFAF8` / `#FFFFFF` / `#121214` — Dark `#18140F` / `#221C16` / `#F3ECE2` — Dark دافئ شخصية Qishr
 - Soft Depth R2: sm .04 + md .06 + lg .08 + float .12 + Dark .30-.50 معايرة + Border .04/.06 + Active ring+4% surface+shadow-lg + Icon 36px دائرة .03 + Nested Depth كل طبقة بظلها
 - Auto افتراضي prefers-color-scheme + 200ms transitions
-- 3 تصحيحات مؤجلة Stage 7: Duration بطاقة left→right + Duration تفاصيل يُحذف + Settings Modal حذف الإشعارات
-- Related Count: P-11 CONFIRMED — 10 أولية + Load More حتى 50 — ليس Infinite Feed — «10 رياكشن» = 10 أولية لا ثابتة — لا تعديل على P-11
-- Impact: P-42 NEW — P-11 CONFIRMED — 74→75 facts — PD-I08 CLOSED
-- NEXT: PD-I09 Motion + Settings Modal Topic جديد — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- 3 تصحيحات مؤجلة المرحلة 7: المدة بطاقة left→right + المدة تفاصيل يُحذف + نافذة الإعدادات حذف الإشعارات
+- ذو صلة Count: P-11 CONFIRMED — 10 أولية + Load More حتى 50 — ليس Infinite Feed — «10 رياكشن» = 10 أولية لا ثابتة — لا تعديل على P-11
+- الأثر: P-42 NEW — P-11 CONFIRMED — 74→75 facts — PD-I08 CLOSED
+- NEXT: PD-I09 الحركة + نافذة الإعدادات الموضوع جديد — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I09 — Motion Language — ACCEPTED — Stage 4 — PD-I09
+## DECISION-I09 — لغة الحركة — ACCEPTED — المرحلة 4 — PD-I09
 
-**Date:** 2026-09-26
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED — CLOSED
-**Topic:** PD-I09 — Motion Language
+**التاريخ:** 2026-09-26
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED — CLOSED
+**الموضوع:** PD-I09 — لغة الحركة
 
 ── القرار ──
 
 **1. الفلسفة: Hybrid**
 
 - **Subtle في UI** — هادئ — Linear / Vercel-style
-- **Anchor مميز** — Seal Motion
+- **Anchor مميز** — Seal الحركة
 
-**2. Motion Tokens — Durations:**
+**2. الحركة Tokens — Durations:**
 
 | الاسم | المدة | الاستخدام |
 |---|---|---|
 | Micro | 120ms | hover / focus / click |
 | Small | 180ms | بطاقة، chip |
-| Medium | 240ms | modal، menu |
-| Large | 320ms | **Seal Motion — استثناء** |
+| متوسط | 240ms | modal، menu |
+| Large | 320ms | **Seal الحركة — استثناء** |
 
 **Easings:**
 
@@ -2003,18 +2003,18 @@
 - **Accelerate** — `cubic-bezier(.4,0,1,1)` — خروج
 - **Spring** — `cubic-bezier(.34,1.56,.64,1)` — **Seal فقط**
 
-**3. Seal Motion (Anchor):**
+**3. Seal الحركة (Anchor):**
 
 - **6 مراحل — ~1.7 ثانية**
 - `♡ → Mark → spin(Spring) → ✓ → ♡`
 - **Spring محجوز له** — لا يُستخدم في أي مكان آخر
 
-**4. Page Transitions:** ❌ **None** — Pinterest-style — أداء أولًا
+**4. الصفحة Transitions:** ❌ **None** — Pinterest-style — أداء أولًا
 
 **5. Scroll Behaviors:**
 
-- Header Desktop: **ثابت**
-- Header Mobile: **يختفي عند scroll down — يظهر عند scroll up** — 250ms
+- الترويسة سطح المكتب: **ثابت**
+- الترويسة الهاتف: **يختفي عند scroll down — يظهر عند scroll up** — 250ms
 - Bottom Nav: **ثابت دائمًا**
 - **لا Infinite Scroll** — P-03
 
@@ -2025,226 +2025,226 @@
 - **Fade In 150ms** — للصور/الفيديو
 - **لا Progress Bar**
 
-**7. Reduced Motion:**
+**7. Reduced الحركة:**
 
-- **يُلغي:** Rotation · translateY · Page transitions · Skeleton shimmer
+- **يُلغي:** Rotation · translateY · الصفحة transitions · Skeleton shimmer
 - **يُبقي:** التحول اللوني — وظيفي
-- **التنفيذ:** `prefers-reduced-motion` + خيار Settings
+- **التنفيذ:** `prefers-reduced-motion` + خيار الإعدادات
 
 ── المرفوضات ──
 
 - حركة **> 320ms** — باستثناء Seal
 - **Spring في أماكن أخرى**
-- **Page transitions** — slide, shared element
+- **الصفحة transitions** — slide, shared element
 - **Progress bar**
 - **Scroll animations معقدة** — parallax
 - **Bounce / Shake / Wobble**
 
 ── الأثر ──
 
-- **P-43 NEW:** Motion Language
+- **P-43 NEW:** لغة الحركة
 - 75→76 facts
 - **PD-I09 CLOSED**
-- يفتح: **PD-I10 (UI Language)** — آخر Topic
+- يفتح: **PD-I10 (UI Language)** — آخر الموضوع
 
-**Stage:** Stage 4 — PD-I09 — CLOSED — DECISION-I09 ACCEPTED 2026-09-26 — Motion Language — NEXT PD-I10
+**المرحلة:** المرحلة 4 — PD-I09 — CLOSED — DECISION-I09 ACCEPTED 2026-09-26 — لغة الحركة — NEXT PD-I10
 
 ---
 
-## Topic 19 — PD-I09 — CLOSED — DECISION-I09 ACCEPTED — Stage 4 — Motion Language
+## الموضوع 19 — PD-I09 — CLOSED — DECISION-I09 ACCEPTED — المرحلة 4 — لغة الحركة
 
-- الفلسفة Hybrid — Subtle في UI Linear/Vercel-style + Anchor مميز Seal Motion
-- Durations: Micro 120ms + Small 180ms + Medium 240ms + Large 320ms Seal فقط
+- الفلسفة Hybrid — Subtle في UI Linear/Vercel-style + Anchor مميز Seal الحركة
+- Durations: Micro 120ms + Small 180ms + متوسط 240ms + Large 320ms Seal فقط
 - Easings: Standard `.4,0,.2,1` + Decelerate `0,0,.2,1` دخول + Accelerate `.4,0,1,1` خروج + Spring `.34,1.56,.64,1` Seal فقط
-- Seal Motion: 6 مراحل ~1.7s — ♡ → Mark → spin(Spring) → ✓ → ♡ — Spring محجوز له
-- Page Transitions ❌ None — Pinterest-style أداء أولًا
-- Scroll: Header Desktop ثابت + Mobile يختفي down/يظهر up 250ms + Bottom Nav ثابت دائمًا + لا Infinite Scroll P-03
+- Seal الحركة: 6 مراحل ~1.7s — ♡ → Mark → spin(Spring) → ✓ → ♡ — Spring محجوز له
+- الصفحة Transitions ❌ None — Pinterest-style أداء أولًا
+- Scroll: الترويسة سطح المكتب ثابت + الهاتف يختفي down/يظهر up 250ms + Bottom Nav ثابت دائمًا + لا Infinite Scroll P-03
 - Loading: Skeleton shimmer للبطاقات + Spinner 16px للأزرار + Fade In 150ms للصور/الفيديو + لا Progress Bar
-- Reduced Motion: يُلغي Rotation/translateY/Page transitions/shimmer — يُبقي التحول اللوني — prefers-reduced-motion + خيار Settings
-- Rejected: حركة >320ms + Spring elsewhere + Page transitions + Progress bar + Parallax + Bounce/Shake/Wobble
-- Impact: P-43 NEW — 75→76 facts — PD-I09 CLOSED — يفتح PD-I10 UI Language آخر Topic
+- Reduced الحركة: يُلغي Rotation/translateY/الصفحة transitions/shimmer — يُبقي التحول اللوني — prefers-reduced-motion + خيار الإعدادات
+- Rejected: حركة >320ms + Spring elsewhere + الصفحة transitions + Progress bar + Parallax + Bounce/Shake/Wobble
+- الأثر: P-43 NEW — 75→76 facts — PD-I09 CLOSED — يفتح PD-I10 UI Language آخر الموضوع
 - NEXT: PD-I10 UI Language — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## DECISION-I10 — UI Visual Language (Studio Seal) — ACCEPTED — Stage 4 — PD-I10 — LAST TOPIC
+## DECISION-I10 — اللغة البصرية للواجهة (Studio Seal) — ACCEPTED — المرحلة 4 — PD-I10 — LAST TOPIC
 
-**Date:** 2026-09-30
-**Stage:** Stage 4 — Experience & Identity — Identity Re-Foundation — **LAST TOPIC**
-**Decided by:** حمدان (Founder)
-**Status:** ACCEPTED — CLOSED
-**Topic:** PD-I10 — UI Visual Language
+**التاريخ:** 2026-09-30
+**المرحلة:** المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية — **LAST TOPIC**
+**صاحب القرار:** حمدان (Founder)
+**الحالة:** ACCEPTED — CLOSED
+**الموضوع:** PD-I10 — اللغة البصرية للواجهة
 
 ── الاتجاه المعتمد ──
 
 **Direction D — Hybrid «Studio Seal»**
 
-نظام هادئ كـLinear + دفء Qishr في الأسطح والظلال + نظام ختم صارم: حدود رقيقة + ظل ناعم + Seal Motion + الشخصية اليمنية في **المحتوى** لا في الواجهة
+نظام هادئ كـLinear + دفء Qishr في الأسطح والظلال + نظام ختم صارم: حدود رقيقة + ظل ناعم + Seal الحركة + الشخصية اليمنية في **المحتوى** لا في الواجهة
 
 ── المكونات المعتمدة ──
 
 **1. Foundation:** Spacing `4/8/12/16/24/32/48/64` · Breakpoints `640 / 1024 / 1440` · Container `1120px` · Masonry `2 / 3 / 4 / 5` أعمدة
 
-**2. Buttons:** 5 أنواع — Primary · Secondary · Ghost · Icon · Destructive · 3 أحجام `S=40 · M=44 · L=48` · Radius `10px` · 5 حالات — Default · Hover · Active · Disabled · Loading
+**2. Buttons:** 5 أنواع — أساسي · ثانوي · Ghost · Icon · Destructive · 3 أحجام `S=40 · M=44 · L=48` · Radius `10px` · 5 حالات — Default · Hover · Active · Disabled · Loading
 
-**3. Inputs:** Text · Search · Select · Textarea · Height `44px` · Radius `10px` · Border `1px` + `shadow-sm` · Focus ring `2px Accent`
+**3. Inputs:** Text · البحث · Select · Textarea · Height `44px` · Radius `10px` · Border `1px` + `shadow-sm` · Focus ring `2px Accent`
 
 **4. Cards:** Reaction `radius 14px` · Collection `Rail + Square` · Mini `70×70`
 
-**5. Modals:** Desktop = Center Modal · Mobile = Bottom Sheet `radius 22px top`
+**5. Modals:** سطح المكتب = Center Modal · الهاتف = Bottom Sheet `radius 22px top`
 
-**6. Menus:** Dropdown (نسخ الرابط + إبلاغ) · Account
+**6. Menus:** Dropdown (نسخ الرابط + إبلاغ) · الحساب
 
-**7. States:** Empty **للصفحات فقط** (Lucide icon + عنوان + إجراء) · Loading = Skeleton + Spinner 16px · Error = نبرة فصحى هادئة · **Toast: Success + Error** (ليس Success فقط)
+**7. States:** فارغ **للصفحات فقط** (Lucide icon + عنوان + إجراء) · Loading = Skeleton + Spinner 16px · خطأ = نبرة فصحى هادئة · **Toast: نجاح + خطأ** (ليس نجاح فقط)
 
-**8. Icons:** **Lucide** · `1.5px` · `16/20/24px` · تعيينات Bottom Nav الواردة في DECISION-I10 أُحيلت إلى الأرشيف؛ التعيينات النافذة موثقة لاحقًا في Stage 5.2.
+**8. Icons:** **Lucide** · `1.5px` · `16/20/24px` · تعيينات Bottom Nav الواردة في DECISION-I10 أُحيلت إلى الأرشيف؛ التعيينات النافذة موثقة لاحقًا في المرحلة 5.2.
 
-**9. Navigation:**
-- Header Desktop: Mark + Logo + Nav + **Search Bar كامل** + Account
-- Header Mobile: Mark + **Search Bar كامل** (بلا Avatar)
-- Header Mobile: يختفي عند scroll down / يظهر عند scroll up
-- صياغة Bottom Nav ذات الخمس وجهات في DECISION-I10 أُحيلت إلى الأرشيف؛ التكوين الحالي أعيد تثبيته وتفصيله لاحقًا في Stage 5.2 (5.2.0 وما بعدها).
+**9. التنقل:**
+- الترويسة سطح المكتب: Mark + Logo + Nav + **البحث Bar كامل** + الحساب
+- الترويسة الهاتف: Mark + **البحث Bar كامل** (بلا Avatar)
+- الترويسة الهاتف: يختفي عند scroll down / يظهر عند scroll up
+- صياغة Bottom Nav ذات الخمس وجهات في DECISION-I10 أُحيلت إلى الأرشيف؛ التكوين الحالي أعيد تثبيته وتفصيله لاحقًا في المرحلة 5.2 (5.2.0 وما بعدها).
 
-**10. Account Menu — 3 حالات:**
+**10. الحساب Menu — 3 حالات:**
 - **الزائر:** Google Login + الإعدادات + المساعدة
-- **المستخدم:** Identity + الإعدادات + المساعدة + Logout
+- **المستخدم:** الهوية + الإعدادات + المساعدة + Logout
 - **الأدمن:** نفس المستخدم + **الاستوديو** (مجموعة منفصلة)
-- Desktop = Popover · Mobile = Bottom Sheet
+- سطح المكتب = Popover · الهاتف = Bottom Sheet
 - ❌ لا «المحفوظات» (مكررة) · ❌ لا «مساهماتي» (ميتة قبل الإطلاق)
 
 **11. زر (+):** [سياسة زر (+) السابقة في DECISION-I10 نُقلت إلى الأرشيف؛ السياسة الحالية وفق `DECISION-5.2.76` تفتح `/submit` مباشرةً وتطلب Google login عند الإرسال مع استعادة النموذج.]
 
-**12. Search Bar:** Desktop حقل `44px` بعرض `420-480px` · Mobile حقل كامل في Header · Placeholder «[النص السابق لحقل البحث منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`]» · **بلا فلاتر في v1**
+**12. البحث Bar:** سطح المكتب حقل `44px` بعرض `420-480px` · الهاتف حقل كامل في الترويسة · Placeholder «[النص السابق لحقل البحث منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`]» · **بلا فلاتر في v1**
 
-**13. Guest Save:** حفظ محلي `localStorage` للزائر · دمج عند الدخول · **Seal Motion يعمل فورًا**
+**13. الزائر Save:** حفظ محلي `localStorage` للزائر · دمج عند الدخول · **Seal الحركة يعمل فورًا**
 
-**14. Mobile Video Preview:** لا معاينة تلقائية · Tap يفتح التفاصيل
+**14. الهاتف Video Preview:** لا معاينة تلقائية · Tap يفتح التفاصيل
 
-**15. Report Flow:** Sheet بأسباب radio — **5 أسباب**
+**15. الإبلاغ Flow:** Sheet بأسباب radio — **5 أسباب**
 
-── 7 تصحيحات مؤجَّلة إلى Stage 7 ──
+── 7 تصحيحات مؤجَّلة إلى المرحلة 7 ──
 
-1. Duration في البطاقة: `left → right`
-2. Duration في التفاصيل: **يُحذف**
+1. المدة في البطاقة: `left → right`
+2. المدة في التفاصيل: **يُحذف**
 3. Bottom Nav Icons: **Lucide** (لا Emojis)
 4. خط **Inter**: تحميل في الـHTML
-5. Aspect Ratio في التفاصيل: `aspect-ratio:${r.ratio}`
+5. نسبة أبعاد العرض في التفاصيل: `aspect-ratio:${r.ratio}`
 6. حذف متغير `tabs` الميت
-7. **Qussasa قابل للنقر في Header**
+7. **Qussasa قابل للنقر في الترويسة**
 
 ── قرارات مؤجَّلة ──
 
-1. **Search Route** (صفحة منفصلة vs `?q=`) → **Stage 5** — IA & Navigation
+1. **مسار البحث** (صفحة منفصلة vs `?q=`) → **المرحلة 5** — IA & التنقل
 2. **Scroll Restoration** (استعادة موضع التمرير) → **محسّن مستقبلي** — يحتاج session storage
 
 ── ما تم رفضه ──
 
-- Avatar في Header Mobile
-- «المحفوظات» و«مساهماتي» في Account Menu
+- Avatar في الترويسة الهاتف
+- «المحفوظات» و«مساهماتي» في الحساب Menu
 - Toast للـ«قريبًا» — **Bottom Sheet بدلًا**
 - **Emojis في UI**
 - Infinite Scroll
-- Qussasa في Empty States
-- **Linear** في الـEmpty States (النبرة: فصحى هادئة)
+- Qussasa في فارغ States
+- **Linear** في الـفارغ States (النبرة: فصحى هادئة)
 
 ── الأثر ──
 
-- **P-44 NEW:** UI Visual Language (Studio Seal)
-- **P-45 NEW:** Account Menu (3 حالات)
-- **P-46 NEW:** Guest Save (local + sync)
+- **P-44 NEW:** اللغة البصرية للواجهة (Studio Seal)
+- **P-45 NEW:** الحساب Menu (3 حالات)
+- **P-46 NEW:** الزائر Save (local + sync)
 - **76 → 79 facts**
 - **PD-I10 CLOSED**
-- **Stage 4 — Identity Re-Foundation مكتمل 100%**
+- **المرحلة 4 — إعادة تأسيس الهوية مكتمل 100%**
 
-**Stage:** Stage 4 — PD-I10 — CLOSED — DECISION-I10 ACCEPTED 2026-09-30 — UI Visual Language Studio Seal — **Stage 4 CLOSED 100%** — NEXT Stage 5
+**المرحلة:** المرحلة 4 — PD-I10 — CLOSED — DECISION-I10 ACCEPTED 2026-09-30 — اللغة البصرية للواجهة Studio Seal — **المرحلة 4 CLOSED 100%** — NEXT المرحلة 5
 
 ---
 
-## Topic 20 — PD-I10 — CLOSED — DECISION-I10 ACCEPTED — Stage 4 — UI Visual Language (Studio Seal)
+## الموضوع 20 — PD-I10 — CLOSED — DECISION-I10 ACCEPTED — المرحلة 4 — اللغة البصرية للواجهة (Studio Seal)
 
 - الاتجاه: **Direction D — Hybrid «Studio Seal»** — نظام هادئ كـLinear + دفء Qishr + نظام ختم صارم + الشخصية في المحتوى لا الواجهة
 - Foundation: Spacing 4/8/12/16/24/32/48/64 + Breakpoints 640/1024/1440 + Container 1120px + Masonry 2/3/4/5
 - Buttons 5 أنواع × 3 أحجام (40/44/48) × Radius 10px × 5 حالات — Inputs 44px + Radius 10 + Border 1px + shadow-sm + Focus ring 2px Accent
-- Cards: Reaction 14px + Collection Rail/Square + Mini 70×70 — Modals: Desktop Center + Mobile Bottom Sheet 22px
-- States: Empty للصفحات فقط Lucide + عنوان + إجراء — Loading Skeleton + Spinner 16px — Error فصحى هادئة — Toast Success + Error
+- Cards: Reaction 14px + شريط المجموعات/Square + Mini 70×70 — Modals: سطح المكتب Center + الهاتف Bottom Sheet 22px
+- States: فارغ للصفحات فقط Lucide + عنوان + إجراء — Loading Skeleton + Spinner 16px — خطأ فصحى هادئة — Toast نجاح + خطأ
 - Icons: Lucide 1.5px 16/20/24 — تعيينات Bottom Nav السابقة مؤرشفة؛ راجع قسم DECISION-I10.
-- Navigation: Header Desktop Mark+Logo+Nav+Search+Account — Mobile Mark+Search بلا Avatar + يختفي↓/يظهر↑
-- Account Menu 3 حالات: زائر (Google+الإعدادات+المساعدة) · مستخدم (Identity+الإعدادات+المساعدة+Logout) · أدمن (+الاستوديو مجموعة منفصلة) — Popover ديسكتوب / Sheet جوال
+- التنقل: الترويسة سطح المكتب Mark+Logo+Nav+البحث+الحساب — الهاتف Mark+البحث بلا Avatar + يختفي↓/يظهر↑
+- الحساب Menu 3 حالات: زائر (Google+الإعدادات+المساعدة) · مستخدم (الهوية+الإعدادات+المساعدة+Logout) · أدمن (+الاستوديو مجموعة منفصلة) — Popover ديسكتوب / Sheet جوال
 - سياسة زر (+) السابقة مؤرشفة؛ المرجع الحالي `DECISION-5.2.76`.
-- Search Bar: 44px عرض 420-480px ديسكتوب + حقل كامل جوال + Placeholder «[النص السابق لحقل البحث منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`]» + بلا فلاتر v1
-- Guest Save: localStorage + دمج عند الدخول + Seal Motion فورًا — Mobile: لا معاينة تلقائية + Tap يفتح التفاصيل — Report Flow: Sheet radio 5 أسباب
-- 7 تصحيحات مؤجلة Stage 7 + قراران مؤجلان (Search Route → Stage 5 · Scroll Restoration → مستقبلي)
-- Rejected: Avatar جوال + المحفوظات/مساهماتي في Account + Toast للقريبًا + Emojis في UI + Infinite Scroll + Qussasa في Empty States + Linear نبرة Empty
-- Impact: P-44 + P-45 + P-46 NEW — 76→79 facts — PD-I10 CLOSED — **Stage 4 CLOSED 100%**
-- NEXT: **Stage 5 — IA & Navigation** — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
+- البحث Bar: 44px عرض 420-480px ديسكتوب + حقل كامل جوال + Placeholder «[النص السابق لحقل البحث منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`]» + بلا فلاتر v1
+- الزائر Save: localStorage + دمج عند الدخول + Seal الحركة فورًا — الهاتف: لا معاينة تلقائية + Tap يفتح التفاصيل — الإبلاغ Flow: Sheet radio 5 أسباب
+- 7 تصحيحات مؤجلة المرحلة 7 + قراران مؤجلان (مسار البحث → المرحلة 5 · Scroll Restoration → مستقبلي)
+- Rejected: Avatar جوال + المحفوظات/مساهماتي في الحساب + Toast للقريبًا + Emojis في UI + Infinite Scroll + Qussasa في فارغ States + Linear نبرة فارغ
+- الأثر: P-44 + P-45 + P-46 NEW — 76→79 facts — PD-I10 CLOSED — **المرحلة 4 CLOSED 100%**
+- NEXT: **المرحلة 5 — IA & التنقل** — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB
 
 ---
 
-## STAGE 4 — CLOSED — Identity Re-Foundation — مكتمل 100%
+## STAGE 4 — CLOSED — إعادة تأسيس الهوية — مكتمل 100%
 
 **10 Topics:**
 
-| # | Topic | الحالة | القرار |
+| # | الموضوع | الحالة | القرار |
 |---|---|---|---|
-| PD-I01 | Brand Direction | ✅ CLOSED | Direction C — الختم |
+| PD-I01 | العلامة Direction | ✅ CLOSED | Direction C — الختم |
 | PD-I02 | Qussasa Mark | ✅ CLOSED | Qussasa Mark v1.0 adopted as-is |
 | PD-I03 | Multi-Accent | ✅ CLOSED | Base Ink/Paper/Grey + Amber/Purple/Teal + Day/Night/Auto |
-| PD-I04 | Typography | ✅ CLOSED | Lalezar + IBM Plex Sans Arabic + Inter + Plex Mono |
-| PD-I05 | Watermark | ❄️ **DEFERRED** | مُجمّد — PD-I05-R2 بعد الإطلاق |
-| PD-I06 | Card + Detail | ✅ CLOSED | Duration top-right · أزرار نفس السطر · سياسة Empty States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25/5B.29 |
+| PD-I04 | الطباعة | ✅ CLOSED | Lalezar + IBM Plex Sans Arabic + Inter + Plex Mono |
+| PD-I05 | العلامة المائية | ❄️ **DEFERRED** | مُجمّد — PD-I05-R2 بعد الإطلاق |
+| PD-I06 | البطاقة + التفاصيل | ✅ CLOSED | المدة top-right · أزرار نفس السطر · سياسة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25/5B.29 |
 | PD-I07 | Chips | ✅ CLOSED | وسم بصري · inline · غير قابل للنقر · لا في البطاقة |
-| PD-I08 | Light/Dark + Soft Depth | ✅ CLOSED | Dark دافئ Qishr · 4 مستويات ظل · Auto افتراضي |
-| PD-I09 | Motion | ✅ CLOSED | Hybrid Subtle + Seal Anchor |
+| PD-I08 | النظام النهاري/الليلي مع عمق ناعم | ✅ CLOSED | Dark دافئ Qishr · 4 مستويات ظل · Auto افتراضي |
+| PD-I09 | الحركة | ✅ CLOSED | Hybrid Subtle + Seal Anchor |
 | PD-I10 | UI Language | ✅ CLOSED | Studio Seal |
 
-**النتيجة:** 76 → **79 facts** — Stage 4 مكتمل — **الانتقال إلى Stage 5 — IA & Navigation**
-**المؤجل خارج Stage 4:** PD-I05-R2 بعد الإطلاق · Search Route (Stage 5) · Scroll Restoration (مستقبلي) · 7 تصحيحات Stage 7 · 3 تصحيحات Stage 7 من DECISION-I08
+**النتيجة:** 76 → **79 facts** — المرحلة 4 مكتمل — **الانتقال إلى المرحلة 5 — IA & التنقل**
+**المؤجل خارج المرحلة 4:** PD-I05-R2 بعد الإطلاق · مسار البحث (المرحلة 5) · Scroll Restoration (مستقبلي) · 7 تصحيحات المرحلة 7 · 3 تصحيحات المرحلة 7 من DECISION-I08
 
 ---
 
-## NEXT — Stage 3 CLOSED — Stage 4 CLOSED — Stage 5 OPEN — 79 facts
+## NEXT — المرحلة 3 CLOSED — المرحلة 4 CLOSED — المرحلة 5 OPEN — 79 facts
 
-- Stage 3 — Content & Editorial System — **CLOSED** — 2026-09-14 — 66 facts
-- Stage 4 — Experience & Identity — Identity Re-Foundation — **CLOSED 100%** — 2026-09-30 — 79 facts — PD-I01 CLOSED + PD-I02 CLOSED + PD-I03 CLOSED + PD-I04 CLOSED + **PD-I05 DEFERRED (PD-I05-R2 بعد الإطلاق)** + PD-I06 CLOSED + PD-I07 CLOSED + PD-I08 CLOSED + PD-I09 CLOSED + PD-I10 CLOSED per DECISION-I10 — Direction C الختم · Qussasa Mark v1.0 Logo هيدر · Multi-Accent · Typography · Reaction Card & Detail Page · Chips · Light/Dark + Soft Depth · Motion Hybrid + Seal Anchor · **UI Language Studio Seal**
-- Stage 4 — المؤجل: PD-I05-R2 بعد الإطلاق · Search Route → Stage 5 · Scroll Restoration → مستقبلي · 7 تصحيحات Stage 7 من DECISION-I10 + 3 تصحيحات Stage 7 من DECISION-I08
-- **Stage 5 — IA & Navigation — OPEN** — NEXT: Search Route (صفحة منفصلة vs ?q=) · Bottom Nav · Account UI · IA-01 إلى IA-06
+- المرحلة 3 — نظام المحتوى والتحرير — **CLOSED** — 2026-09-14 — 66 facts
+- المرحلة 4 — التجربة والهوية — إعادة تأسيس الهوية — **CLOSED 100%** — 2026-09-30 — 79 facts — PD-I01 CLOSED + PD-I02 CLOSED + PD-I03 CLOSED + PD-I04 CLOSED + **PD-I05 DEFERRED (PD-I05-R2 بعد الإطلاق)** + PD-I06 CLOSED + PD-I07 CLOSED + PD-I08 CLOSED + PD-I09 CLOSED + PD-I10 CLOSED per DECISION-I10 — Direction C الختم · Qussasa Mark v1.0 Logo هيدر · Multi-Accent · الطباعة · بطاقة الرياكشن وصفحة التفاصيل · Chips · النظام النهاري/الليلي مع عمق ناعم · الحركة Hybrid + Seal Anchor · **UI Language Studio Seal**
+- المرحلة 4 — المؤجل: PD-I05-R2 بعد الإطلاق · مسار البحث → المرحلة 5 · Scroll Restoration → مستقبلي · 7 تصحيحات المرحلة 7 من DECISION-I10 + 3 تصحيحات المرحلة 7 من DECISION-I08
+- **المرحلة 5 — IA & التنقل — OPEN** — NEXT: مسار البحث (صفحة منفصلة vs ?q=) · Bottom Nav · الحساب UI · IA-01 إلى IA-06
 - Rules: HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED — PD-I08 CLOSED — PD-I09 CLOSED
 
-- Stage 3 — Content & Editorial System — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- Stage 4 — Experience & Identity — OPEN — Identity Re-Foundation — 2026-09-21 PD-I01 CLOSED + 2026-09-23 PD-I02 CLOSED + 2026-09-23 PD-I03 CLOSED + 2026-09-24 PD-I05 DEFERRED + 2026-09-24 PD-I06 CLOSED + 2026-09-25 PD-I04 CLOSED + 2026-09-25 PD-I07 CLOSED + 2026-09-25 PD-I08 CLOSED + 2026-09-26 PD-I09 CLOSED per DECISION-I09 — 75→76 facts — Direction C الختم + Qussasa Mark Logo هيدر فقط + Multi-Accent + Typography + Reaction Card & Detail Page + chips + Light/Dark + Soft Depth + Motion Language Hybrid Subtle UI + Seal Motion Anchor 6 مراحل ~1.7s + Durations 120/180/240/320 + Easings Standard/Decelerate/Accelerate/Spring Seal فقط + لا Page Transitions + Scroll Header Mobile 250ms + Skeleton/Spinner/Fade + Reduced Motion
-- Stage 4 NEXT: PD-I10 UI Language — آخر Topic — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل Brand القديم — وثّق فقط لا تنفذ
+- المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 PD-I01 CLOSED + 2026-09-23 PD-I02 CLOSED + 2026-09-23 PD-I03 CLOSED + 2026-09-24 PD-I05 DEFERRED + 2026-09-24 PD-I06 CLOSED + 2026-09-25 PD-I04 CLOSED + 2026-09-25 PD-I07 CLOSED + 2026-09-25 PD-I08 CLOSED + 2026-09-26 PD-I09 CLOSED per DECISION-I09 — 75→76 facts — Direction C الختم + Qussasa Mark Logo هيدر فقط + Multi-Accent + الطباعة + بطاقة الرياكشن وصفحة التفاصيل + chips + النظام النهاري/الليلي مع عمق ناعم + لغة الحركة Hybrid Subtle UI + Seal الحركة Anchor 6 مراحل ~1.7s + Durations 120/180/240/320 + Easings Standard/Decelerate/Accelerate/Spring Seal فقط + لا الصفحة Transitions + Scroll الترويسة الهاتف 250ms + Skeleton/Spinner/Fade + Reduced الحركة
+- المرحلة 4 NEXT: PD-I10 UI Language — آخر الموضوع — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED — PD-I08 CLOSED
 
-- Stage 3 — Content & Editorial System — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- Stage 4 — Experience & Identity — OPEN — Identity Re-Foundation — 2026-09-21 Brand Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 Multi-Accent Color System PD-I03 CLOSED + 2026-09-24 Watermark DEFERRED per DECISION-I05 + 2026-09-24 Reaction Card & Detail Page PD-I06 CLOSED per DECISION-I06 + 2026-09-25 Typography System PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 + 2026-09-25 Light/Dark + Soft Depth PD-I08 CLOSED per DECISION-I08 — 74→75 facts — Light #FAFAF8/#FFFFFF/#121214 + Dark دافئ #18140F/#221C16/#F3ECE2 + Soft Depth sm/md/lg/float + Dark .30-.50 + Auto افتراضي prefers-color-scheme + 200ms transitions + P-11 CONFIRMED 10 أولية + Load More حتى 50 + 3 تصحيحات مؤجلة Stage 7
-- Stage 4 NEXT: PD-I09 Motion + Settings Modal Topic جديد + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل Brand القديم — وثّق فقط لا تنفذ
+- المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 + 2026-09-25 النظام النهاري/الليلي مع عمق ناعم PD-I08 CLOSED per DECISION-I08 — 74→75 facts — Light #FAFAF8/#FFFFFF/#121214 + Dark دافئ #18140F/#221C16/#F3ECE2 + Soft Depth sm/md/lg/float + Dark .30-.50 + Auto افتراضي prefers-color-scheme + 200ms transitions + P-11 CONFIRMED 10 أولية + Load More حتى 50 + 3 تصحيحات مؤجلة المرحلة 7
+- المرحلة 4 NEXT: PD-I09 الحركة + نافذة الإعدادات الموضوع جديد + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED — PD-I07 CLOSED
 
-- Stage 3 — Content & Editorial System — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- Stage 4 — Experience & Identity — OPEN — Identity Re-Foundation — 2026-09-21 Brand Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 Multi-Accent Color System PD-I03 CLOSED + 2026-09-24 Watermark DEFERRED per DECISION-I05 + 2026-09-24 Reaction Card & Detail Page PD-I06 CLOSED per DECISION-I06 + 2026-09-25 Typography System PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 — 74 facts ثابتة — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + Optional Amber/Purple/Teal + Theme Day/Night/Auto + Reduce Motion + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + Watermark مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+Duration+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل Admin + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة Empty States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + Duration ✅ البطاقة فقط ❌ لا في التفاصيل + Related+More نفس بطاقة Reaction Card + Typography Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
-- Stage 4 NEXT: PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل Brand القديم — وثّق فقط لا تنفذ
+- المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 + 2026-09-25 chips الشخصية PD-I07 CLOSED per DECISION-I07 — 74 facts ثابتة — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + العلامة المائية مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+المدة+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل المشرف + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + المدة ✅ البطاقة فقط ❌ لا في التفاصيل + ذو صلة+More نفس بطاقة بطاقة الرياكشن + الطباعة Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
+- المرحلة 4 NEXT: PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
  — PD-I01 CLOSED — PD-I02 CLOSED — PD-I03 CLOSED — PD-I04 CLOSED — PD-I05 DEFERRED — PD-I06 CLOSED
 
-- Stage 3 — Content & Editorial System — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
-- Stage 4 — Experience & Identity — OPEN — Identity Re-Foundation — 2026-09-21 Brand Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 Multi-Accent Color System PD-I03 CLOSED + 2026-09-24 Watermark DEFERRED per DECISION-I05 + 2026-09-24 Reaction Card & Detail Page PD-I06 CLOSED per DECISION-I06 + 2026-09-25 Typography System PD-I04 CLOSED per DECISION-I04 — 73→74 facts — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + Optional Amber/Purple/Teal + Theme Day/Night/Auto + Reduce Motion + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + Watermark مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+Duration+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل Admin + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة Empty States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + Duration ✅ البطاقة فقط ❌ لا في التفاصيل + Typography Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
-- Stage 4 NEXT: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 Motion + Settings Modal Topic مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل Brand القديم — وثّق فقط لا تنفذ
+- المرحلة 3 — نظام المحتوى والتحرير — CLOSED — 2026-09-14 — 66 facts — PD-04+PD-05+PD-06 SKIPPED+PD-07+PD-08+PD-09+PD-10
+- المرحلة 4 — التجربة والهوية — OPEN — إعادة تأسيس الهوية — 2026-09-21 العلامة Direction الختم PD-I01 CLOSED + 2026-09-23 Qussasa Mark v1.0 PD-I02 CLOSED + 2026-09-23 نظام الألوان متعدد اللمسات PD-I03 CLOSED + 2026-09-24 العلامة المائية DEFERRED per DECISION-I05 + 2026-09-24 بطاقة الرياكشن وصفحة التفاصيل PD-I06 CLOSED per DECISION-I06 + 2026-09-25 نظام الطباعة PD-I04 CLOSED per DECISION-I04 — 73→74 facts — Direction C Al-Khatm + Qussasa Mark v1.0 Logo هيدر فقط + Multi-Accent Base Ink/Paper/Grey + Accent Qussasa-derived Amber + اختياري Amber/Purple/Teal + Theme Day/Night/Auto + Reduce الحركة + وصف واجهة الإعدادات السابقة مؤرشف؛ القيم المعتمدة باقية + العلامة المائية مُجمّد PD-I05-R2 بعد الإطلاق + البطاقة وسائط+المدة+عنوان+⋮ + التفاصيل 8 كتل + أزرار رئيسية حفظ+تنزيل+مشاركة + ⋮ نسخ رابط+إبلاغ فقط لا تعديل المشرف + عشوائية محدودة 10-20 + أزرار التفاصيل على نفس سطر العنوان جهة اليسار في RTL + [قاعدة فارغ States السابقة مؤرشفة؛ المرجع الحالي DECISION-5B.25 وDECISION-5B.29] + المدة ✅ البطاقة فقط ❌ لا في التفاصيل + الطباعة Lalezar Logo فقط + IBM Plex Sans Arabic + Inter + IBM Plex Mono + RTL كامل أرقام Western
+- المرحلة 4 NEXT: PD-I07 chips الشخصية + PD-I08 Light/Dark + PD-I09 الحركة + نافذة الإعدادات الموضوع مستقبلي + PD-I05-R2 بعد الإطلاق — HISTORY+EVIDENCE فقط — بانتظار أمر حمدان — لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم — وثّق فقط لا تنفذ
 
 
 ---
 
-## DECISION-4R01 — Identity Compression — Scope Correction — ACCEPTED
+## DECISION-4R01 — الهوية Compression — النطاق Correction — ACCEPTED
 
-**Date:** 2026-10-02
-**Authority:** حمدان (Founder / Final Authority)
-**Type:** SCOPE CORRECTION — ضبط نطاق لاحق — **ليس فتحًا لـStage 4**
-**Stage:** **Stage 4R — Identity Compression** — مرحلة مستقلة صغيرة
-**Cycle:** DeepSeek (Architect) → Claude (Design) → ChatGPT (Analyst) → نِبراس (Documentation) → حمدان (Final Authority)
-**Rules:** ❌ لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل Brand القديم
+**التاريخ:** 2026-10-02
+**الصلاحية:** حمدان (Founder / نهائي الصلاحية)
+**النوع:** SCOPE CORRECTION — ضبط نطاق لاحق — **ليس فتحًا لـالمرحلة 4**
+**المرحلة:** **المرحلة 4R — الهوية Compression** — مرحلة مستقلة صغيرة
+**Cycle:** DeepSeek (Architect) → Claude (Design) → ChatGPT (Analyst) → نِبراس (Documentation) → حمدان (نهائي الصلاحية)
+**Rules:** ❌ لا كود/Git/DB — توثيق فقط — لا Migration — لا تنفيذ — لا تعديل العلامة القديم
 
 ### المبدأ الحاكم
 
-Stage 4 لم تخطئ. هذا **ضبط نطاق لاحق**، لا تصحيح سابق. **Stage 4 تبقى CLOSED** ولا تُفتح. التصحيحات تعيش في **Stage 4R**. لا يُحذف نص ولا يُعاد كتابته — إضافة ذيل إحالة فقط.
+المرحلة 4 لم تخطئ. هذا **ضبط نطاق لاحق**، لا تصحيح سابق. **المرحلة 4 تبقى CLOSED** ولا تُفتح. التصحيحات تعيش في **المرحلة 4R**. لا يُحذف نص ولا يُعاد كتابته — إضافة ذيل إحالة فقط.
 
 ### الجدول الحاكم
 
@@ -2252,25 +2252,25 @@ Stage 4 لم تخطئ. هذا **ضبط نطاق لاحق**، لا تصحيح س�
 |---|---|---|---|---|
 | 1 | Categories (الفئات) | P-31 — Staged A/B — لا يُنفَّذ فورًا | **REJECTED** — إزالة كاملة الآن | 🔴 تغيير حقيقي |
 | 2 | B-06 — 9 ألوان الفئات | ACTIVE | **REJECTED** — 9 colors removed with Categories | 🔴 تغيير حقيقي |
-| 3 | Watermark (العلامة المائية) | B-07 FROZEN / P-38 DEFERRED | **FROZEN** — موقوف حتى إغلاق Stage 8 — لا يُراجَع | 🟡 تغيير دلالي |
+| 3 | العلامة المائية (العلامة المائية) | B-07 FROZEN / P-38 DEFERRED | **FROZEN** — موقوف حتى إغلاق المرحلة 8 — لا يُراجَع | 🟡 تغيير دلالي |
 | 4 | Qussasa Mark (الشعار) | B-04 / P-36 ACTIVE | **ACTIVE** — بلا تغيير | 🟢 تأكيد |
 | 4ب | Qussasa على بطاقة الرياكشن | غير موجود أصلًا per P-39 | **RE-AFFIRMED — REMOVED** | ⚠️ لا فكت جديد |
 | 5 | Chip الشخصية في صفحة التفاصيل | B-09 / P-35 ACTIVE | **ACTIVE** — inline قبل الوصف — غير قابل للنقر | 🟢 تأكيد |
 | 5ب | Chip على بطاقة الرياكشن | مُزال per DECISION-I07 2026-09-25 | **RE-AFFIRMED — REMOVED** | ⚠️ لا فكت جديد |
 
-### قرارات المصطلحات (Status Vocabulary)
+### قرارات المصطلحات (الحالة Vocabulary)
 
 - ❌ **REJECTED-FINAL مرفوض** — يُستخدم **REJECTED** القائم. النهائية تُثبَّت في خانة السبب: «إزالة كاملة — لا Staged A/B».
-- ❌ **STOPPED-UNTIL-COMPLETE مرفوض** — يُستخدم **FROZEN** القائم + تحديد الحدث: «حتى إغلاق Stage 8».
+- ❌ **STOPPED-UNTIL-COMPLETE مرفوض** — يُستخدم **FROZEN** القائم + تحديد الحدث: «حتى إغلاق المرحلة 8».
 - ✅ **أُضيف قسم STATUS VOCABULARY — قاموس الحالات** في أعلى CANONICAL-BASELINE — مفتاح قراءة (legend) لا مصدرًا ثانيًا للحقيقة.
 - ✅ الفرق الحاسم المُثبَّت: **FROZEN = لا يُراجَع** · **DEFERRED = يُراجَع**.
 
 ### الأثر على Signature Anchors (ركائز البصمة)
 
-يبقى **2 Anchors فعّالان**: Motion Signature (PD-I09 / Seal Motion) + chips الشخصية (صفحة التفاصيل فقط).
+يبقى **2 Anchors فعّالان**: الحركة Signature (PD-I09 / Seal الحركة) + chips الشخصية (صفحة التفاصيل فقط).
 → شرط DECISION-I05 «Direction C يبقى صالحًا مع 2 Anchors» **ما زال محققًا** ✅
 
-### Impact على العدّ
+### الأثر على العدّ
 
 - **79 facts** → **-1** (B-06 REJECTED مع الفئات) → **+1** (P-47 NEW) → **79 facts**
 - التوزيع بعد القرار: 8 brand + 47 product + 6 IA + 10 technical + 8 security = **79**
@@ -2280,42 +2280,42 @@ Stage 4 لم تخطئ. هذا **ضبط نطاق لاحق**، لا تصحيح س�
 
 DECISION-I01 … DECISION-I10 · PD-I10-R2 / R3 / R4 · كتلة STAGE 4 — CLOSED · نص أي صف قائم في Baseline.
 
-### Stage 4R — Identity Compression — 5 محاور
+### المرحلة 4R — الهوية Compression — 5 محاور
 
-1. **المحتوى (Content)**
+1. **المحتوى (المحتوى)**
 2. **الاستخدام السريع (Quick Use)**
-3. **البحث (Search)**
-4. **الاكتشاف (Discovery)**
-5. **البصري (Visual)**
+3. **البحث (البحث)**
+4. **الاكتشاف (الاكتشاف)**
+5. **البصري (مرئي)**
 
 **الحالة:** تُفتح بإشارة حمدان — لم تُفتح بعد.
 
 ---
 
-## Topic 21 — Stage 4R — Identity Compression — DECISION-4R01 ACCEPTED — 2026-10-02
+## الموضوع 21 — المرحلة 4R — الهوية Compression — DECISION-4R01 ACCEPTED — 2026-10-02
 
-- Stage 4 تبقى **CLOSED** — Stage 4R مرحلة مستقلة
+- المرحلة 4 تبقى **CLOSED** — المرحلة 4R مرحلة مستقلة
 - Categories **REJECTED** إزالة كاملة — B-06 (9 ألوان) **REJECTED** معها — P-31 SUPERSEDED by P-47
-- Watermark **FROZEN** حتى إغلاق Stage 8 — B-07 + P-38
+- العلامة المائية **FROZEN** حتى إغلاق المرحلة 8 — B-07 + P-38
 - Qussasa Mark **ACTIVE** · Chip الشخصية **ACTIVE** (التفاصيل فقط) — ظهورهما على البطاقة **REMOVED / RE-AFFIRMED**
 - **STATUS VOCABULARY** أُضيف — REJECTED-FINAL و STOPPED-UNTIL-COMPLETE **مرفوضان**
 - **79 facts** (-1 B-06 +1 P-47) — العدّ لم يتغيّر
-- **NEXT:** انتظار إشارة حمدان لفتح **Stage 4R** (5 محاور) — و**Stage 5 / 5.1 Search Route** لا يزال OPEN
+- **NEXT:** انتظار إشارة حمدان لفتح **المرحلة 4R** (5 محاور) — و**المرحلة 5 / 5.1 مسار البحث** لا يزال OPEN
 
 
 ---
 
-## DECISION-C02 — Search Nature — Known-Item Only — ACCEPTED — CLOSED
+## DECISION-C02 — طبيعة البحث — العناصر المعروفة فقط — ACCEPTED — CLOSED
 
-**Date:** 2026-10-09
-**Authority:** حمدان (Founder / Final Authority)
-**Series:** **C-xx — Content Axis (محور المحتوى)** — افتُتحت رسميًا بهذا القرار
-**Type:** RESOLUTION — يحسم فكتًا مؤجلًا منذ DECISION-007 تصحيح 1 (2026-09-12)
+**التاريخ:** 2026-10-09
+**الصلاحية:** حمدان (Founder / نهائي الصلاحية)
+**Series:** **C-xx — المحتوى Axis (محور المحتوى)** — افتُتحت رسميًا بهذا القرار
+**النوع:** RESOLUTION — يحسم فكتًا مؤجلًا منذ DECISION-007 تصحيح 1 (2026-09-12)
 **Rules:** ❌ لا كود/Git/DB — توثيق فقط — إضافة فقط لا حذف ولا تعديل نص صف قائم
 
 ### القرار
 
-**Search Nature = Known-Item only (البحث بالتعرّف فقط).** المستخدم يبحث عن شيء **يعرفه**.
+**طبيعة البحث = العناصر المعروفة فقط (البحث بالتعرّف فقط).** المستخدم يبحث عن شيء **يعرفه**.
 
 **يشمل 5 مداخل:**
 1. اسم الرياكشن / العنوان
@@ -2324,7 +2324,7 @@ DECISION-I01 … DECISION-I10 · PD-I10-R2 / R3 / R4 · كتلة STAGE 4 — CLO
 4. وصف المشهد
 5. الكلام المضمن في الفيديو
 
-**لا يشمل:** Situational Search (البحث بالموقف) كأسلوب مستقل — **مُلغى**.
+**لا يشمل:** البحث بحسب الموقف (البحث بالموقف) كأسلوب مستقل — **مُلغى**.
 
 **توضيح P-15:** «الموقف» = **سبب المجيء (Intent)**، وليس **آلية البحث (Mechanism)**. المستخدم يجيء بسبب موقف، لكنه يصل بالتعرّف أو التصفّح.
 
@@ -2335,7 +2335,7 @@ DECISION-I01 … DECISION-I10 · PD-I10-R2 / R3 / R4 · كتلة STAGE 4 — CLO
 - ✅ «جملة محددة» **تُرجَّع** — 5 مداخل لا 4 (كانت ساقطة من المسودة الأولى)
 - ✅ `SUPERSEDED` **بدل** `REWRITTEN` — لأن REWRITTEN غير موجود في STATUS VOCABULARY ويخالف «لا إعادة كتابة»
 - ✅ P-01/P-09 تُوسَّم **⚠️ OPEN** ولا تُحسم هنا
-- ✅ افتتاح سلسلة **C-xx = Content Axis**
+- ✅ افتتاح سلسلة **C-xx = المحتوى Axis**
 - ⏸️ توسيع P-20 #6 («يكتمل معناه بلا شرح») **مؤجَّل إلى C-01** — معيار **اكتفاء دلالي** منفصل عن **الجاهزية التقنية**؛ دمجه يُفسد معيار #6 ويخالف رفض «7 معايير» في DECISION-009
 
 ### ملاحظة توثيقية (مسجَّلة)
@@ -2346,9 +2346,9 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 | الصف | الذيل |
 |---|---|
-| P-14 | **SUPERSEDED by P-48** — Known-Item only — OPEN-Q-07 CLOSED |
-| P-01 | ⚠️ OPEN — «Search equal to browsing» تحت المراجعة → 5.1 |
-| P-09 | ⚠️ OPEN — «Browse OR Search equal» تحت المراجعة → 5.1 |
+| P-14 | **SUPERSEDED by P-48** — العناصر المعروفة فقط — OPEN-Q-07 CLOSED |
+| P-01 | ⚠️ OPEN — «البحث مكافئ للتصفح» تحت المراجعة → 5.1 |
+| P-09 | ⚠️ OPEN — «التصفح أو البحث equal» تحت المراجعة → 5.1 |
 | P-15 | توضيح: الموقف = Intent لا Mechanism |
 | P-20 | #6 توسيع → ⚠️ OPEN — DEFERRED to C-01 |
 
@@ -2356,42 +2356,42 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 - ✅ **T-06** — pg_trgm + GIN + normalizeArabic مبني أصلًا لمطابقة نص معروف
 - ✅ **P-20 #4** — «بياناته جاهزة: اسم · شخص · جملة · مشهد · كلمات مفتاحية» = وقود Known-Item
-- ✅ **P-32** — Collections كتصنيف أساسي — الاكتشاف ينتقل للتصفّح والمجموعات
+- ✅ **P-32** — المجموعات كتصنيف أساسي — الاكتشاف ينتقل للتصفّح والمجموعات
 - ✅ **IA-05 / P-39** — لا حقول جديدة
-- ⚠️ **P-01 / P-09** — «Search equal to browsing» تنكسر عمليًا: الزائر الجديد لا يعرف ما يبحث عنه → التصفّح مدخله الوحيد → تُحسم في 5.1
+- ⚠️ **P-01 / P-09** — «البحث مكافئ للتصفح» تنكسر عمليًا: الزائر الجديد لا يعرف ما يبحث عنه → التصفّح مدخله الوحيد → تُحسم في 5.1
 
 ### الأثر
 
 - **79 → 80 facts** — P-48 NEW — P-14 يبقى صفًّا بحالة SUPERSEDED — لا صف يُحذف
 - **C-02 → CLOSED** · **OPEN-Q-07 → CLOSED**
-- **5.1 Search Route → محسوم اتجاهًا:** `?q=` فلتر على سطح المكتبة — Known-Item لا يحتاج صفحة نتائج مستقلة (يدعمه دليل Giphy: 210,843 رابط `/search/` أُزيل من فهرس Google) — **التوثيق الرسمي لـ5.1 يبقى مطلوبًا**
+- **5.1 مسار البحث → محسوم اتجاهًا:** `?q=` فلتر على سطح المكتبة — Known-Item لا يحتاج صفحة نتائج مستقلة (يدعمه دليل Giphy: 210,843 رابط `/search/` أُزيل من فهرس Google) — **التوثيق الرسمي لـ5.1 يبقى مطلوبًا**
 - **NEXT:** **C-01 — تعريف المحتوى اليمني**
 
 ---
 
-## Topic 22 — C-02 — Search Nature — DECISION-C02 ACCEPTED — 2026-10-09
+## الموضوع 22 — C-02 — طبيعة البحث — DECISION-C02 ACCEPTED — 2026-10-09
 
-- البحث = **Known-Item only** — 5 مداخل — Situational Search مُلغى
+- البحث = **العناصر المعروفة فقط** — 5 مداخل — البحث بحسب الموقف مُلغى
 - **P-48 NEW** — **P-14 SUPERSEDED** — **OPEN-Q-07 CLOSED**
 - P-01/P-09 ⚠️ OPEN → 5.1 · P-20 #6 DEFERRED → C-01 · لا حقل Use Case
-- افتتاح سلسلة **C-xx (Content Axis)**
+- افتتاح سلسلة **C-xx (المحتوى Axis)**
 - **80 facts**
-- **NEXT:** C-01 تعريف المحتوى اليمني · و5.1 Search Route للتوثيق الرسمي
+- **NEXT:** C-01 تعريف المحتوى اليمني · و5.1 مسار البحث للتوثيق الرسمي
 
 
 ---
 
-## DECISION-5.1 — Search Route — ACCEPTED — Stage 5 — CLOSED
+## DECISION-5.1 — مسار البحث — ACCEPTED — المرحلة 5 — CLOSED
 
-**Date:** 2026-10-09
-**Authority:** حمدان (Founder / Final Authority)
-**Stage:** **Stage 5 — IA & Navigation — Topic 5.1**
-**Basis:** DECISION-C02 (Search Nature = Known-Item only) + P-48 + OPEN-Q-07 CLOSED + وثيقة النقاش `YEMREACT-STAGE5-5.1-SEARCH-ROUTE-DISCUSSION.md` — التوصية (ب) **مُعتمدة**
+**التاريخ:** 2026-10-09
+**الصلاحية:** حمدان (Founder / نهائي الصلاحية)
+**المرحلة:** **المرحلة 5 — IA & التنقل — الموضوع 5.1**
+**Basis:** DECISION-C02 (طبيعة البحث = العناصر المعروفة فقط) + P-48 + OPEN-Q-07 CLOSED + وثيقة النقاش `YEMREACT-STAGE5-5.1-SEARCH-ROUTE-DISCUSSION.md` — التوصية (ب) **مُعتمدة**
 **Rules:** ❌ لا كود/Git/DB — توثيق فقط — إضافة فقط لا حذف
 
 ### القرار — 6 بنود
 
-**1) سطح البحث = المكتبة (Search Surface = Library)**
+**1) سطح البحث = المكتبة (البحث Surface = المكتبة)**
 - `/` = المكتبة
 - `/?q=...` = **نفس المكتبة + فلتر بحث**
 - البحث = **فلتر على سطح المكتبة**، ليس سطحًا مستقلًا
@@ -2409,20 +2409,20 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - السبب: **P-15** — الجهاز جوال متوسط، **10% ضعيف**
 - استثناء: **Autocomplete محلي (بلا طلب شبكة)** → **يُحسم في C-04**
 
-**5) البحث عالمي (Global Search)**
+**5) البحث عالمي (Global البحث)**
 - من **أي صفحة** عدا `/admin` → ينقل إلى `/?q=`
 
 **6) الرجوع من `/r/[code]`**
 - **`q` يبقى في الـURL**
-- مع **Scroll Restoration** → **يُحسم في Stage 7**
+- مع **Scroll Restoration** → **يُحسم في المرحلة 7**
 
 ### حسم P-01 و P-09
 
-**السؤال:** بعد C-02 (البحث Known-Item فقط) — هل «Search equal to browsing» ما زال صحيحًا؟
+**السؤال:** بعد C-02 (البحث Known-Item فقط) — هل «البحث مكافئ للتصفح» ما زال صحيحًا؟
 
 **الجواب: نعم — مع توضيح حاسم:**
 > التساوي = **نفس السطح (same surface) — نقطتا دخول**. **وليس** نفس الآلية (mechanism).
-> المستخدم يدخل المكتبة، ثم إما يتصفّح (Browse) أو يبحث (Search) — وكلاهما على السطح نفسه.
+> المستخدم يدخل المكتبة، ثم إما يتصفّح (التصفح) أو يبحث (البحث) — وكلاهما على السطح نفسه.
 
 - **P-01** → يبقى **ACTIVE** + التوضيح — ⚠️ OPEN → ✅ **RESOLVED**
 - **P-09** → يبقى **ACTIVE** + التوضيح — ⚠️ OPEN → ✅ **RESOLVED**
@@ -2431,33 +2431,33 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 | الصف | الذيل |
 |---|---|
-| P-01 | ✅ RESOLVED — «Search equal to browsing» = نفس السطح |
-| P-09 | ✅ RESOLVED — «Browse OR Search equal» = نفس السطح |
-| P-48 | توضيح Search Route = `?q=` + البنود الستة |
+| P-01 | ✅ RESOLVED — «البحث مكافئ للتصفح» = نفس السطح |
+| P-09 | ✅ RESOLVED — «التصفح أو البحث equal» = نفس السطح |
+| P-48 | توضيح مسار البحث = `?q=` + البنود الستة |
 | T-02 | `/search` → redirect إلى `/?q=` |
 
 ### الأثر
 
 - **80 facts — ثابتة — لا P-XX جديد** (القرار مسار/IA يُوثَّق كذيول على P-48 + T-02 — لا مصدر ثانٍ للحقيقة)
 - **5.1 → CLOSED** · **P-01 / P-09 → RESOLVED**
-- **مؤجَّل منه:** Autocomplete محلي → **C-04** · Scroll Restoration → **Stage 7**
-- **التالي:** Stage 5 يستمر — **5.2 Bottom Nav** · أو العودة إلى **C-01** — بإشارة حمدان
+- **مؤجَّل منه:** Autocomplete محلي → **C-04** · Scroll Restoration → **المرحلة 7**
+- **التالي:** المرحلة 5 يستمر — **5.2 Bottom Nav** · أو العودة إلى **C-01** — بإشارة حمدان
 
 ---
 
-## Topic 23 — Stage 5 / 5.1 — Search Route — DECISION-5.1 ACCEPTED — CLOSED — 2026-10-09
+## الموضوع 23 — المرحلة 5 / 5.1 — مسار البحث — DECISION-5.1 ACCEPTED — CLOSED — 2026-10-09
 
 - سطح البحث = المكتبة — `/?q=` فلتر لا سطح مستقل
 - `/search` → redirect · `noindex,follow` عند `q` · SEO في IA-02 + P-34
 - Submit/Enter لا as-you-type (P-15) · Autocomplete محلي → C-04
-- بحث عالمي عدا `/admin` · `q` يبقى عند الرجوع · Scroll Restoration → Stage 7
+- بحث عالمي عدا `/admin` · `q` يبقى عند الرجوع · Scroll Restoration → المرحلة 7
 - **P-01 + P-09 RESOLVED** — التساوي = نفس السطح لا نفس الآلية
 - **80 facts** — لا فكت جديد
 - **NEXT:** 5.2 Bottom Nav — أو C-01 — بإشارة حمدان
 
 ---
 
-## المرحلة 5.2 — Bottom Navigation (شريط التنقل السفلي) — توثيق مرحلي حتى 5.2.44.1 — OPEN (مفتوحة) — 2026-10-11
+## المرحلة 5.2 — Bottom التنقل (شريط التنقل السفلي) — توثيق مرحلي حتى 5.2.44.1 — OPEN (مفتوحة) — 2026-10-11
 
 **السلطة:** حمدان — المؤسس وصاحب القرار النهائي.
 **المصدر:** حزمة قرارات المرحلة 5.2 المقدمة من حمدان بتاريخ 2026-10-11.
@@ -2680,7 +2680,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 
 ---
 
-## 5.2.45 — Return from Reaction Details (العودة من تفاصيل الرياكشن) — ACCEPTED (معتمد) — 2026-10-11
+## 5.2.45 — Return from تفاصيل الرياكشنs (العودة من تفاصيل الرياكشن) — ACCEPTED (معتمد) — 2026-10-11
 
 **السلطة:** حمدان — المؤسس وصاحب القرار النهائي.
 **القرار المعتمد:** الخيار A.
@@ -2703,7 +2703,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 **الأثر التوثيقي:** أُضيف ذيل إحالة إلى P-48 في المرجع الكانوني، وسُجّل هذا القرار في هذا الملحق التاريخي فقط. لا صف حقيقة جديد؛ عدد الحقائق لا يتغير. تبقى المرحلة 5.2 مفتوحة.
 
 ---
-## Stage 5.2 — القرارات 5.2.46–5.2.75 — استكمال توثيقي ومراجعة اتساق — 2026-10-11
+## المرحلة 5.2 — القرارات 5.2.46–5.2.75 — استكمال توثيقي ومراجعة اتساق — 2026-10-11
 
 **السلطة:** حمدان هو المؤسس وصاحب القرار النهائي. هذا الإدخال يوثّق القرارات المعتمدة في المحادثة وتفويض حسم النقاط المحددة؛ لا يغيّر الكود أو قاعدة البيانات ولا يغلق المرحلة.
 
@@ -2727,7 +2727,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - **5.2.62 — ACCEPTED:** لا حفظ دائم للاستعلام بين الجلسات؛ الرابط وسجل المتصفح يكفيان.
 - **5.2.63 — ACCEPTED:** زر المسح على الهاتف يتبع السلوك المتفق عليه سابقًا.
 - **5.2.64 — ACCEPTED:** لا تعرض اقتراحات بديلة إذا لم يتوفر اقتراح مناسب.
-- **5.2.65 — ACCEPTED:** لا تُغلق Stage 5.2 قبل اكتمال النطاق ومراجعة الاتساق وموافقة حمدان النهائية.
+- **5.2.65 — ACCEPTED:** لا تُغلق المرحلة 5.2 قبل اكتمال النطاق ومراجعة الاتساق وموافقة حمدان النهائية.
 
 ### 5.2.66 — حالة الرياكشن غير العام — ACTIVE; supersedes 5.2.57 B
 لا يُحتفظ بالرياكشن المحذوف أو غير المنشور حتى نهاية الجلسة بوصف ذلك سلوكًا مضمونًا. يُزال عند تحديث النتائج أو التحقق من حالته، ويجب التحقق من كونه منشورًا ومتاحًا للعامة قبل فتح التفاصيل. إذا لم يعد عامًا فلا تُعرض تفاصيله. تُحدّث العناصر الباقية وفق 5.2.58 مع منع التكرار. سلامة الوصول وحالة النشر الحالية تتقدمان على الاحتفاظ بعنصر قديم.
@@ -2736,7 +2736,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 يُستبعد «[النص السابق لحقل البحث منقول إلى `الأرشيف/قرارات-متجاوزة/MOVED-RETIRED-DECISION-TEXTS-2026-11-04.md`]» من الاستخدام الحالي؛ النص المعتمد «ابحث عن رياكشن...». يظل البحث Known-Item وفق P-48، و«الموقف» سببًا للمجيء لا آلية بحث مستقلة.
 
 ### 5.2.68 — الكتابة مقابل تنفيذ البحث — CLARIFICATION
-الكتابة تحدّث الاقتراحات فقط. النتائج الكاملة تتحدث عند الإرسال أو Enter دون اقتراح محدد. اختيار اقتراح يفتح الرياكشن المطابق مباشرة. لا يغيّر ذلك قرارات Stage 5.1.
+الكتابة تحدّث الاقتراحات فقط. النتائج الكاملة تتحدث عند الإرسال أو Enter دون اقتراح محدد. اختيار اقتراح يفتح الرياكشن المطابق مباشرة. لا يغيّر ذلك قرارات المرحلة 5.1.
 
 ### 5.2.69 — الاقتراحات عند انقطاع الاتصال — CLARIFICATION
 تبقى العناصر التي سبق تحميلها ظاهرة ما دامت في ذاكرة الواجهة، لكن لا تُعامل على أنها تأكيد لحالة النشر ولا يُضمن تحميل تفاصيلها دون اتصال. عند تعذر الفتح تظهر رسالة الانقطاع وخيار إعادة المحاولة.
@@ -2757,7 +2757,7 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 تُغلق الاقتراحات عند مغادرة حقل البحث أو الانتقال إلى صفحة أخرى، بالإضافة إلى النقر خارجها وEscape. يجب ألا يمنع ذلك تنفيذ نقرة اختيار اقتراح.
 
 ### 5.2.75 — مراجعة الاتساق وحدود الإغلاق — REVIEW RESULT
-مراجعة التوثيق لم تجد تعارضًا منتجيًا غير محسوم ضمن النطاق الذي تغطيه القرارات 5.2.46–5.2.74 بعد تطبيق الاستبدالات والتوضيحات المذكورة. تبقى التفاصيل التقنية المفوضة دون أرقام أو ادعاء حسم تنفيذي. Stage 5.2 ما تزال OPEN؛ الإغلاق يتطلب موافقة حمدان النهائية. لا صف حقيقة P-XX جديد، ولا تعديل على الكود أو قاعدة البيانات.
+مراجعة التوثيق لم تجد تعارضًا منتجيًا غير محسوم ضمن النطاق الذي تغطيه القرارات 5.2.46–5.2.74 بعد تطبيق الاستبدالات والتوضيحات المذكورة. تبقى التفاصيل التقنية المفوضة دون أرقام أو ادعاء حسم تنفيذي. المرحلة 5.2 ما تزال OPEN؛ الإغلاق يتطلب موافقة حمدان النهائية. لا صف حقيقة P-XX جديد، ولا تعديل على الكود أو قاعدة البيانات.
 
 ### مراجعة التعارضات المعروفة
 1. وصف قفل زر + قبل الإطلاق في DECISION-011/P-25 وP-44 تاريخي ومستبدل في نطاقه فقط؛ لا يُحذف من السجل.
@@ -2783,223 +2783,223 @@ P-14 بصيغته القديمة كان **Known-Item أصلًا** — مداخل
 - لا يتغير أي قرار آخر خاص بمتطلبات المساهمة أو مراجعة المحتوى.
 
 ### مراجعة اتساق ملحقة بـ5.2.75
-ملاحظة نِبراس بشأن تجاوز نطاق قرار ما بعد الإطلاق كانت صحيحة بالنسبة إلى التوثيق قبل هذا التأكيد. حُسم نطاق ما قبل الإطلاق الآن بقرار صريح، لذلك يُضاف هذا الملحق دون حذف نتيجة 5.2.75 التاريخية. لا يوجد ضمن هذا النطاق تعارض توقيت إتاحة غير محسوم بعد DECISION-5.2.76. تبقى Stage 5.2 OPEN حتى موافقة حمدان النهائية. لم يُفحص الكود أو المسار الأمني SEC-06، ولم يُجر أي تعديل على الكود أو قاعدة البيانات.
+ملاحظة نِبراس بشأن تجاوز نطاق قرار ما بعد الإطلاق كانت صحيحة بالنسبة إلى التوثيق قبل هذا التأكيد. حُسم نطاق ما قبل الإطلاق الآن بقرار صريح، لذلك يُضاف هذا الملحق دون حذف نتيجة 5.2.75 التاريخية. لا يوجد ضمن هذا النطاق تعارض توقيت إتاحة غير محسوم بعد DECISION-5.2.76. تبقى المرحلة 5.2 OPEN حتى موافقة حمدان النهائية. لم يُفحص الكود أو المسار الأمني SEC-06، ولم يُجر أي تعديل على الكود أو قاعدة البيانات.
 
 
 ---
 
-## DECISION-CLOSE-5.2-DOCS — إغلاق Stage 5.2 توثيقيًا وفتح C-01 — ACCEPTED — 2026-10-11
+## DECISION-CLOSE-5.2-DOCS — إغلاق المرحلة 5.2 توثيقيًا وفتح C-01 — ACCEPTED — 2026-10-11
 
 **صاحب القرار:** حمدان، المؤسس وصاحب القرار النهائي.
 
-**نص القرار:** «إغلاق Stage 5.2 توثيقيًا. لا تكتبوا أكوادًا ولا تهتموا بالبناء؛ نحن نهتم بالتوثيق فقط. أرسلوا إلى نِبراس الإغلاق وافتحوا المرحلة التالية».
+**نص القرار:** «إغلاق المرحلة 5.2 توثيقيًا. لا تكتبوا أكوادًا ولا تهتموا بالبناء؛ نحن نهتم بالتوثيق فقط. أرسلوا إلى نِبراس الإغلاق وافتحوا المرحلة التالية».
 
-**الحالة النافذة:** Stage 5.2 — **CLOSED توثيقيًا فقط**.
+**الحالة النافذة:** المرحلة 5.2 — **CLOSED توثيقيًا فقط**.
 
 **حدود الإغلاق:**
-- الإغلاق يخص اكتمال توثيق Stage 5.2 حتى 5.2.76 ومراجعة اتساق السجل.
+- الإغلاق يخص اكتمال توثيق المرحلة 5.2 حتى 5.2.76 ومراجعة اتساق السجل.
 - لا كتابة كود، ولا بناء، ولا تغيير قاعدة بيانات، ولا ادعاء بأن التنفيذ الفعلي قد تم التحقق منه.
 - لم يُفحص SEC-06 ضمن هذا الإغلاق؛ يبقى التحقق الأمني منفصلًا ولا يُستنتج من إغلاق التوثيق.
 - التفاصيل التقنية المفوّضة تظل مفوّضة ولا تحتاج إلى اختراع قرارات منتج جديدة لإغلاق هذه المرحلة توثيقيًا.
 - تُحفظ القرارات والمراجعات السابقة، بما فيها 5.2.65 و5.2.75 و5.2.76، كسجل تاريخي؛ هذا القرار يحدّث حالة المرحلة بعد موافقة المؤسس ولا يمحو التاريخ.
 
-**الموضوع التالي:** **C-01 — تعريف المحتوى اليمني (Content Axis)**. يُفتح بوصفه الموضوع التالي في مسار التوثيق؛ لا تُسمّى الخطوة Stage 5.3 ولا يُفترض نطاق مرحلة جديدة دون قرار صريح.
+**الموضوع التالي:** **C-01 — تعريف المحتوى اليمني (المحتوى Axis)**. يُفتح بوصفه الموضوع التالي في مسار التوثيق؛ لا تُسمّى الخطوة المرحلة 5.3 ولا يُفترض نطاق مرحلة جديدة دون قرار صريح.
 
 ## تحديث الحالة — إلغاء C-01 كموضوع نشط — 2026-10-12
 
 **الحالة الحالية وفق التوجيه الصريح في هذه المحادثة:** C-01 — تعريف المحتوى اليمني — ملغى كموضوع نشط. هذا التحديث يغيّر حالة التكليف والجدولة الحالية فقط؛ ولا يحذف DECISION-C02 أو الإشارات السابقة التي فتحت C-01 أو أحالت P-20 #6 إليه.
 
 - **P-20 #6:** يبقى **DEFERRED**. إسناده السابق إلى C-01 لم يعد نافذًا، ولا توجد وجهة بديلة معيّنة؛ ينتظر تكليفًا صريحًا لاحقًا.
-- **الموضوع التالي:** لا يوجد موضوع معيّن. لا يُستنتج من هذا التحديث فتح Stage 5.3.
+- **الموضوع التالي:** لا يوجد موضوع معيّن. لا يُستنتج من هذا التحديث فتح المرحلة 5.3.
 - **النطاق:** تحديث توثيقي للحالة فقط؛ لا كود أو بناء أو قاعدة بيانات، ولا ادعاء بمراجعة SEC-06 أو التحقق من التنفيذ.
 - تُقرأ إحالات «NEXT: C-01» المؤرخة قبل هذا التحديث كسجل تاريخي، لا كتكليف نشط.
 
 
 ---
 
-## DECISION-5B-CANONICAL — Stage 5-B Account, Header & Navigation — ACCEPTED — 2026-10-18
+## DECISION-5B-CANONICAL — المرحلة 5-B الحساب, الترويسة & التنقل — ACCEPTED — 2026-10-18
 
-**Authority:** Hamdan, founder and final decision-maker. The explicit choices 5-B.07–5-B.18 and the additional decisions from the 2026-10-15 Stage 5-B handoff note were captured in merged PR #3 and, following founder approval, canonicalized in merged PR #4.  
-**Scope:** Product and documentation decisions only. No code, build, database, runtime, or security verification is implied.
+**الصلاحية:** Hamdan, المؤسس وصاحب القرار النهائي. The explicit choices 5-B.07–5-B.18 and the additional decisions from the 2026-10-15 المرحلة 5-B handoff note were captured in merged PR #3 and, بعد موافقة المؤسس, canonicalized in merged PR #4.  
+**النطاق:** المنتج and قرار توثيقيs only. لا يعني ذلك التحقق من الكود أو البناء أو قاعدة البيانات أو التشغيل أو الأمان.
 
 ### Accepted decisions
 
-1. **Mobile navigation:** Three primary destinations: Library, Collections, Account. Saved and My Contributions are sections within Account, not bottom-navigation destinations.
-2. **Desktop navigation:** Library and Collections remain top-level. Saved is removed as a separate desktop-header destination. Search and a distinct Send Reaction action remain in the desktop header.
-3. **Send Reaction:** Available from Library and Account; not in the general mobile header or mobile bottom navigation. Preserve the existing `/submit` flow and Google sign-in requirement at submission from DECISION-5.2.76.
-4. **Desktop account controls:** Account image opens the Account page; adjacent arrow opens the dropdown. Provide keyboard access and clear focus behavior.
-5. **Signed-in Account:** Private identity area, saved count, published-contribution count, and Saved / My Contributions switcher. My Contributions is not an account-dropdown item.
-6. **Guest Account:** Show a concise sign-in invitation and access to local saves. Do not show account statistics or a misleading empty contributions panel.
-7. **Identity:** No public profiles or social-network features. Optional display name/avatar are possible private identity fields. Defer identity editing until contribution-attribution fields are defined.
-8. **Saved route:** `/saved` should redirect to Account with Saved selected, preserving guest access to saved content. This is a product requirement, not an implementation claim.
-9. **Settings:** Dedicated settings page, with Appearance, Account, and Privacy sections. Display only approved, functional options; no empty sections. The page direction supersedes the earlier modal-only presentation narrowly; it does not automatically change existing settings values.
-10. **Optional first-visit Library invitation:** May appear on `/` and `/?q=`, must not block browsing, and offers “الاستمرار كزائر”. Direct reaction/collection links remain direct.
-11. **Contextual sign-up invitation:** Non-blocking and context-specific on reaction and collection pages. Once closed or continued, it must not reappear in the same browser, including after logout; another browser/device may show it. Exact copy and close affordance remain open.
-12. **Guest account-menu sign-in:** Label “تسجيل الدخول”; open a full sign-in page. “الاستمرار كزائر” belongs only to the first-visit Library invitation, not this account-menu flow.
+1. **التنقل على الهاتف:** Three primary destinations: المكتبة, المجموعات, الحساب. Saved and مساهماتي are sections within الحساب, not bottom-navigation destinations.
+2. **التنقل على سطح المكتب:** المكتبة and المجموعات remain top-level. Saved is removed as a separate ترويسة سطح المكتب destination. البحث and a distinct إرسال رياكشن action remain in the desktop header.
+3. **إرسال رياكشن:** Available from المكتبة and الحساب; not in the general mobile header or mobile التنقل السفلي. Preserve the existing `/submit` flow and تسجيل الدخول بواسطة Google requirement at submission from DECISION-5.2.76.
+4. **سطح المكتب account controls:** الحساب image opens the الحساب page; adjacent arrow opens the dropdown. Provide keyboard access and clear focus behavior.
+5. **Signed-in الحساب:** خاص identity area, saved count, published-contribution count, and المحفوظات / مساهماتي switcher. مساهماتي is not an account-dropdown item.
+6. **حساب الزائر:** Show a concise دعوة تسجيل الدخول and access to local saves. Do not show account statistics or a misleading empty contributions panel.
+7. **الهوية:** No الملفات الشخصية العامة or ميزات الشبكة الاجتماعية. اختياري اسم العرض/الصورة الشخصية are possible private identity fields. Defer identity editing until contribution-attribution fields are defined.
+8. **مسار المحفوظات:** `/saved` should redirect to الحساب with Saved selected, preserving guest access to saved content. This is a product requirement, not an ادعاء بالتنفيذ.
+9. **الإعدادات:** Dedicated صفحة الإعدادات, with المظهر, الحساب, and الخصوصية sections. Display only approved, functional options; no empty sections. يتجاوز اعتماد الصفحة اتجاه العرض السابق المعتمد على النافذة فقط، وفي حدود نمط العرض لا غير؛ ولا يغيّر تلقائيًا قيم الإعدادات المعتمدة.
+10. **اختياري first-visit المكتبة invitation:** May appear on `/` and `/?q=`, must not block browsing, and offers “الاستمرار كزائر”. Direct reaction/collection links remain direct.
+11. **Contextual sign-up invitation:** Non-blocking and context-specific on reaction and collection pages. Once closed or continued, it must not reappear in the same browser, including after logout; another browser/device may show it. Exact copy and close affordance تظل مفتوحة.
+12. **الزائر account-menu تسجيل الدخول:** Label “تسجيل الدخول”; open a full تسجيل الدخول page. “الاستمرار كزائر” belongs only to the first-visit المكتبة invitation, not this account-menu flow.
 13. **Sign-in providers:** Google is the active product option. Apple and Microsoft may appear as “قيد التجهيز”; this does not assert that those providers are technically enabled.
-14. **Post-sign-in return:** Return to the intended internal destination and preserve the search query where applicable; reject external return destinations. This records product intent only, not verified security.
-15. **Help direction:** Full help center with FAQs, usage guidance, and issue reporting. Route, exact content, reporting workflow, and launch scope remain open.
-16. **Header visual review:** Interaction rules are accepted, but final overall header composition remains open pending visual comparison. No Pinterest inspiration is inferred without a specific founder-selected reference.
-17. **Mobile navigation order:** Keep Library, Collections, Account. Do not reopen this order solely because a prototype/audit described a different order.
+14. **Post-تسجيل الدخول return:** Return to the intended internal destination and preserve the search query where applicable; reject external return destinations. يسجل هذا التوجه على مستوى المنتج فقط، ولا يثبت التحقق الأمني.
+15. **المساعدة direction:** كامل help center with FAQs, usage guidance, and الإبلاغ عن المشكلات. المسار, exact content, reporting workflow, and launch scope تظل مفتوحة.
+16. **المراجعة البصرية للترويسة:** Interaction rules are accepted, but final overall header composition remains open pending visual comparison. No Pinterest inspiration is inferred without a specific founder-selected reference.
+17. **التنقل على الهاتف order:** Keep المكتبة, المجموعات, الحساب. Do not reopen this order solely because a prototype/audit described a different order.
 
-### Narrow supersession and preserved history
+### التجاوز المحدود للنطاق and preserved history
 
 - DECISION-I10's former five-item mobile navigation is superseded only for the affected primary-navigation structure; preserve its historical record and unrelated decisions.
-- DECISION-I03/P-37's Settings Modal presentation is superseded only as the selected presentation pattern. Approved appearance settings remain in force unless separately changed.
-- Existing decisions on collections, guest saves, submission, Google sign-in at submission, and search routing remain in force except for the explicit narrow reconciliations above.
-- Stage 5.1 and Stage 5.2 remain closed. C-01 remains cancelled as an active topic; P-20 #6 remains DEFERRED with no new assignment; do not create Stage 5.3.
+- DECISION-I03/P-37's نافذة الإعدادات presentation is superseded only as the selected presentation pattern. معتمد إعدادات المظهر تظل سارية unless separately changed.
+- القائم decisions on collections, محفوظات الزائر, submission, تسجيل الدخول بواسطة Google at submission, and search routing تظل سارية except for the explicit narrow reconciliations above.
+- المرحلة 5.1 and المرحلة 5.2 remain closed. C-01 remains cancelled as an active topic; P-20 #6 remains DEFERRED with no new assignment; do not create المرحلة 5.3.
 
-### Open decisions and verification boundaries
+### القرارات المفتوحة وحدود التحقق
 
-- Theme default conflict remains unresolved: P-37 says Day default; DECISION-I08 says Auto default.
-- Route names for sign-in, Account, Settings, and Help are not approved by this record.
-- Concrete Settings functions, reset scope, contribution identity fields, count formatting and guest-save reconciliation, empty states, Help details, invitation copy/close control, and final header visual composition remain open.
-- Technical behavior for redirects, `returnTo` validation, crawler exceptions, preview cards, keyboard states, guest-save merging, tests/builds, and runtime is unverified.
-- SEC-06 remains unaudited. No implementation or launch-readiness claim is made.
+- تعارض المظهر الافتراضي remains unresolved: P-37 says Day default; DECISION-I08 says Auto default.
+- المسار names for تسجيل الدخول, الحساب, الإعدادات, and المساعدة are not approved by this record.
+- Concrete الإعدادات functions, نطاق إعادة الضبط, contribution identity fields, count formatting and guest-save reconciliation, حالات الفراغ, المساعدة details, invitation copy/close control, and final header visual composition تظل مفتوحة.
+- التقني behavior for redirects, `returnTo` validation, استثناءات زواحف محركات البحث, بطاقات المعاينة, حالات لوحة المفاتيح, دمج محفوظات الزائر, tests/builds, and runtime is unverified.
+- SEC-06 remains unaudited. لا يوجد تنفيذ or launch-readiness claim is made.
 
 ---
 
-## DECISION-5B.19 — Core Page Routes — ACCEPTED — 2026-10-27
+## DECISION-5B.19 — مسارات الصفحات الأساسية — ACCEPTED — 2026-10-27
 
-**Authority:** Explicit founder approval.
-**Scope:** Primary user-facing route names. Product/documentation decision only; no runtime implementation is implied.
+**الصلاحية:** صريح founder approval.
+**النطاق:** أساسي user-facing أسماء المسارات. المنتج/قرار توثيقي only; no runtime implementation is implied.
 
-### Established routes retained
-- `/` — Library/home.
-- `/?q=` — Search filter on the Library surface.
+### المسارات المعتمدة سابقًا والمستمرة
+- `/` — المكتبة/home.
+- `/?q=` — البحث filter on the المكتبة surface.
 - `/search` — Redirect to `/?q=`; no separate search results page.
-- `/r/[code]` — Shareable reaction detail. Historical `/r/[slug]` references do not prove the runtime parameter name.
-- `/collections` — Collections index.
-- `/collections/[slug]` — Collection detail.
-- `/submit` — Reaction submission preparation; Google sign-in remains required at submission.
-- `/saved` — Product direction is redirect to Account with Saved selected while preserving guest access to local saves; technical implementation remains unverified.
+- `/r/[code]` — Shareable تفاصيل الرياكشن. تاريخي `/r/[slug]` references do not prove the runtime parameter name.
+- `/collections` — فهرس المجموعات.
+- `/collections/[slug]` — تفاصيل المجموعة.
+- `/submit` — Reaction submission preparation; تسجيل الدخول بواسطة Google remains required at submission.
+- `/saved` — المنتج direction is redirect to الحساب with Saved selected while preserving guest access to local saves; technical implementation remains unverified.
 
-### Newly approved routes
-- `/login` — Full sign-in page; Google active, Apple and Microsoft marked “قيد التجهيز” and not assumed technically enabled.
-- `/account` — Private account page with Saved and My Contributions sections according to existing Stage 5-B decisions.
-- `/settings` — Dedicated settings page organized around Appearance, Account, and Privacy; show only approved, real functions.
-- `/help` — Help center for FAQs, usage guidance, and issue reporting. Exact content, workflow, and launch scope remain open.
+### المسارات المعتمدة حديثًا
+- `/login` — كامل تسجيل الدخول page; Google active, Apple and Microsoft marked “قيد التجهيز” and not assumed technically enabled.
+- `/account` — خاص account page with Saved and مساهماتي sections according to existing المرحلة 5-B decisions.
+- `/settings` — Dedicated صفحة الإعدادات organized around المظهر, الحساب, and الخصوصية; show only approved, real functions.
+- `/help` — مركز المساعدة for FAQs, usage guidance, and الإبلاغ عن المشكلات. Exact content, workflow, and launch scope تظل مفتوحة.
 
-Admin, moderation, policy, report, and error routes are not finalized by this decision. Historical wildcard route inventories are not evidence of current application routes.
+المشرف, moderation, policy, report, and error routes are not finalized by this decision. لا تُعد قوائم المسارات التاريخية ذات الأنماط العامة دليلًا على مسارات التطبيق الحالية.
 
-## DECISION-5B.20 — Default Appearance Reconciliation — ACCEPTED — 2026-10-27
+## DECISION-5B.20 — تسوية المظهر الافتراضي — ACCEPTED — 2026-10-27
 
-**Authority:** Explicit founder approval.
-**Decision:** Auto is YemReact’s default appearance, following the operating-system preference via `prefers-color-scheme`. Users may manually choose Day or Night in Settings. Approved color tokens, soft-depth values, and 200ms transitions remain governed by DECISION-I08.
+**الصلاحية:** صريح founder approval.
+**القرار:** Auto is YemReact’s المظهر الافتراضي, following the تفضيل نظام التشغيل via `prefers-color-scheme`. Users may manually choose Day or Night in الإعدادات. معتمد رموز الألوان, قيم العمق الناعم, and 200ms transitions remain governed by DECISION-I08.
 
-**Narrow reconciliation:** The “Day default” wording in P-37 is superseded only for the default-theme choice. DECISION-I08’s “Auto = default” is reaffirmed. The earlier Stage 5-B decision for a dedicated Settings page supersedes the old modal-only presentation direction, without changing approved appearance controls or tokens.
+**محدود النطاق reconciliation:** تُستبدل صياغة «Day هو الافتراضي» في P-37 فيما يخص اختيار المظهر الافتراضي فقط. ويُعاد تأكيد أن «Auto هو الافتراضي» وفق DECISION-I08. يتجاوز قرار المرحلة 5-B السابق بشأن صفحة إعدادات مستقلة اتجاه العرض القديم المعتمد على النافذة فقط، دون تغيير عناصر التحكم أو الرموز المعتمدة للمظهر.
 
-### Governance and verification boundaries
-- Stage 5 remains OPEN. These decisions do not close Stage 5, create Stage 5.3, or authorize Stage 6.
+### الحوكمة and حدود التحقق
+- المرحلة 5 remains OPEN. These decisions do not close المرحلة 5, create المرحلة 5.3, or authorize المرحلة 6.
 - OPEN-Q-08 and OPEN-Q-09 remain separate and OPEN.
-- SEC-06, upload security, server-side file enforcement, tests, build, runtime, and route behavior remain unverified.
-- Product/documentation decisions are not implementation or launch-readiness verification.
+- SEC-06, upload security, على الخادم file enforcement, tests, build, runtime, and سلوك المسارات remain unverified.
+- قرارات المنتج والتوثيق لا تُعد تنفيذًا أو تحققًا من الجاهزية للإطلاق.
 
 
 ---
 
-## DECISION-5B.21 — Settings Functions and Reset Scope — ACCEPTED — 2026-10-27
+## DECISION-5B.21 — وظائف الإعدادات ونطاق إعادة الضبط — ACCEPTED — 2026-10-27
 
-**Authority:** Founder explicitly delegated decision authority for this topic and rejected treating earlier proposals as binding constraints.  
-**Scope:** Product behavior for `/settings`; documentation decision only.
+**الصلاحية:** Founder explicitly delegated صلاحية اتخاذ القرار for this topic and rejected treating earlier proposals as binding constraints.  
+**النطاق:** المنتج behavior for `/settings`; قرار توثيقي only.
 
-- **Page structure:** Dedicated `/settings` page with Appearance, Account, and Privacy sections.
-- **Appearance:** `Auto` is the default and follows `prefers-color-scheme`; manual options are `Day` and `Night`. Accent choices: Amber, Purple, and Teal. Reduce Motion: On/Off.
-- **Persistence:** preferences should persist across reloads and subsequent visits.
-- **Account:** show signed-in identity and provide sign-out. Account deletion may be offered only through a real, clearly explained, explicitly confirmed flow; no nonfunctional controls.
-- **Privacy:** explain guest/local saves versus account-associated data. Link to privacy information only when a real policy destination exists. Do not add fake toggles or unsupported data controls.
-- **Reset scope:** restore interface preferences only. Never delete the account, saves, submissions, or other user data. Any destructive data action must be separate and explicitly confirmed.
-- **Quality bar:** responsive, accessible, consistent with Brand v1.0, and smooth without compromising performance.
-- **Reconciliation:** resolves the previously open Settings functions and reset scope. Does not change approved DECISION-I08 tokens, soft-depth values, or 200ms transitions. Auto default remains governed by DECISION-5B.20.
+- **الصفحة structure:** Dedicated `/settings` page with المظهر, الحساب, and الخصوصية sections.
+- **المظهر:** `Auto` is the default and follows `prefers-color-scheme`; manual options are `Day` and `Night`. Accent choices: Amber, Purple, and Teal. Reduce الحركة: On/Off.
+- **الاستمرارية:** ينبغي أن تظل التفضيلات محفوظة بعد إعادة التحميل وعند الزيارات اللاحقة.
+- **الحساب:** show signed-in identity and provide sign-out. لا يجوز إتاحة حذف الحساب إلا من خلال تدفق حقيقي موضح بجلاء ويتطلب تأكيدًا صريحًا؛ ولا تُعرض عناصر تحكم غير فعالة.
+- **الخصوصية:** explain guest/local saves versus account-associated data. Link to privacy information only when a real policy destination exists. لا تضف مفاتيح تبديل وهمية أو عناصر تحكم بالبيانات لا يدعمها النظام.
+- **إعادة الضبط scope:** restore تفضيلات الواجهة only. لا تحذف الحساب أو المحفوظات أو المساهمات أو أي بيانات أخرى للمستخدم. يجب فصل أي إجراء يؤدي إلى حذف البيانات، وأن يتطلب تأكيدًا صريحًا.
+- **الجودة bar:** متجاوبة، ومتاحة لذوي الاحتياجات، ومتسقة مع العلامة v1.0، وسلسة دون الإضرار بالأداء.
+- **المواءمة:** resolves the previously open الإعدادات functions and نطاق إعادة الضبط. Does not change approved DECISION-I08 tokens, قيم العمق الناعم, or 200ms transitions. Auto default remains governed by DECISION-5B.20.
 
-## DECISION-5B.22 — Contributor Data Visibility and Attribution — ACCEPTED — 2026-10-27
+## DECISION-5B.22 — ظهور بيانات المساهم ونسبة المساهمة — ACCEPTED — 2026-10-27
 
-**Authority:** Founder direction: define what the contributor and administration can see; no contributor data is exposed to other users.  
-**Scope:** Product privacy and role-visibility requirements; no implementation is implied.
+**الصلاحية:** Founder direction: define what the contributor and administration can see; no contributor data is exposed to other users.  
+**النطاق:** المنتج privacy and role-visibility requirements; لا يوجد تنفيذ is implied.
 
-- **Contributor view:** own submissions only, including review status and any contributor-facing reason or change request, in My Contributions when signed in.
-- **Administration view:** authorized administrators may see associated account identity, submitted media and metadata, supplied source/reference information, submission time, review status, internal review history, and moderation notes.
-- **Other users:** no contributor identity or contribution history is public by default. No public contributor profile, public submission history, or automatic credit on published reactions.
-- **Notes separation:** internal moderation notes are not shown to contributors. Contributor-facing explanations and change requests must be stored/displayed separately.
-- **Access control:** contributors cannot inspect others’ submissions; administrative data is restricted to authorized roles.
-- **Data minimization:** collect and expose only what is needed to process, review, and administer submissions.
-- **Verification boundary:** these are requirements, not proof of implemented UI, schema, or authorization.
+- **المساهم view:** المساهمات الخاصة به فقط، بما في ذلك حالة المراجعة وأي سبب أو طلب تعديل موجّه إليه، ضمن قسم مساهماتي بعد تسجيل الدخول.
+- **الإدارة view:** يمكن للمشرفين المخوّلين الاطلاع على associated هوية الحساب, submitted media and metadata, supplied source/reference information, submission time, review status, internal review history, and moderation notes.
+- **Other users:** لا تُعرض هوية المساهم أو سجل مساهماته للعامة افتراضيًا. No public contributor profile, public submission history, or automatic credit on published reactions.
+- **Notes separation:** ملاحظات الإشراف الداخلية are not shown to contributors. المساهم-facing explanations and change requests must be stored/displayed separately.
+- **Access control:** لا يستطيع المساهمون الاطلاع على مساهمات الآخرين؛ وتُقصر البيانات الإدارية على الأدوار المخوّلة.
+- **تقليل البيانات:** collect and expose only what is needed to process, review, and administer submissions.
+- **التحقق boundary:** these are requirements, ولا يثبت تنفيذ الواجهة أو المخطط أو الصلاحيات.
 
-### Governance boundaries
+### حدود الحوكمة
 
-Stage 5 remains OPEN. No Stage 5.3 or Stage 6 is created. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, server-side upload enforcement, routes, tests, builds, and runtime remain unverified.
+المرحلة 5 remains OPEN. لا تُنشأ المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, على الخادم upload enforcement, routes, tests, builds, and runtime remain unverified.
 
 
-## DECISION-5B.24 — Guest Saves Reconciliation at Sign-in — ACCEPTED — 2026-10-28
+## DECISION-5B.24 — تسوية محفوظات الزائر عند تسجيل الدخول — ACCEPTED — 2026-10-28
 
-**Authority:** Founder delegated full decision authority after review of conflicts and likely effects.
+**الصلاحية:** Founder delegated full صلاحية اتخاذ القرار after review of conflicts and likely effects.
 
-### Decision
+### القرار
 
-1. After successful sign-in, merge guest-local saved reaction codes into the signed-in account's existing saved reactions.
-2. The merge is additive and idempotent. Neither side overwrites the other; deduplicate by reaction code.
-3. Preserve guest-local saves until the server confirms that all guest-only additions have been persisted. On network/server failure, keep local data and allow retry. Retrying must not create duplicates.
-4. Keep guest-local saves separate from account-associated saves. Never copy a signed-in account's saves into the shared guest-local set on logout. A different account signing in on the same device must not inherit the previous account's saves.
-5. A saved code does not make deleted, unpublished, or otherwise unavailable content available. Handle unavailable entries under the content-availability rules without discarding valid saves.
-6. Preserve guest access to local saves and the intended /saved → Account/Saved behavior.
+1. بعد نجاح تسجيل الدخول، تُدمج رموز الرياكشنات المحفوظة محليًا للزائر مع المحفوظات الحالية للحساب الذي سجّل الدخول.
+2. عملية الدمج إضافية وقابلة للتكرار بأمان دون إنشاء نتائج مكررة. لا تستبدل أي مجموعة الأخرى؛ وتُزال التكرارات بحسب رمز الرياكشن.
+3. احتفظ بمحفوظات الزائر المحلية حتى يؤكد الخادم حفظ جميع الإضافات الخاصة بالزائر. عند فشل الشبكة أو الخادم، احتفظ بالبيانات المحلية وأتح إعادة المحاولة. ويجب ألا تنشئ المحاولات المتكررة عناصر مكررة.
+4. أبقِ محفوظات الزائر المحلية منفصلة عن المحفوظات المرتبطة بالحساب. Never copy a signed-in account's saves into the shared guest-local set on logout. يجب ألا يرث حساب مختلف يسجل الدخول على الجهاز نفسه محفوظات الحساب السابق.
+5. لا يجعل وجود رمز محفوظ المحتوى المحذوف أو غير المنشور أو غير المتاح متاحًا. تعامل مع العناصر غير المتاحة وفق قواعد إتاحة المحتوى دون إسقاط المحفوظات الصالحة.
+6. حافظ على إتاحة المحفوظات المحلية للزائر وعلى السلوك المقصود للمسار /saved → الحساب/المحفوظات.
 
 ### Conflict and implementation notes
 
-- Existing technical record T-07 says the current code uses localStorage key yr:saved, unions it with /api/me/saves, and does not clear local storage on logout.
-- That shared-key behavior may conflict with account isolation unless guest-local and account-associated sets are distinguished. Review the existing implementation before claiming conformance.
-- This is a product decision, not evidence that implementation, migrations, tests, builds, redirects, or runtime behavior have been verified.
+- يذكر السجل التقني T-07 أن الكود الحالي يستخدم المفتاح yr:saved في localStorage، ويدمج محتواه مع /api/me/saves، ولا يمسح التخزين المحلي عند تسجيل الخروج.
+- قد يتعارض سلوك المفتاح المشترك هذا مع عزل الحسابات ما لم تُفصل مجموعة الزائر المحلية عن المجموعة المرتبطة بالحساب. راجع التنفيذ القائم قبل الادعاء بمطابقته.
+- هذا قرار على مستوى المنتج، وليس دليلًا على التحقق من التنفيذ أو عمليات الترحيل أو الاختبارات أو البناء أو إعادة التوجيه أو سلوك التشغيل.
 
-### Governance boundaries
+### حدود الحوكمة
 
-Stage 5 remains OPEN. No Stage 5.3 or Stage 6 is created. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, server-side upload enforcement, routes, tests, builds, and runtime remain unverified.
+المرحلة 5 remains OPEN. لا تُنشأ المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate/open. SEC-06, على الخادم upload enforcement, routes, tests, builds, and runtime remain unverified.
 
 
-## DECISION-5B.25 — Saved and My Contributions Empty States
+## DECISION-5B.25 — حالات الفراغ للمحفوظات وقسم مساهماتي
 
-- Empty states appear only after a successful load confirms there are no displayable items; loading, network/server errors, and permission failures are distinct states.
-- Guest Saved: “ما حفظت أي رياكشن لحد الآن” / “تصفّح المكتبة واحفظ الرياكشنات التي تعجبك، وبتحصل عليها هنا.” / “استكشف المكتبة” → `/`.
+- لا تظهر حالات الفراغ إلا بعد نجاح التحميل والتأكد من عدم وجود عناصر قابلة للعرض؛ أما التحميل وأخطاء الشبكة أو الخادم وفشل الصلاحيات فهي حالات منفصلة.
+- الزائر Saved: “ما حفظت أي رياكشن لحد الآن” / “تصفّح المكتبة واحفظ الرياكشنات التي تعجبك، وبتحصل عليها هنا.” / “استكشف المكتبة” → `/`.
 - Signed-in Saved: “محفوظاتك بتظهر هنا” / “احفظ الرياكشنات التي تريد الرجوع إليها، وستجدها في مكان واحد.” / “استكشف المكتبة” → `/`.
-- Signed-in My Contributions: “ما عندك مساهمات حتى الآن” / “أرسل رياكشن يمنيًا ليستفيد منه الآخرون بعد مراجعته واعتماده.” / “أرسل رياكشن” → `/submit`.
-- Guests see no account statistics or empty My Contributions panel. Submissions with statuses are items; show contributor-facing status/reasons only, never internal moderation notes.
-- Unavailable saved codes do not make content available or discard valid saves. Human review remains required; no implication of automatic publication.
-- Scope: Saved and My Contributions only. Product policy, not implementation evidence. DECISION-5B-CANONICAL and 5B.22–5B.24 remain in force. Stage 5 remains OPEN; no Stage 5.3/Stage 6. OPEN-Q-08/09 remain separate/open; SEC-06 and technical verification boundaries remain unverified.
-- Full decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.25-SAVED-CONTRIBUTIONS-EMPTY-STATES.md`.
+- Signed-in مساهماتي: “ما عندك مساهمات حتى الآن” / “أرسل رياكشن يمنيًا ليستفيد منه الآخرون بعد مراجعته واعتماده.” / “أرسل رياكشن” → `/submit`.
+- لا يرى الزائر إحصاءات الحساب أو لوحة فارغة لقسم مساهماتي. تُعد المساهمات ذات الحالات عناصر قائمة؛ واعرض للمساهم الحالة أو الأسباب الموجهة إليه فقط، ولا تعرض ملاحظات الإشراف الداخلية مطلقًا.
+- لا تجعل رموز المحفوظات غير المتاحة المحتوى متاحًا، ولا تتسبب في إسقاط المحفوظات الصالحة. تظل المراجعة البشرية مطلوبة؛ ولا يعني ذلك وجود نشر تلقائي.
+- النطاق: Saved and مساهماتي only. المنتج policy, not دليل على التنفيذ. DECISION-5B-CANONICAL and 5B.22–5B.24 تظل سارية. المرحلة 5 remains OPEN; no المرحلة 5.3/المرحلة 6. OPEN-Q-08/09 remain separate/open; SEC-06 and technical حدود التحقق remain unverified.
+- كامل decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.25-SAVED-CONTRIBUTIONS-EMPTY-STATES.md`.
 
 
-## DECISION-5B.26 — Help Center and Issue Reporting — ACCEPTED — 2026-10-28
+## DECISION-5B.26 — مركز المساعدة والإبلاغ عن المشكلات — ACCEPTED — 2026-10-28
 
-**Authority:** Founder said “ابدا” after the next decision was proposed.  
-**Scope:** Product policy and launch requirements for `/help` and issue reporting; not implementation evidence.
+**الصلاحية:** Founder said “ابدا” after the next decision was proposed.  
+**النطاق:** المنتج policy and launch requirements for `/help` and الإبلاغ عن المشكلات; not دليل على التنفيذ.
 
-1. **Help content:** Initial topics are getting started, finding reactions, guest/account saves, collections and sharing, submissions and human review, account/settings, and reporting. FAQ copy must describe verified released behavior only; planned or unverified behavior must not be presented as available.
-2. **Single reporting workflow:** `/help` explains reporting. The existing reaction overflow-menu **إبلاغ** action should enter the same workflow with reaction context prefilled. This decision does not introduce a new public report route.
+1. **محتوى المساعدة:** أولي topics are getting started, finding reactions, guest/account saves, collections and sharing, submissions and مراجعة بشرية, account/settings, and reporting. FAQ copy must describe verified released behavior only; planned or unverified behavior must not be presented as available.
+2. **Single reporting workflow:** `/help` explains reporting. The existing reaction overflow-menu **إبلاغ** action should enter the same workflow with reaction context prefilled. لا ينشئ هذا القرار مسارًا عامًا جديدًا للإبلاغ.
 3. **Categories:** technical issue; reaction/content not working; rights/permission concern; content requiring review; other.
-4. **Required information:** category and concise description; affected reaction code/page URL when relevant. Contact information is optional. Sign-in is not required solely to report. No attachments in the first release unless separately security/privacy-reviewed.
-5. **Honest feedback:** success appears only after server-confirmed persistence. Failures must not be reported as success; provide clear retry where safe. Add server-side validation and basic abuse controls. Do not promise a reply or response time without an operational support process.
-6. **Privacy and review:** only authorized personnel can access reports. Keep internal notes separate from reporter-facing communication; minimize collected data and define retention/deletion handling before production. Reports go to human review and do not automatically remove or publish content.
-7. **Launch gate:** accurate static Help content can launch independently. Reporting controls must not be presented as working until end-to-end submission, persistence, authorized review access, failure handling, and basic abuse controls are verified. If unavailable, do not ship a dead button or fake form; mention an alternative contact channel only if an approved real destination exists.
-8. **Reconciliation and boundaries:** DECISION-5B.19’s `/help` route and DECISION-5B.22’s privacy boundaries remain in force. Stage 5 remains OPEN; no Stage 5.3 or Stage 6. OPEN-Q-08/09 remain separate/open; SEC-06, routes, tests, builds, runtime, and end-to-end reporting remain unverified.
+4. **مطلوب information:** category and concise description; affected reaction code/page URL when relevant. معلومات التواصل اختيارية. لا يُشترط تسجيل الدخول لمجرد إرسال بلاغ. لا تُتاح المرفقات في الإصدار الأول ما لم تخضع لمراجعة أمنية وخصوصية مستقلة.
+5. **Honest feedback:** لا يظهر تأكيد النجاح إلا بعد أن يؤكد الخادم حفظ البيانات. لا تُعرض حالات الفشل على أنها نجاح؛ ويجب إتاحة إعادة المحاولة بوضوح عندما يكون ذلك آمنًا. Add على الخادم validation and basic abuse controls. لا تعد بالرد أو بمدة استجابة ما لم توجد عملية دعم تشغيلية.
+6. **الخصوصية and review:** only authorized personnel can access reports. Keep internal notes separate from reporter-facing communication; minimize collected data and define retention/deletion handling before production. Reports go to مراجعة بشرية، ولا تؤدي إلى حذف المحتوى أو نشره تلقائيًا.
+7. **Launch gate:** accurate static محتوى المساعدة can launch independently. يجب ألا تُعرض عناصر الإبلاغ على أنها تعمل قبل التحقق من الإرسال وحفظ البيانات وإتاحة المراجعة للمخولين ومعالجة الإخفاقات وضوابط إساءة الاستخدام الأساسية من البداية إلى النهاية. If unavailable, do not ship a dead button or fake form; mention an alternative contact channel only if an approved real destination exists.
+8. **المواءمة and boundaries:** DECISION-5B.19’s `/help` route and DECISION-5B.22’s privacy boundaries تظل سارية. المرحلة 5 remains OPEN; no المرحلة 5.3 or المرحلة 6. OPEN-Q-08/09 remain separate/open; SEC-06, routes, tests, builds, runtime, and الإبلاغ من البداية إلى النهاية remain unverified.
 
-Full decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.26-HELP-CENTER-AND-ISSUE-REPORTING.md`.
+كامل decision: `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.26-HELP-CENTER-AND-ISSUE-REPORTING.md`.
 
 
 ---
 
-## DECISION — OPEN-Q-08 — Search and Indexing — ACCEPTED / CLOSED FOR DOCUMENTATION
+## DECISION — OPEN-Q-08 — البحث والفهرسة — ACCEPTED / CLOSED FOR DOCUMENTATION
 
-- **Status:** ACCEPTED — 2026-10-28
-- **Authority:** Founder delegated review authority and explicitly authorized updating canonical references and merging the PR after review.
-- **Scope:** Search/indexing product policy; not implementation evidence.
-- **Decision:** Search for the reaction itself, not by situation. Do not rely on editors manually entering keywords as the primary method.
-- **Search sources:** available reliable embedded speech text, title, description, confirmed character name, quality-controlled derived alternate forms, and semantic representation.
+- **الحالة:** ACCEPTED — 2026-10-28
+- **الصلاحية:** Founder delegated صلاحية المراجعة and explicitly authorized updating canonical references and merging the PR after review.
+- **النطاق:** البحث/indexing سياسة المنتج; not دليل على التنفيذ.
+- **القرار:** البحث for the reaction itself, not by situation. Do not rely on editors manually entering keywords as the primary method.
+- **مصادر البحث:** available reliable embedded speech text, title, description, confirmed character name, quality-controlled derived alternate forms, and semantic representation.
 - **Automation:** trusted data may be indexed automatically; doubtful data routed for review; source and derived data remain separate; record provenance, processing type, and verification status; confidence is evaluated per data type; incorrect derived data can be disabled; retries are idempotent and indexes refresh when sources change.
 - **Normalization:** three tiers — safe normalization preserving originals; flexible matching for suitable spelling errors/near variants; semantic retrieval when wording differs. Avoid transformations that change meaning.
 - **Ranking:** composite relevance score based on match strength and data reliability. Trustworthy direct text receives strong preference. Semantic results may outrank only when evaluation shows they are clearly closer. Numeric weights remain unset until representative testing.
 - **No-result behavior:** distinguish weak results from no useful results, communicate uncertainty honestly, and allow query revision. Failed queries may reveal indexing gaps under privacy controls but must not cause arbitrary keyword additions.
 - **Evaluation:** use a fixed representative set covering exact embedded speech, spelling/dialect variations, title/character queries, semantic paraphrases, no-match queries, and shared phrases. Assess top-result success, ranking quality, misleading results, and semantic-search impact before numeric tuning.
-- **Boundary at the time of this entry:** OPEN-Q-08 only defines that extracted speech can be used for search when available and sufficiently reliable. OPEN-Q-09 was then still open; it was subsequently closed for documentation only in its separate decision later on 2026-10-28. The two decisions remain separate, and extraction implementation is unverified.
-- **Verification:** no claim that indexing, transcription, semantic search, tests, build, or runtime have been implemented or verified. Stage 5 remains OPEN; no Stage 5.3/Stage 6. SEC-06 and server-side upload enforcement remain unverified.
-- **Full specification:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-08-SEARCH-AND-INDEXING.md`.
+- **Boundary at the time of this entry:** OPEN-Q-08 only defines that extracted speech can be used for search when available and sufficiently reliable. OPEN-Q-09 was then still open; it was subsequently closed for لأغراض التوثيق فقط in its separate decision later on 2026-10-28. يبقى القراران منفصلين، كما أن تنفيذ الاستخراج لم يخضع للتحقق.
+- **التحقق:** لا يوجد ادعاء بتنفيذ الفهرسة أو التفريغ النصي أو البحث الدلالي أو الاختبارات أو البناء أو التشغيل أو التحقق منها. المرحلة 5 remains OPEN; no المرحلة 5.3/المرحلة 6. SEC-06 and على الخادم upload enforcement remain unverified.
+- **كامل specification:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-08-SEARCH-AND-INDEXING.md`.
 
 
 ---
@@ -3017,122 +3017,122 @@ Full decision: `المراحل/المرحلة-5-بنية-المعلومات-وا
 - **تغيير المقطع والتعارض:** يبقى النص عند استبدال المقطع ولا يُعاد الاستخراج تلقائيًا. يُنبه المشرف لاحتمال حاجة النص للمراجعة. تُكتشف تعارضات تعديلات المشرفين ولا تُستبدل البيانات الأحدث بصمت.
 - **الصلاحيات:** الاستخراج وإعادة المحاولة والتعديل والنشر للمشرفين المخوّلين فقط، مع فرض الصلاحيات فعليًا في النظام.
 - **التكلفة والخصوصية:** الهدف عدم التكلفة قدر الإمكان. لا تُفعّل خدمات مدفوعة أو ذات رسوم متغيرة دون موافقة مستقلة، ولا تُرسل الملفات إلى مزود خارجي قبل مراجعة الخصوصية والتكلفة. لم يُختَر نموذج أو مزود أو تقنية.
-- **الحدود:** OPEN-Q-08 منفصل ويحدد سياسة البحث. OPEN-Q-09 مغلق لأغراض التوثيق فقط؛ لا ادعاء بتنفيذ أو اختبار أو دقة مثبتة. Stage 5 تبقى OPEN، ولا تُنشأ Stage 5.3 أو Stage 6. SEC-06 وفرض صلاحيات الخادم والمسارات والاختبارات والبناء والتشغيل ما تزال غير متحققة.
+- **الحدود:** OPEN-Q-08 منفصل ويحدد سياسة البحث. OPEN-Q-09 مغلق لأغراض التوثيق فقط؛ لا ادعاء بتنفيذ أو اختبار أو دقة مثبتة. المرحلة 5 تبقى OPEN، ولا تُنشأ المرحلة 5.3 أو المرحلة 6. SEC-06 وفرض صلاحيات الخادم والمسارات والاختبارات والبناء والتشغيل ما تزال غير متحققة.
 - **الوثيقة الكاملة:** `المرجعية-الكانونية/القرارات/DECISION-OPEN-Q-09-SPEECH-EXTRACTION.md`.
 
 
 
 ---
 
-## DECISION-5B.27 — Remaining UX Details — ACCEPTED — 2026-10-29
+## DECISION-5B.27 — تفاصيل تجربة المستخدم المتبقية — ACCEPTED — 2026-10-29
 
-- **Authority:** Hamdan explicitly instructed the assistant to resolve the remaining open decisions and maintain the roadmap/change log after each work item in the current workflow (message received 2026-10-28). This is a delegated resolution of the four named open UX topics, not an independent expansion of scope.
-- **Status:** ACCEPTED — product/UI policy only. No implementation, test, build, or runtime claim.
+- **الصلاحية:** وجّه حمدان صراحةً the assistant to resolve the remaining open decisions and maintain the roadmap/change log after each work item in the current workflow (message received 2026-10-28). This is a delegated resolution of the four named open UX topics, not an independent expansion of scope.
+- **الحالة:** ACCEPTED — سياسة المنتج والواجهة فقط. لا يوجد ادعاء بالتنفيذ أو الاختبار أو البناء أو التشغيل.
 - **Canonical detail:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.27-REMAINING-UX-DETAILS.md`.
 
-### Previous → New
+### السابق → الجديد
 
-1. **Signup invitations:** Previously, only the non-blocking principle was settled; copy/placement behavior remained open. Now: compact optional inline/banner, explicit dismiss and continue-as-guest, no repetitive prompts in the same browser context, no login requirement for browsing or guest saves, Google-only sign-in copy, and approved Arabic copy for library and account-only collection-follow prompts.
-2. **Header visual reference:** Previously, visual comparison was open and Pinterest could not be assumed as the reference. Now: locked YemReact Brand v1.0 + Qussasa Mark + accepted Stage 5-B navigation are the reference. Pinterest-like masonry is only a library presentation pattern, not the header/navigation authority.
-3. **Collections:** Previously, ordering/cards/cover/followed-collection placement were open. Now: published collections are admin-curated and manually ordered; a compact horizontal collection strip appears on the Library before the reaction grid; cover comes from an admin selection or deterministic available reaction thumbnail; title/optional description and actual clip count only; no follower/engagement counts. Signed-in followed collections appear privately at the top of `/collections`, with no new route or Account tab.
-4. **Help copy:** Previously, final Arabic FAQ copy was open. Now: the initial Arabic copy, topics, and restrictions on unverified claims are recorded in DECISION-5B.27. Issue reporting must not be presented as operational before satisfying DECISION-5B.26's end-to-end gate.
+1. **Signup invitations:** سابقًا, only the non-blocking principle was settled; copy/placement behavior remained open. Now: compact optional inline/banner, explicit dismiss and المتابعة كزائر, no repetitive prompts in the same browser context, no login requirement for browsing or محفوظات الزائر, تسجيل الدخول بواسطة Google فقط copy, and approved Arabic copy for library and account-only collection-follow prompts.
+2. **المرجع البصري للترويسة:** سابقًا, visual comparison was open and Pinterest could not be assumed as the reference. Now: locked YemReact العلامة v1.0 + Qussasa Mark + accepted المرحلة 5-B navigation are the reference. على نمط Pinterest masonry is only a library presentation pattern, not the header/navigation authority.
+3. **المجموعات:** سابقًا, ordering/cards/cover/followed-collection placement were open. Now: published collections are admin-curated and manually ordered; a compact horizontal شريط المجموعات appears on the المكتبة before the reaction grid; cover comes from an admin selection or deterministic available reaction thumbnail; title/optional description and actual clip count only; no follower/engagement counts. Signed-in followed collections appear privately at the top of `/collections`, with no new route or الحساب tab.
+4. **نصوص المساعدة:** سابقًا, final Arabic FAQ copy was open. Now: the initial Arabic copy, topics, and restrictions on unverified claims are recorded in DECISION-5B.27. Issue reporting must not be presented as operational before satisfying DECISION-5B.26's end-to-end gate.
 
-### Reason / alternatives rejected
+### السبب / alternatives rejected
 
-- Preserve low-friction guest browsing, truthful account synchronization, product-owned brand/navigation, curated rather than social collections, and honest Help content.
-- Rejected: blocking/repetitive signup prompts, Pinterest-derived header/navigation, engagement-ranked collections or public social counters, and Help copy that promises unverified functionality.
+- Preserve low-friction guest browsing, truthful account synchronization, product-owned brand/navigation, curated rather than social collections, and honest محتوى المساعدة.
+- Rejected: blocking/repetitive signup prompts, Pinterest-derived header/navigation, engagement-ranked collections or public social counters, and نصوص المساعدة that promises unverified functionality.
 
-### Impact / stage boundary
+### الأثر / stage boundary
 
-- Resolves the four remaining product questions in the roadmap: signup invitations, header visual reference, collection presentation, and Arabic Help copy.
-- DECISION-5B.19 through DECISION-5B.26 remain in force; numeric display follows DECISION-5B.23, guest-save reconciliation follows DECISION-5B.24, and reporting launch readiness follows DECISION-5B.26.
-- Stage 5 remains OPEN. No Stage 5.3 and no Stage 6.
-- OPEN-Q-08 and OPEN-Q-09 remain separate and closed for documentation only.
-- SEC-06, upload enforcement, route behavior, permissions, report workflow, tests, build, and runtime remain UNVERIFIED.
-- This entry records product policy only; implementation and release readiness are not implied.
-
-
----
-
-## DECISION-5B.28 — Route Inventory Boundaries and Unavailable States — ACCEPTED — 2026-10-29
-
-- **Authority:** Hamdan directed continuation of documentation work before Stage 5 closure and explicitly deferred execution-related work until documentation is complete.
-- **Scope:** Product/documentation classification of route inventory gaps; no app-code/database change or technical verification.
-- **Admin:** `/admin` is the only product-level admin route established for Stage 5. Do not invent product-level subroute names. Actual internal route structure and authorization enforcement remain for a separately authorized technical review.
-- **Privacy/legal:** Stage 5 does not approve standalone `/privacy`, `/terms`, or `/rights` routes by inference. `/settings` and `/help` remain the accepted product surfaces. Legal obligations and any required disclosures remain a separate legal-scope review; this decision does not waive them.
-- **Reporting:** No standalone public `/report` route is approved; follow DECISION-5B.26's Help/reaction-menu workflow and launch gate.
-- **Unavailable links:** Invalid/unavailable reaction codes use an unavailable/not-found state within `/r/[code]`; unknown app paths use the general not-found state. Do not render fake empty details or expose internal moderation notes. Default concise copy may be «هذا الرياكشن غير متاح».
-- **Still unverified:** actual admin route tree, HTTP status/SEO/crawl behavior, permission enforcement, report workflow, route rendering, tests/build/runtime.
-- **Stage boundary:** Stage 5 remains OPEN pending documentation closeout review and Hamdan's explicit decision. No Stage 5.3/Stage 6. OPEN-Q-08 and OPEN-Q-09 remain separate and closed for documentation only.
-- **Full decision:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.28-ROUTE-INVENTORY-BOUNDARIES.md`.
+- Resolves the four remaining product questions in the roadmap: signup invitations, header visual reference, collection presentation, and Arabic نصوص المساعدة.
+- DECISION-5B.19 through DECISION-5B.26 تظل سارية; numeric display follows DECISION-5B.23, guest-save reconciliation follows DECISION-5B.24, and reporting launch readiness follows DECISION-5B.26.
+- المرحلة 5 remains OPEN. لا المرحلة 5.3 ولا المرحلة 6.
+- OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط.
+- SEC-06, upload enforcement, سلوك المسارات, permissions, تدفق الإبلاغ, tests, build, and runtime remain UNVERIFIED.
+- This entry records سياسة المنتج only; implementation and الجاهزية للإطلاق are not implied.
 
 
 ---
 
-## 2026-10-29 — Stage 5 Documentation Closeout Checklist — Cross-reference review completed; awaiting founder closure decision
+## DECISION-5B.28 — حدود حصر المسارات وحالات عدم الإتاحة — ACCEPTED — 2026-10-29
+
+- **الصلاحية:** وجّه حمدان بمواصلة of documentation work before المرحلة 5 closure and explicitly deferred execution-related work until documentation is complete.
+- **النطاق:** المنتج/documentation classification of حصر المسارات gaps; no app-code/database change or التحقق التقني.
+- **المشرف:** `/admin` is the only product-level admin route established for المرحلة 5. لا تخترع أسماء مسارات فرعية على مستوى المنتج. فعلي internal route structure and فرض الصلاحيات remain for a separately authorized technical review.
+- **الخصوصية/legal:** المرحلة 5 does not approve standalone `/privacy`, `/terms`, or `/rights` routes by inference. `/settings` and `/help` remain the accepted product surfaces. Legal obligations and any required disclosures remain a separate legal-scope review; this decision does not waive them.
+- **الإبلاغ:** No standalone public `/report` route is approved; follow DECISION-5B.26's المساعدة/reaction-menu workflow and launch gate.
+- **غير متاح links:** Invalid/unavailable reaction codes use an unavailable/حالة عدم العثور within `/r/[code]`; unknown app paths use the general حالة عدم العثور. Do not render fake empty details or expose ملاحظات الإشراف الداخلية. Default concise copy may be «هذا الرياكشن غير متاح».
+- **ما يزال غير متحقق منه:** البنية الفعلية لمسارات الإدارة, HTTP status/SEO/crawl behavior, فرض الصلاحيات, تدفق الإبلاغ, عرض المسارات, tests/build/runtime.
+- **حدود المرحلة:** المرحلة 5 remains OPEN pending إغلاق التوثيق review and Hamdan's explicit decision. لا المرحلة 5.3 أو المرحلة 6. OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط.
+- **كامل decision:** `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.28-ROUTE-INVENTORY-BOUNDARIES.md`.
+
+
+---
+
+## 2026-10-29 — قائمة التحقق لإغلاق توثيق المرحلة 5 — اكتملت مراجعة الإحالات المتقاطعة؛ وبانتظار قرار المؤسس بشأن الإغلاق
 
 - أُضيفت مسودة `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-CHECKLIST.md` ضمن PR #19 لتجميع بوابات الإغلاق التوثيقية، والقرارات الكانونية، والاستثناءات والمؤجلات، وحدود التحقق التقني.
-- الحالة: IN PROGRESS؛ لا تُغلق Stage 5 من القائمة وحدها. يلزم تدقيق اتساق نهائي ثم توصية واضحة وموافقة حمدان الصريحة.
+- الحالة: IN PROGRESS؛ لا تُغلق المرحلة 5 من القائمة وحدها. يلزم تدقيق اتساق نهائي ثم توصية واضحة وموافقة حمدان الصريحة.
 - لا تنفيذ أو فحص تقني في هذا العمل. SEC-06 والمسارات الفعلية والصلاحيات والإبلاغ والاختبارات والبناء ووقت التشغيل تبقى UNVERIFIED حتى يكتمل التوثيق ويصدر تكليف منفصل.
 - مرجع العمل: PR #19 — https://github.com/hamdanaltawaf-cpu/YemReact-Project/pull/19.
 
-- Cross-reference review checked Stage 5 decisions through DECISION-5B.28, roadmap, inventory, deferred/cancelled register, and the separate OPEN-Q-08/OPEN-Q-09 decisions. Corrected stale OPEN-Q-09 wording in the OPEN-Q-08 document and updated the Stage 5-B status label to DECISION-5B.28.
-- Historical note at the time of the earlier closure: the submission discussion source was on `hamdanaltawaf-cpu-patch-1` and had not been relocated to `main`. On 2026-11-05, the original file was copied unchanged to `main` at `docs/product/discussions/reaction-submission-discussion.md`; this later preservation does not alter the earlier closure decision.
-- Current documentation review outcome: ready to present for an explicit documentation-only closure decision; Stage 5 remains OPEN until Hamdan decides.
+- مراجعة الإحالات المتقاطعة checked المرحلة 5 decisions through DECISION-5B.28, roadmap, inventory, deferred/cancelled register, and the separate OPEN-Q-08/OPEN-Q-09 decisions. Corrected stale OPEN-Q-09 wording in the OPEN-Q-08 document and updated the المرحلة 5-B status label to DECISION-5B.28.
+- تاريخي note at the time of the earlier closure: the submission discussion source was on `hamdanaltawaf-cpu-patch-1` and had not been relocated to `main`. On 2026-11-05, the original file was copied unchanged to `main` at `docs/product/discussions/reaction-submission-discussion.md`; this later preservation does not alter the earlier closure decision.
+- نتيجة مراجعة التوثيق الحالية: جاهز للعرض لاتخاذ قرار صريح بالإغلاق التوثيقي فقط; المرحلة 5 remains OPEN until Hamdan decides.
 
 
 ---
 
-## 2026-10-29 — Stage 5 CLOSED FOR DOCUMENTATION ONLY
+## 2026-10-29 — المرحلة 5 مغلقة لأغراض التوثيق فقط
 
-- **Authority:** Hamdan explicitly directed documentation-only closure after asking that the next recommended documentation step be completed first and that implementation remain deferred until documentation is complete.
-- **Evidence:** Cross-reference review and checklist recorded in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-CHECKLIST.md`; closure record in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`.
-- **Scope:** Stage 5 product/IA/navigation documentation only. Stage 5.1 and 5.2 remain historically closed within their own scopes; Stage 5 overall is now closed for documentation only.
-- **Decision set:** DECISION-5B.19–.28 documented; OPEN-Q-08 and OPEN-Q-09 remain separate and closed for documentation only. C-01 remains cancelled; P-20 #6 remains deferred without reassignment.
-- **Historical exception:** the source was not relocated during the earlier closure task. It was subsequently preserved unchanged on `main` on 2026-11-05 at `docs/product/discussions/reaction-submission-discussion.md`; no technical implementation is implied.
-- **Unverified:** SEC-06, actual route behavior, permissions, guest-save reconciliation, report workflow, speech extraction, tests, build, runtime, and release readiness. No implementation was performed.
-- **Stage boundary:** No Stage 5.3, Stage 6, or Stage 9 is created or started. Any technical task requires separate explicit authorization.
+- **الصلاحية:** Hamdan explicitly directed documentation-only closure after asking that the next recommended documentation step be completed first and that implementation remain deferred until documentation is complete.
+- **الأدلة:** مراجعة الإحالات المتقاطعة and checklist recorded in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-CHECKLIST.md`; closure record in `stage-2-reformation/STAGE-5-DOCUMENTATION-CLOSEOUT-RECORD.md`.
+- **النطاق:** المرحلة 5 product/IA/navigation لأغراض التوثيق فقط. المرحلة 5.1 and 5.2 remain historically closed within their own scopes; المرحلة 5 overall is now closed for لأغراض التوثيق فقط.
+- **القرار set:** DECISION-5B.19–.28 documented; OPEN-Q-08 and OPEN-Q-09 remain separate and closed for لأغراض التوثيق فقط. C-01 remains cancelled; P-20 #6 remains deferred without reassignment.
+- **تاريخي exception:** the source was not relocated during the earlier closure task. ثم حُفظ لاحقًا دون تغيير على `main` on 2026-11-05 at `docs/product/discussions/reaction-submission-discussion.md`; no technical implementation is implied.
+- **Unverified:** SEC-06, actual سلوك المسارات, permissions, guest-save reconciliation, تدفق الإبلاغ, speech extraction, tests, build, runtime, and الجاهزية للإطلاق. لا يوجد تنفيذ was performed.
+- **حدود المرحلة:** لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. Any technical task requires separate explicit authorization.
 
 
-## UPDATE 2026-10-30 — Final Reference Consistency Audit
+## UPDATE 2026-10-30 — التدقيق النهائي لاتساق المراجع
 
 - تمت مطابقة سجل الإغلاق التوثيقي وقائمة التحقق وخارطة الطريق مع الـCanonical Baseline وجرد الصفحات والتدفقات.
-- وُجدت صياغات حالية قديمة في الـBaseline والجرد تصف Stage 5 بأنها OPEN وتعرض مراجعة الإغلاق على أنها معلقة، رغم وجود سجل إغلاق 2026-10-29.
-- صُححت الصياغات الحالية لتتفق مع **CLOSED FOR DOCUMENTATION ONLY**. تبقى الصياغات الأقدم في سجل القرارات بوصفها تاريخًا سابقًا، ولا تتقدم على سجل الإغلاق الأحدث.
-- لا يعني هذا تحقق التنفيذ أو الأمان أو الاختبارات أو البناء أو التشغيل. SEC-06 وبقية البوابات التقنية ما تزال UNVERIFIED/DEFERRED. لا Stage 5.3 أو Stage 6، ولا تعديل للتطبيق أو قاعدة البيانات.
+- وُجدت صياغات حالية قديمة في الـBaseline والجرد تصف المرحلة 5 بأنها OPEN وتعرض مراجعة الإغلاق على أنها معلقة، رغم وجود سجل إغلاق 2026-10-29.
+- صُححت الصياغات الحالية لتتفق مع **مغلق لأغراض التوثيق فقط**. تبقى الصياغات الأقدم في سجل القرارات بوصفها تاريخًا سابقًا، ولا تتقدم على سجل الإغلاق الأحدث.
+- لا يعني هذا تحقق التنفيذ أو الأمان أو الاختبارات أو البناء أو التشغيل. SEC-06 وبقية البوابات التقنية ما تزال UNVERIFIED/DEFERRED. لا المرحلة 5.3 أو المرحلة 6، ولا تعديل للتطبيق أو قاعدة البيانات.
 
 
-## UPDATE 2026-10-30 — Stage 5 Documentation / Execution Boundary
+## UPDATE 2026-10-30 — الحد الفاصل بين توثيق المرحلة 5 والتنفيذ
 
-- Stage 5 is **CLOSED FOR DOCUMENTATION ONLY** under the 2026-10-29 closeout record; the final consistency audit on 2026-10-30 reconciled the current baseline, roadmap, inventory, and checklist wording.
-- The closeout does not authorize implementation. No app-code/database change, technical audit, tests, build, deployment, or runtime verification is claimed.
-- SEC-06/server-side upload validation, route/redirect and safe return-destination behavior, guest-save merge/account isolation, permission enforcement, reporting persistence, speech extraction feasibility, accessibility, tests, build, runtime, and release readiness remain **UNVERIFIED / DEFERRED**.
-- Any technical work requires a separate explicit task from Hamdan after documentation is complete. Do not infer authorization from the existence of an open gate or a future-stage suggestion.
-- No Stage 5.3, Stage 6, or Stage 9 is created or started. Historical OPEN wording remains as historical record only.
+- المرحلة 5 is **مغلق لأغراض التوثيق فقط** under the 2026-10-29 closeout record; the final consistency audit on 2026-10-30 reconciled the current baseline, roadmap, inventory, and checklist wording.
+- The closeout does not authorize implementation. No app-code/database change, technical audit, tests, build, deployment, or التحقق من وقت التشغيل is claimed.
+- SEC-06/على الخادم upload validation, route/redirect and سلوك وجهة العودة الآمنة, guest-save merge/account isolation, فرض الصلاحيات, حفظ البلاغات, إمكانية استخراج الكلام, accessibility, tests, build, runtime, and الجاهزية للإطلاق remain **UNVERIFIED / DEFERRED**.
+- يتطلب أي عمل تقني تكليفًا صريحًا ومستقلًا من حمدان بعد اكتمال التوثيق. لا تستنتج وجود تفويض من مجرد وجود بوابة مفتوحة أو اقتراح مرحلة مستقبلية.
+- لا تُنشأ المرحلة 5.3 أو المرحلة 6 أو المرحلة 9 ولا يبدأ العمل فيها. تاريخي OPEN wording remains as historical record only.
 
-## 2026-10-30 — DECISION-5B.29 — Empty and Error State Copy — ACCEPTED
+## 2026-10-30 — DECISION-5B.29 — نصوص حالات الفراغ والخطأ — ACCEPTED
 
-- **Status:** ACCEPTED — product/content policy only.
-- **Authority:** Selective adoption from PR #18 under Hamdan's explicit authorization to process its documentation content.
-- **Decision:** Initial Arabic empty/read-failure copy and the rules distinguishing successful empty responses from request failures are recorded in `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.29-EMPTY-AND-ERROR-STATE-COPY.md`.
-- **Scope:** Library, search, collections list, collection detail, and optional related/discovery sections. DECISION-5B.25 remains authoritative for Saved and My Contributions.
-- **Boundary:** Flow-specific upload/authentication/media/save/report failures, HTTP behavior, retry mechanics, implementation, and tests are not inferred or verified. Stage 5 remains CLOSED FOR DOCUMENTATION ONLY; no implementation or later stage is authorized.
-- **PR source:** PR #18, selectively adopted. PR #18 remains open; no merge or closure was performed.
+- **الحالة:** ACCEPTED — product/content policy only.
+- **الصلاحية:** Selective adoption from PR #18 under Hamdan's explicit authorization to process its documentation content.
+- **القرار:** أولي Arabic empty/فشل القراءة copy and the rules distinguishing successful empty responses from request failures are recorded in `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/DECISION-5B.29-EMPTY-AND-ERROR-STATE-COPY.md`.
+- **النطاق:** المكتبة, search, collections list, collection detail, and optional الرياكشنات ذات الصلة/الاكتشاف sections. DECISION-5B.25 remains authoritative for Saved and مساهماتي.
+- **Boundary:** Flow-specific upload/authentication/media/save/report failures, HTTP behavior, retry mechanics, implementation, and tests are not inferred or verified. المرحلة 5 remains مغلق لأغراض التوثيق فقط; لا يوجد تنفيذ or later stage is authorized.
+- **PR source:** PR #18, تم تبنيه بصورة انتقائية. PR #18 remains open; لم يُدمج طلب السحب ولم يُغلق.
 
 ---
 
-## 2026-11-04 — Archive of Cancelled and Superseded Decision Scopes
+## 2026-11-04 — أرشفة نطاقات القرارات الملغاة والمتجاوزة
 
-The retired decision scopes are indexed in `الأرشيف/قرارات-متجاوزة/DECISIONS-ARCHIVE-REGISTER.md`. Use that register to identify the replacement and the exact scope affected. This does not erase chronological evidence in this log; partially superseded decisions remain valid outside the explicitly retired scope.
-
-
-## 2026-11-05 — Current Path Clarification — Stage 5 Documentation Files
-
-- Earlier entries record the submission-discussion file being preserved on `main` at `docs/product/discussions/reaction-submission-discussion.md` on 2026-11-05. That is the historical destination at the time of preservation; its current path is `stage-5-ia-navigation/reaction-submission-discussion.md` after the subsequent organization move.
-- The current paths for `DECISION-5B.23` through `DECISION-5B.29` are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. References to their former `canonical/` locations in dated historical records describe their location at that earlier time; current operational references have been corrected.
-- No decision text, authority, or product scope was changed by these path corrections. Stage 5 remains CLOSED FOR DOCUMENTATION ONLY; implementation and technical verification remain separate and unauthorized by this update.
+تُفهرس نطاقات القرارات المتقاعدة في `الأرشيف/قرارات-متجاوزة/DECISIONS-ARCHIVE-REGISTER.md`. استخدم ذلك السجل لتحديد القرار البديل والنطاق المتأثر بدقة. لا يمحو ذلك الأدلة الزمنية الواردة في هذا السجل؛ وتظل القرارات التي جرى تجاوزها جزئيًا صالحة خارج النطاق الذي أُحيل صراحةً إلى التقاعد.
 
 
-## 2026-11-26 — Current Path Reconciliation
+## 2026-11-05 — توضيح المسار الحالي — المرحلة 5 Documentation Files
 
-The current paths for DECISION-5B.23 through DECISION-5B.29 are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. The submission discussion is `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-إرسال-الرياكشن.md`, and the search discussion is `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-مسار-البحث-5-1.md`. The non-approved account/navigation proposal is archived at `الأرشيف/مقترحات-غير-معتمدة/مقترح-الحساب-والتنقل-2026-10-18.md`. The Stage 5 closeout record and checklist, inventory, and audit are in `حوكمة-المراحل/`. Dated entries above preserve their original paths as historical evidence; these current locations supersede any earlier “current path” wording.
+- تسجل الإدخالات السابقة حفظ ملف نقاش الإرسال على `main` at `docs/product/discussions/reaction-submission-discussion.md` on 2026-11-05. كان ذلك هو المسار التاريخي وقت الحفظ؛ أما مساره الحالي فهو `stage-5-ia-navigation/reaction-submission-discussion.md` بعد عملية إعادة التنظيم اللاحقة.
+- المسارات الحالية لكل من `DECISION-5B.23` through `DECISION-5B.29` are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. References to their former `canonical/` locations in dated historical records describe their location at that earlier time; current operational references have been corrected.
+- لم يتغير نص أي قرار أو صلاحيته أو نطاق المنتج نتيجة تصحيحات المسارات هذه. تظل المرحلة 5 مغلقة لأغراض التوثيق فقط؛ ويظل التنفيذ والتحقق التقني عملين منفصلين وغير مفوضين بموجب هذا التحديث.
+
+
+## 2026-11-26 — مواءمة المسارات الحالية
+
+المسارات الحالية لكل من DECISION-5B.23 through DECISION-5B.29 are under `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/`. نقاش إرسال الرياكشن هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-إرسال-الرياكشن.md`, ونقاش مسار البحث هو `المراحل/المرحلة-5-بنية-المعلومات-والتنقل/نقاش-مسار-البحث-5-1.md`. أُرشف مقترح الحساب والتنقل غير المعتمد في `الأرشيف/مقترحات-غير-معتمدة/مقترح-الحساب-والتنقل-2026-10-18.md`. يوجد سجل إغلاق المرحلة 5 وقائمة التحقق والحصر والتدقيق في `حوكمة-المراحل/`. تحافظ الإدخالات المؤرخة أعلاه على مساراتها الأصلية بوصفها أدلة تاريخية؛ وتحل المواقع الحالية محل أي صياغة سابقة تشير إلى المسار الحالي.
