@@ -4,7 +4,7 @@
 <rect x="30" y="24" width="1380" height="1032" rx="24" fill="#fff" stroke="#d9dad5" stroke-width="1.5"/>
 <line x1="31" y1="112" x2="1409" y2="112" stroke="#e4e4df" stroke-width="1"/>
 <text x="1350" y="77" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="23" font-weight="700" fill="#252622">يمن رياكت</text>
-<rect x="1370" y="47" width="22" height="22" rx="5" fill="#262722" stroke="#262722" stroke-width="1"/><path d="M1376 52 H1387 V64 H1376 Z" fill="none" stroke="#fff" stroke-width="1.5"/><path d="M1380 54 L1385 58 L1380 62 Z" fill="#fff"/>
+<rect x="1368" y="45" width="26" height="26" rx="6" fill="#fff" stroke="#bfc0ba" stroke-width="1.5"/>
 <text x="1228" y="77" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="15" font-weight="700" fill="#b57b23">المكتبة</text>
 <text x="1115" y="77" text-anchor="end" direction="rtl" unicode-bidi="plaintext" font-family="Noto Sans Arabic, Arial, sans-serif" font-size="15" font-weight="500" fill="#555650">المجموعات</text>
 <line x1="1190" y1="94" x2="1260" y2="94" stroke="#d99a35" stroke-width="3"/>
